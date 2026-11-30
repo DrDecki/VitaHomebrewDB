@@ -4610,5 +4610,30 @@
         "url": "https://github.com/devnoname120/vita_cpu_tweaks/releases/download/v2.0.1/cpu_tweaks.skprx",
         "added": "2026-11-25T20:45:23Z",
         "updated": "2026-11-25T20:45:23Z"
+    },
+    {
+        "name": "YTRevive",
+        "version": "v.26-11-30",
+        "author": "HarommelRabbid",
+        "description": "Plugin that brings back the official now-dead YouTube app for the PS Vita",
+        "id": "5102",
+        "date": "2026-11-30",
+        "screenshots": "",
+        "long_description": "Revival Plugin for the original Youtube App, which brings back the original Youtube Experience on Vita. Log In also works",
+        "downloads": "0",
+        "status": "0",
+        "source": "https://github.com/HarommelRabbid/YTRevive",
+        "release_page": "https://github.com/HarommelRabbid/YTRevive/releases",
+        "trailer": "",
+        "size": "152887",
+        "data_size": "0",
+        "hash": "644dd86a934f9d967e0869476e0dec66",
+        "hash2": "",
+        "changelog": "- First Release",
+        "requirements": "Revival Plugin for the original Youtube App",
+        "trophies": "0",
+        "tags": "",
+        "url": "https://github.com/HarommelRabbid/YTRevive/releases/download/26-11-30/ytrevive.suprx",
+        "added": "2026-11-30T21:27:20Z"
     }
 ]

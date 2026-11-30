@@ -3,7 +3,7 @@
 Every entry, with the download it currently points at. The ones added since
 31.07.2026 are also listed on their own in [ADDED.md](ADDED.md).
 
-## PSVITA homebrews (1538)
+## PSVITA homebrews (1539)
 
 | Name | Author | Version | Size | Download | Links |
 | --- | --- | --- | ---: | --- | --- |
@@ -1095,6 +1095,7 @@ Every entry, with the download it currently points at. The ones added since
 | Sonic Mania Vita | SonicMastr | v.1.1 | 2.0 MB | [download](https://github.com/SonicMastr/Sonic-Mania-Vita/releases/download/1.1/SonicMania.vpk) | [github](https://github.com/SonicMastr/Sonic-Mania-Vita) |
 | Sonic R | PupueStudios | v.2.1 | 4.2 MB | [download](https://github.com/PupueStudios/sonic-r-vita/releases/download/v2.1/sonicr_vita.vpk) | [github](https://github.com/fr3dsp/sonic-r-vita) |
 | Sonic Robo Blast 2 | KiddRwxSsj | v.0.5.1 | 7.2 MB | [download](https://github.com/KiddRwxSsj/srb2-vita/releases/download/0.5.1/srb2.vpk) | [github](https://github.com/KiddRwxSsj/srb2-vita) |
+| Sonic Runners Revival | ggdrn | v.0.4 | 4.4 MB | [download](https://github.com/ggdrn/SSR-VITA/releases/download/0.4/SRR-Vita-v0.04.00.vpk) | [github](https://github.com/ggdrn/SSR-VITA) |
 | Sonic SMS 3 Timelines | MDashK | v.1.0 | 12.3 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/1102-SOSR00003.vpk) | [archive.org](https://web.archive.org/web/20260630012901/https://fuhen.homebrew-contest.com/submissions/16/) |
 | SONIC THE HEDGEHOG RUN | bayashi | v.1.0 | 10.0 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/1195-sonic_run.vpk) | — |
 | Sonic Time Twisted | MEGAgameBoy & MDashK | v.1.1.2.1 | 97.4 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/836-SonicTimeTwisted.vpk) | [github](https://github.com/MEGAgameBoy/Sonic-Time-Twisted-PS-Vita-Port) |
@@ -1546,7 +1547,7 @@ Every entry, with the download it currently points at. The ones added since
 | ★RealPackage Installer | LiEnby | v.1.4 | 2.5 MB | [download](https://github.com/LiEnby/real-package-installer/releases/download/1.4/real_package_installer.vpk) | [github](https://github.com/LiEnby/real-package-installer) |
 | TrophyDumper | LiEnby | v.1.1 | 0.1 MB | [download](https://git.silica.codes/Li/trophydumper/releases/download/v1.1/TrophyDumper.vpk) | [git.silica.codes](https://git.silica.codes/Li/trophydumper) |
 
-## Plugins (182)
+## Plugins (183)
 
 | Name | Author | Version | Size | Download | Links |
 | --- | --- | --- | ---: | --- | --- |
@@ -1732,6 +1733,7 @@ Every entry, with the download it currently points at. The ones added since
 | Wipeout 2048 Trainer | vosman | v.1.04 | 0.0 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/89-wipeout2048trainervita.7z) | — |
 | World of Final Fantasy Trainer | vosman | v.1.01 | 0.0 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/90-wofftrainervita.7z) | — |
 | X1Vita | Ibrahim778 | v.3.3 | 0.0 MB | [download](https://github.com/Ibrahim778/X1Vita/releases/download/V3.3/X1Vita.skprx) | [github](https://github.com/Ibrahim778/X1Vita) [kyuhen.customprotocol.com](https://kyuhen.customprotocol.com/en/submissions/x1vita/) |
+| YTRevive | HarommelRabbid | v.26-11-30 | 0.1 MB | [download](https://github.com/HarommelRabbid/YTRevive/releases/download/26-11-30/ytrevive.suprx) | [github](https://github.com/HarommelRabbid/YTRevive) |
 
 ## PSP homebrews (3163)
 
@@ -4947,4 +4949,4 @@ Every entry, with the download it currently points at. The ones added since
 | vita-presence-the-server | TheMightyV | v.0.1 | 3.0 MB | [download](https://github.com/TheMightyV/vita-presence-the-server/releases/download/v.0.1/vita-presence-the-server-win32.exe) | [github](https://github.com/TheMightyV/vita-presence-the-server) |
 | VitaPresence | Electry | v.1.0.0 | 0.7 MB | [download](https://github.com/Electry/VitaPresence/releases/download/v1.0.0/VitaPresence-GUI_v1.0.0_x64.zip) | [github](https://github.com/Electry/VitaPresence) |
 
-4924 entries, 55.6 GB in total.
+4926 entries, 55.6 GB in total.
