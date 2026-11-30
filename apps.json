@@ -2561,7 +2561,7 @@
     {
         "name": "Nazi Zombies: Portable",
         "icon": "6bc749208768686bfdca6c2c463fa25a5468c64ae17d2f9d221304e8e7b5f7e6.png",
-        "version": "Nightly 2026-11-26",
+        "version": "Nightly 2026-11-30",
         "author": "NZP Team",
         "type": "2",
         "description": "Nazi Zombies: Portable, a fan-made zombies game on a Quake engine, for PSVITA.",
@@ -2575,9 +2575,9 @@
         "source": "https://github.com/nzp-team/nzportable",
         "release_page": "https://github.com/nzp-team/nzportable/actions",
         "trailer": "",
-        "size": "2840867",
-        "data_size": "73712044",
-        "hash": "d535090089be2bfb1d3518d913647705",
+        "size": "2870219",
+        "data_size": "81563621",
+        "hash": "e8391d5851ccb04a963d0bb68d577825",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "- Data files: extract the data archive to ux0:data/",
@@ -2587,7 +2587,7 @@
         "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/nzportable-vita.vpk",
         "data": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/nzportable-vita-data.zip",
         "added": "2026-11-22T16:51:20Z",
-        "updated": "2026-11-26T19:11:42Z"
+        "updated": "2026-11-30T14:08:28Z"
     },
     {
         "name": "Star Swarm",
@@ -25733,7 +25733,7 @@
     {
         "name": "Xash3D-FWGS",
         "icon": "ea21c1e094cc19f20ed4e11d671e28f1cee347b2f07d1c64e03c5923d0928aa6.png",
-        "version": "Nightly 2026-11-27",
+        "version": "Nightly 2026-11-30",
         "author": "Xash3D-FWGS Team & fgsfdsfgs",
         "type": "2",
         "description": "Port of Xash3D-FWGS for PSVITA.",
@@ -25747,9 +25747,9 @@
         "source": "https://github.com/FWGS/xash3d-fwgs",
         "release_page": "https://github.com/FWGS/xash3d-fwgs/release",
         "trailer": "",
-        "size": "27896426",
+        "size": "27968681",
         "data_size": "45288926",
-        "hash": "e931b77a74f4932516bb351a16660b63",
+        "hash": "143331c5b31253fbfca8928d07e4a3c8",
         "hash2": "",
         "changelog": "- First Release.",
         "requirements": "- libshacccg.suprx in ur0:data\n- kubridge.skprx in ur0:tai\n- Game Data Files: PC in ux0:data/xash3d",
@@ -25760,7 +25760,7 @@
         "data": "https://files.coolatoms.org/xash-data.zip",
         "requirements_checked": "1",
         "added": "2026-08-01T19:07:49Z",
-        "updated": "2026-11-28T01:32:47Z"
+        "updated": "2026-11-30T14:05:17Z"
     },
     {
         "name": "NextBot For PSVita",
