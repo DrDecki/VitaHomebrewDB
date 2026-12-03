@@ -2566,7 +2566,7 @@
     {
         "name": "Nazi Zombies: Portable",
         "icon": "6bc749208768686bfdca6c2c463fa25a5468c64ae17d2f9d221304e8e7b5f7e6.png",
-        "version": "Nightly 2026-11-30",
+        "version": "Nightly 2026-12-02",
         "author": "NZP Team",
         "type": "2",
         "description": "Nazi Zombies: Portable, a fan-made zombies game on a Quake engine, for PSVITA.",
@@ -2580,9 +2580,9 @@
         "source": "https://github.com/nzp-team/nzportable",
         "release_page": "https://github.com/nzp-team/nzportable/actions",
         "trailer": "",
-        "size": "2870219",
-        "data_size": "81563621",
-        "hash": "e8391d5851ccb04a963d0bb68d577825",
+        "size": "2870215",
+        "data_size": "81614834",
+        "hash": "bee2cb5da47a202d6ab2dd75174e2d17",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "- Data files: extract the data archive to ux0:data/",
@@ -2592,7 +2592,7 @@
         "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/nzportable-vita.vpk",
         "data": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/nzportable-vita-data.zip",
         "added": "2026-11-22T16:51:20Z",
-        "updated": "2026-11-30T14:08:28Z"
+        "updated": "2026-12-03T02:50:29Z"
     },
     {
         "name": "Star Swarm",
@@ -2780,7 +2780,7 @@
     {
         "name": "Jazz² Resurrection",
         "icon": "16ecdd2ef720a20c311dc809707dc1e7a655015fbb825e9c283ba514c3ddcc56.png",
-        "version": "Nightly 2026-11-30 (00172c1)",
+        "version": "Nightly 2026-12-03 (3368a58)",
         "author": "deathkiller",
         "type": "2",
         "description": "Open-source reimplementation of Jazz Jackrabbit 2 for PSVITA.",
@@ -2794,9 +2794,9 @@
         "source": "https://github.com/deathkiller/jazz2-native",
         "release_page": "https://github.com/deathkiller/jazz2-native/actions",
         "trailer": "",
-        "size": "9107156",
+        "size": "9199088",
         "data_size": "0",
-        "hash": "ba22e7cc31e441bd09e06a146e69ecc0",
+        "hash": "61c12330335ad27e4e1586d3b83ae0f8",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "- Game Data Files: your own copy of Jazz Jackrabbit 2",
@@ -2806,7 +2806,7 @@
         "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/jazz2-resurrection.vpk",
         "data": "",
         "added": "2026-11-21T23:01:09Z",
-        "updated": "2026-12-01T05:58:08Z"
+        "updated": "2026-12-03T02:49:19Z"
     },
     {
         "name": "Engram Installer",
@@ -25747,7 +25747,7 @@
     {
         "name": "Xash3D-FWGS",
         "icon": "ea21c1e094cc19f20ed4e11d671e28f1cee347b2f07d1c64e03c5923d0928aa6.png",
-        "version": "Nightly 2026-12-01",
+        "version": "Nightly 2026-12-02",
         "author": "Xash3D-FWGS Team & fgsfdsfgs",
         "type": "2",
         "description": "Port of Xash3D-FWGS for PSVITA.",
@@ -25761,9 +25761,9 @@
         "source": "https://github.com/FWGS/xash3d-fwgs",
         "release_page": "https://github.com/FWGS/xash3d-fwgs/release",
         "trailer": "",
-        "size": "27961496",
+        "size": "27962015",
         "data_size": "45288926",
-        "hash": "00031fd7fc0e7ff250dc0a3f15f465f6",
+        "hash": "fe04cad14336be6703012f0bea057e58",
         "hash2": "",
         "changelog": "- First Release.",
         "requirements": "- libshacccg.suprx in ur0:data\n- kubridge.skprx in ur0:tai\n- Game Data Files: PC in ux0:data/xash3d",
@@ -25774,7 +25774,7 @@
         "data": "https://files.coolatoms.org/xash-data.zip",
         "requirements_checked": "1",
         "added": "2026-08-01T19:07:49Z",
-        "updated": "2026-12-02T03:12:40Z"
+        "updated": "2026-12-03T02:47:12Z"
     },
     {
         "name": "NextBot For PSVita",

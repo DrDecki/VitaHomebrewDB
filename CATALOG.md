@@ -581,7 +581,7 @@ Every entry, with the download it currently points at. The ones added since
 | Jailbreaker Vita | VSM GAMMER | v.1.0 | 25.7 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/1075-Jailbreaker.vpk) | — |
 | JAVITA: Jedi Academy | NDRWhun | v.1.1.0 | 3.7 MB | [download](https://github.com/NDRWhun/JAVITA/releases/download/release-1.1.0/JAVITA.vpk) | [github](https://github.com/NDRWhun/JAVITA) |
 | JaVitaScript Snake | largepelotas | v.1.2.0 | 1.6 MB | [download](https://github.com/largepelotas/JaVitaScript-Snake/releases/download/v1.2.0/snake.vpk) | [github](https://github.com/largepelotas/JaVitaScript-Snake) |
-| Jazz² Resurrection | deathkiller | Nightly 2026-11-30 (00172c1) | 8.7 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/jazz2-resurrection.vpk) | [github](https://github.com/deathkiller/jazz2-native) |
+| Jazz² Resurrection | deathkiller | Nightly 2026-12-03 (3368a58) | 8.8 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/jazz2-resurrection.vpk) | [github](https://github.com/deathkiller/jazz2-native) |
 | JellyCar | DrakonPL | v.1.1 | 32.9 MB | [download](https://github.com/DrakonPL/JellyCar/releases/download/1.1/JellyCarVita.vpk) | [github](https://github.com/DrakonPL/JellyCar) |
 | Jet Car Stunts 2 Vita | Rinnegatamante | v.1.0 | 1.2 MB | [download](https://github.com/Rinnegatamante/jetcarstunts_vita/releases/download/v.1.0/jetcarstunts.vpk) | [github](https://github.com/Rinnegatamante/jetcarstunts_vita) |
 | JetMan-3D | softwaregremlin | v.Main | 1.3 MB | [download](https://github.com/softwaregremlin/Jetman3D/releases/download/Main/JetMan-3D.vpk) | [github](https://github.com/softwaregremlin/Jetman3D/) [gremlinsoftware.co.nz](http://www.gremlinsoftware.co.nz/jetman3D.html) |
@@ -729,7 +729,7 @@ Every entry, with the download it currently points at. The ones added since
 | Naruto Shippuden: Ultimate Ninja Storm 2 | Kruvyy | v.1.0 | 18.0 MB | [download](https://github.com/Kruvyy/naruto-storm2-vita/releases/download/storm2vita/storm2_vita.vpk) | [github](https://github.com/Kruvyy/naruto-storm2-vita) |
 | Naught 2 Vita | usineur | v.1.1 | 1.7 MB | [download](https://github.com/usineur/naught2-vita/releases/download/v1.1/naught2.vpk) | [github](https://github.com/usineur/naught2-vita) |
 | Naught Vita | usineur | v.1.1 | 2.3 MB | [download](https://github.com/usineur/naught-vita/releases/download/v1.1/naught.vpk) | [github](https://github.com/usineur/naught-vita) |
-| Nazi Zombies: Portable | NZP Team | Nightly 2026-11-30 | 2.7 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/nzportable-vita.vpk) | [github](https://github.com/nzp-team/nzportable) |
+| Nazi Zombies: Portable | NZP Team | Nightly 2026-12-02 | 2.7 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/nzportable-vita.vpk) | [github](https://github.com/nzp-team/nzportable) |
 | NBA Jam Vita | elliencode | v.1.00 | 2.3 MB | [download](https://github.com/elliencode/nba-jam-psv/releases/download/v1.00/com.eamobile.nbajam_row_wf-v1.00.vpk) | [github](https://github.com/elliencode/nba-jam-psv) |
 | NBA2K16 | sexcurrybeats | v.0.2 | 2.7 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/nba2k16-0.2.vpk) | [gitlab](https://gitlab.com/sexcurrybeats/nba2k16-vita) |
 | Need for Speed Underground | NDRWhun | v.1.0.1 | 6.8 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/4830-need-for-speed-underground-1.0.1.vpk) | [github](https://github.com/ndrwhun/ug1vita) |
@@ -1507,7 +1507,7 @@ Every entry, with the download it currently points at. The ones added since
 | X-Files engine | xesf | v.0.4.6 | 0.9 MB | [download](https://github.com/xesf/the-x-files-game/releases/download/v0.4.6/xfiles-v0.4.6-vita.vpk) | [github](https://github.com/xesf/the-x-files-game) |
 | X-Racer | ParkingLotStudio | v.1.0 | 38.7 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/581-X-Racer.vpk) | — |
 | X-Racer Vita | roc6d | v.1.0 | 40.8 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/636-XRACER.vpk) | — |
-| Xash3D-FWGS | Xash3D-FWGS Team & fgsfdsfgs | Nightly 2026-12-01 | 26.7 MB | [download](https://github.com/FWGS/xash3d-fwgs/releases/download/continuous/xash3d-fwgs-psvita.7z) | [github](https://github.com/FWGS/xash3d-fwgs) |
+| Xash3D-FWGS | Xash3D-FWGS Team & fgsfdsfgs | Nightly 2026-12-02 | 26.7 MB | [download](https://github.com/FWGS/xash3d-fwgs/releases/download/continuous/xash3d-fwgs-psvita.7z) | [github](https://github.com/FWGS/xash3d-fwgs) |
 | Xerox | dragaron | v.1.01 | 2.7 MB | [download](https://github.com/dragaron/Xerox/releases/download/v1.01/Xerox.vpk) | [github](https://github.com/dragaron/Xerox) |
 | xsystem35 | nunuhara | v.00.02 | 9.2 MB | [download](https://github.com/nunuhara/xsystem35-vita/releases/download/v00.02/xsystem35.vpk) | [github](https://github.com/nunuhara/xsystem35-vita) |
 | Xump | Retroguru Team | v.1.0 | 1.0 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/685-XUMP00001.vpk) | [kyuhen.customprotocol.com](https://kyuhen.customprotocol.com/en/submissions/xump/) |
@@ -3213,7 +3213,7 @@ Every entry, with the download it currently points at. The ones added since
 | Native32PSP | wxwxwz | v.1.0 | 5.6 MB | [download](https://archive.org/download/native32psp/Native32PSP-20260920.zip) | [archive.org](https://archive.org/details/native32psp) |
 | Nav'Assault | Clode666 | v.1.0 | 2.8 MB | [download](https://archive.org/download/nav-assault.-7z/NavAssault.zip) | [archive.org](https://archive.org/details/nav-assault.-7z) |
 | Navesound | Kiketoreador | v.1.0 | 6.5 MB | [download](https://archive.org/download/navesound.-7z/Navesound.zip) | [archive.org](https://archive.org/details/navesound.-7z) |
-| Nazi Zombies Portable: Reboot | NZP Team | Nightly 2026-11-30 | 69.6 MB | [download](https://github.com/nzp-team/nzportable/releases/download/nightly/nzportable-psp.zip) | [github](https://github.com/nzp-team/nzportable) |
+| Nazi Zombies Portable: Reboot | NZP Team | Nightly 2026-12-02 | 69.6 MB | [download](https://github.com/nzp-team/nzportable/releases/download/nightly/nzportable-psp.zip) | [github](https://github.com/nzp-team/nzportable) |
 | NCDZPSP | theelf | v.1.0 | 2.2 MB | [download](https://archive.org/download/ngcdz-theelf.7z/ngcdz-theelf.zip) | [archive.org](https://archive.org/details/ngcdz-theelf.7z) |
 | NCDZPSP [Adhoc] | NJ, AhMan | v.2.2.1a | 0.3 MB | [download](https://archive.org/download/ncdzpsp_2.2.1a_adhoc_for_3x/ncdzpsp_2.2.1a_adhoc_for_slim.zip) | [archive.org](https://archive.org/details/ncdzpsp_2.2.1a_adhoc_for_3x) |
 | NCES | MotoLegacy | v.1.0 | 0.6 MB | [download](https://archive.org/download/nces.-7z/NCES.zip) | [archive.org](https://archive.org/details/nces.-7z) |
