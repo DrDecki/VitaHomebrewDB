@@ -581,7 +581,7 @@ Every entry, with the download it currently points at. The ones added since
 | Jailbreaker Vita | VSM GAMMER | v.1.0 | 25.7 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/1075-Jailbreaker.vpk) | — |
 | JAVITA: Jedi Academy | NDRWhun | v.1.1.0 | 3.7 MB | [download](https://github.com/NDRWhun/JAVITA/releases/download/release-1.1.0/JAVITA.vpk) | [github](https://github.com/NDRWhun/JAVITA) |
 | JaVitaScript Snake | largepelotas | v.1.2.0 | 1.6 MB | [download](https://github.com/largepelotas/JaVitaScript-Snake/releases/download/v1.2.0/snake.vpk) | [github](https://github.com/largepelotas/JaVitaScript-Snake) |
-| Jazz² Resurrection | deathkiller | Nightly 2026-12-03 (3368a58) | 8.8 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/jazz2-resurrection.vpk) | [github](https://github.com/deathkiller/jazz2-native) |
+| Jazz² Resurrection | deathkiller | Nightly 2026-12-03 (2c7bc00) | 8.8 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/jazz2-resurrection.vpk) | [github](https://github.com/deathkiller/jazz2-native) |
 | JellyCar | DrakonPL | v.1.1 | 32.9 MB | [download](https://github.com/DrakonPL/JellyCar/releases/download/1.1/JellyCarVita.vpk) | [github](https://github.com/DrakonPL/JellyCar) |
 | Jet Car Stunts 2 Vita | Rinnegatamante | v.1.0 | 1.2 MB | [download](https://github.com/Rinnegatamante/jetcarstunts_vita/releases/download/v.1.0/jetcarstunts.vpk) | [github](https://github.com/Rinnegatamante/jetcarstunts_vita) |
 | JetMan-3D | softwaregremlin | v.Main | 1.3 MB | [download](https://github.com/softwaregremlin/Jetman3D/releases/download/Main/JetMan-3D.vpk) | [github](https://github.com/softwaregremlin/Jetman3D/) [gremlinsoftware.co.nz](http://www.gremlinsoftware.co.nz/jetman3D.html) |
@@ -1507,7 +1507,7 @@ Every entry, with the download it currently points at. The ones added since
 | X-Files engine | xesf | v.0.4.6 | 0.9 MB | [download](https://github.com/xesf/the-x-files-game/releases/download/v0.4.6/xfiles-v0.4.6-vita.vpk) | [github](https://github.com/xesf/the-x-files-game) |
 | X-Racer | ParkingLotStudio | v.1.0 | 38.7 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/581-X-Racer.vpk) | — |
 | X-Racer Vita | roc6d | v.1.0 | 40.8 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/636-XRACER.vpk) | — |
-| Xash3D-FWGS | Xash3D-FWGS Team & fgsfdsfgs | Nightly 2026-12-02 | 26.7 MB | [download](https://github.com/FWGS/xash3d-fwgs/releases/download/continuous/xash3d-fwgs-psvita.7z) | [github](https://github.com/FWGS/xash3d-fwgs) |
+| Xash3D-FWGS | Xash3D-FWGS Team & fgsfdsfgs | Nightly 2026-12-03 | 26.7 MB | [download](https://github.com/FWGS/xash3d-fwgs/releases/download/continuous/xash3d-fwgs-psvita.7z) | [github](https://github.com/FWGS/xash3d-fwgs) |
 | Xerox | dragaron | v.1.01 | 2.7 MB | [download](https://github.com/dragaron/Xerox/releases/download/v1.01/Xerox.vpk) | [github](https://github.com/dragaron/Xerox) |
 | xsystem35 | nunuhara | v.00.02 | 9.2 MB | [download](https://github.com/nunuhara/xsystem35-vita/releases/download/v00.02/xsystem35.vpk) | [github](https://github.com/nunuhara/xsystem35-vita) |
 | Xump | Retroguru Team | v.1.0 | 1.0 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/685-XUMP00001.vpk) | [kyuhen.customprotocol.com](https://kyuhen.customprotocol.com/en/submissions/xump/) |
@@ -1889,7 +1889,7 @@ Every entry, with the download it currently points at. The ones added since
 | Area 32 | Green Fort | v.1.0 | 1.0 MB | [download](https://archive.org/download/area-32/Area32.zip) | [archive.org](https://archive.org/details/area-32) |
 | Arithmétik | JiiCeii | v.1.0 | 0.9 MB | [download](https://archive.org/download/arithmetique-jii-ceii.-7z/Arithm%C3%A9tique_JiiCeii.zip) | [archive.org](https://archive.org/details/arithmetique-jii-ceii.-7z) |
 | ARK-4 | PSP-Archive | v.42069r206 | 38.3 MB | [download](https://github.com/PSP-Archive/ARK-4/releases/download/v42069r206/ARK4.zip) | [github](https://github.com/PSP-Archive/ARK-4) |
-| ARK-5 | PSP-Arkfive | Nightly 2026-12-01 | 0.3 MB | [download](https://github.com/PSP-Arkfive/ARK-5/releases/download/latest/ARK-5.zip) | [github](https://github.com/PSP-Arkfive/ARK-5) |
+| ARK-5 | PSP-Arkfive | Nightly 2026-12-04 | 0.3 MB | [download](https://github.com/PSP-Arkfive/ARK-5/releases/download/latest/ARK-5.zip) | [github](https://github.com/PSP-Arkfive/ARK-5) |
 | Arkanoid | Qubitz | v.1.0 | 3.4 MB | [download](https://archive.org/download/arkanoid.-7z/Arkanoid.zip) | [archive.org](https://archive.org/details/arkanoid.-7z) |
 | ArkanoidUJI | saulotmalo | v.1.0 | 2.1 MB | [download](https://archive.org/download/arkanoid-uji.-7z/ArkanoidUJI.zip) | [archive.org](https://archive.org/details/arkanoid-uji.-7z) |
 | Arrow | Alexandre Rimbot (Kinow) | v.1.0 | 1.5 MB | [download](https://archive.org/download/arrow.-7z/Arrow.zip) | [archive.org](https://archive.org/details/arrow.-7z) |
