@@ -2780,7 +2780,7 @@
     {
         "name": "Jazz² Resurrection",
         "icon": "16ecdd2ef720a20c311dc809707dc1e7a655015fbb825e9c283ba514c3ddcc56.png",
-        "version": "Nightly 2026-12-03 (2c7bc00)",
+        "version": "Nightly 2026-12-04 (84c0623)",
         "author": "deathkiller",
         "type": "2",
         "description": "Open-source reimplementation of Jazz Jackrabbit 2 for PSVITA.",
@@ -2794,9 +2794,9 @@
         "source": "https://github.com/deathkiller/jazz2-native",
         "release_page": "https://github.com/deathkiller/jazz2-native/actions",
         "trailer": "",
-        "size": "9192658",
+        "size": "9285486",
         "data_size": "0",
-        "hash": "62551adb78ed2c8adb9e483344d54ce6",
+        "hash": "6ca84f64f5eb63b0ce45bad59b0314ee",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "- Game Data Files: your own copy of Jazz Jackrabbit 2",
@@ -2806,7 +2806,7 @@
         "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/jazz2-resurrection.vpk",
         "data": "",
         "added": "2026-11-21T23:01:09Z",
-        "updated": "2026-12-04T04:40:09Z"
+        "updated": "2026-12-04T22:41:14Z"
     },
     {
         "name": "Engram Installer",
