@@ -3757,14 +3757,14 @@
         "id": "1826",
         "name": "Start Screen Music",
         "author": "rodingley",
-        "version": "v.1.1.4",
+        "version": "v.1.1.5",
         "description": "Music controls on the PS Vita's start screen.",
         "long_description": "",
         "changelog": "- First Release",
         "requirements": "",
-        "url": "https://github.com/rodingley/startscreenmusic_vita/releases/download/v1.1.4/startscreenmusic.suprx",
-        "size": "59152",
-        "hash": "9ef30e703234a41e2c7085643ff948e8",
+        "url": "https://github.com/rodingley/startscreenmusic_vita/releases/download/v1.1.5/startscreenmusic.suprx",
+        "size": "59244",
+        "hash": "72be15bd1d1dbc572e665d2df4d43036",
         "hash2": "",
         "data_size": "0",
         "date": "2026-11-13",
@@ -3777,7 +3777,7 @@
         "trailer": "",
         "trophies": "0",
         "added": "2026-11-13T21:41:34Z",
-        "updated": "2026-11-18T16:10:26Z"
+        "updated": "2026-12-04T05:24:41Z"
     },
     {
         "id": "1827",
