@@ -25751,7 +25751,7 @@
     {
         "name": "Xash3D-FWGS",
         "icon": "ea21c1e094cc19f20ed4e11d671e28f1cee347b2f07d1c64e03c5923d0928aa6.png",
-        "version": "Nightly 2026-12-03",
+        "version": "Nightly 2026-12-05",
         "author": "Xash3D-FWGS Team & fgsfdsfgs",
         "type": "2",
         "description": "Port of Xash3D-FWGS for PSVITA.",
@@ -25765,9 +25765,9 @@
         "source": "https://github.com/FWGS/xash3d-fwgs",
         "release_page": "https://github.com/FWGS/xash3d-fwgs/release",
         "trailer": "",
-        "size": "27959362",
+        "size": "27961583",
         "data_size": "45288926",
-        "hash": "32a2f790e94be07806d17a69c65b4cc1",
+        "hash": "b3aa46f725eae56110ee544c3fa2b1ab",
         "hash2": "",
         "changelog": "- First Release.",
         "requirements": "- libshacccg.suprx in ur0:data\n- kubridge.skprx in ur0:tai\n- Game Data Files: PC in ux0:data/xash3d",
@@ -25778,7 +25778,7 @@
         "data": "https://files.coolatoms.org/xash-data.zip",
         "requirements_checked": "1",
         "added": "2026-08-01T19:07:49Z",
-        "updated": "2026-12-04T04:38:06Z"
+        "updated": "2026-12-06T00:20:33Z"
     },
     {
         "name": "NextBot For PSVita",
