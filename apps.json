@@ -2781,7 +2781,7 @@
     {
         "name": "Jazz² Resurrection",
         "icon": "16ecdd2ef720a20c311dc809707dc1e7a655015fbb825e9c283ba514c3ddcc56.png",
-        "version": "Nightly 2026-12-04 (84c0623)",
+        "version": "Nightly 2026-12-06 (b60953b)",
         "author": "deathkiller",
         "type": "2",
         "description": "Open-source reimplementation of Jazz Jackrabbit 2 for PSVITA.",
@@ -2795,9 +2795,9 @@
         "source": "https://github.com/deathkiller/jazz2-native",
         "release_page": "https://github.com/deathkiller/jazz2-native/actions",
         "trailer": "",
-        "size": "9285486",
+        "size": "9362450",
         "data_size": "0",
-        "hash": "6ca84f64f5eb63b0ce45bad59b0314ee",
+        "hash": "eb35a18c4fb7dc2ad9cfadf8539186cd",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "- Game Data Files: your own copy of Jazz Jackrabbit 2",
@@ -2807,7 +2807,7 @@
         "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/jazz2-resurrection.vpk",
         "data": "",
         "added": "2026-11-21T23:01:09Z",
-        "updated": "2026-12-04T22:41:14Z"
+        "updated": "2026-12-06T18:03:33Z"
     },
     {
         "name": "Engram Installer",
@@ -25753,7 +25753,7 @@
     {
         "name": "Xash3D-FWGS",
         "icon": "ea21c1e094cc19f20ed4e11d671e28f1cee347b2f07d1c64e03c5923d0928aa6.png",
-        "version": "Nightly 2026-12-05",
+        "version": "Nightly 2026-12-06",
         "author": "Xash3D-FWGS Team & fgsfdsfgs",
         "type": "2",
         "description": "Port of Xash3D-FWGS for PSVITA.",
@@ -25767,9 +25767,9 @@
         "source": "https://github.com/FWGS/xash3d-fwgs",
         "release_page": "https://github.com/FWGS/xash3d-fwgs/release",
         "trailer": "",
-        "size": "27961583",
+        "size": "27961739",
         "data_size": "45288926",
-        "hash": "b3aa46f725eae56110ee544c3fa2b1ab",
+        "hash": "1ab6a8472a55ebefb738be4997a3dfbe",
         "hash2": "",
         "changelog": "- First Release.",
         "requirements": "- libshacccg.suprx in ur0:data\n- kubridge.skprx in ur0:tai\n- Game Data Files: PC in ux0:data/xash3d",
@@ -25780,7 +25780,7 @@
         "data": "https://files.coolatoms.org/xash-data.zip",
         "requirements_checked": "1",
         "added": "2026-08-01T19:07:49Z",
-        "updated": "2026-12-06T00:20:33Z"
+        "updated": "2026-12-06T18:02:29Z"
     },
     {
         "name": "NextBot For PSVita",
