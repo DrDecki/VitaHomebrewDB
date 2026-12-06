@@ -1015,7 +1015,7 @@
     },
     {
         "name": "Hyper Light Drifter Vita Builder",
-        "version": "v.0.5.0",
+        "version": "v.0.5.1",
         "author": "gmacro7",
         "description": "Builds a native PSVita version of Hyper Light Drifter from your own Steam copy.",
         "id": "5092",
@@ -1027,16 +1027,16 @@
         "source": "https://github.com/gmacro7/hld-vita",
         "release_page": "https://github.com/gmacro7/hld-vita/releases",
         "trailer": "",
-        "size": "9611716",
+        "size": "9615312",
         "data_size": "",
-        "hash": "e9ccd656875ef0787f57465b7d95cee1",
+        "hash": "28840d1ccee66fd56a6d10dcc25a3ae0",
         "hash2": "",
         "changelog": "",
         "requirements": "",
         "trophies": "",
         "tags": "",
-        "url": "https://github.com/gmacro7/hld-vita/releases/download/v0.5.0/HLD-Vita-Builder-02.88-macOS.zip",
+        "url": "https://github.com/gmacro7/hld-vita/releases/download/v0.5.1/HLD-Vita-Builder-02.89-macOS.zip",
         "added": "2026-11-25T20:45:25Z",
-        "updated": "2026-12-01T23:04:10Z"
+        "updated": "2026-12-06T13:39:04Z"
     }
 ]
