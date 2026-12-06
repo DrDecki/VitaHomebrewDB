@@ -3859,7 +3859,7 @@
     },
     {
         "name": "PadUnlock",
-        "version": "v.1.0.1",
+        "version": "v.1.0.2",
         "author": "irxd",
         "description": "Plugin that unlocks the PSVITA lock screen with the buttons instead of the touch screen.",
         "id": "4892",
@@ -3871,17 +3871,17 @@
         "source": "https://github.com/irxd/pad-unlock",
         "release_page": "https://github.com/irxd/pad-unlock/releases",
         "trailer": "",
-        "size": "6534",
+        "size": "6991",
         "data_size": "",
-        "hash": "ff11ddef67e2c542c2db67dc59b53301",
+        "hash": "8bdf1d382e4f05d489b07d3c39204310",
         "hash2": "",
         "changelog": "",
         "requirements": "",
         "trophies": "",
         "tags": "",
-        "url": "https://github.com/irxd/pad-unlock/releases/download/v1.0.1/padunlock.skprx",
+        "url": "https://github.com/irxd/pad-unlock/releases/download/v1.0.2/padunlock.skprx",
         "added": "2026-11-20T16:48:06Z",
-        "updated": "2026-11-20T16:48:06Z"
+        "updated": "2026-12-05T13:33:43Z"
     },
     {
         "name": "Bluetooth Turbo",
