@@ -1162,7 +1162,7 @@
     },
     {
         "name": "vitacompanion",
-        "version": "v.1.11",
+        "version": "v.1.12",
         "author": "devnoname120",
         "description": "Development helper plugin.",
         "id": "488",
@@ -1174,17 +1174,17 @@
         "source": "https://github.com/devnoname120/vitacompanion",
         "release_page": "https://github.com/devnoname120/vitacompanion/releases",
         "trailer": "",
-        "size": "46116",
+        "size": "46561",
         "data_size": "0",
-        "hash": "d0852bc455655bd07a6a991f76248ad4",
+        "hash": "54e84fba893e6e806c0967eeee1c5d28",
         "hash2": "",
         "changelog": "",
         "requirements": "",
         "trophies": "0",
         "tags": "",
-        "url": "https://github.com/devnoname120/vitacompanion/releases/download/1.11/vitacompanion.suprx",
+        "url": "https://github.com/devnoname120/vitacompanion/releases/download/1.12/vitacompanion.suprx",
         "added": "2026-08-02T18:45:53Z",
-        "updated": "2026-11-24T20:51:37Z"
+        "updated": "2026-12-07T15:43:58Z"
     },
     {
         "name": "pngshot",
