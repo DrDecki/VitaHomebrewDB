@@ -810,14 +810,14 @@
         "id": "1463",
         "name": "psse-decrypt",
         "author": "OpenPSS",
-        "version": "v.1.0",
+        "version": "v.1.1",
         "description": "Decrypt the PSSE layer of PSM games.",
         "long_description": "Decrypts the PSSE layer of PlayStation Mobile games on PC. A Linux build is in the same release.",
         "changelog": "- First Release",
         "requirements": "",
-        "url": "https://github.com/OpenPSS/psse-decrypt/releases/download/1.0/psse_decrypt.exe",
-        "size": "282523",
-        "hash": "",
+        "url": "https://github.com/OpenPSS/psse-decrypt/releases/download/1.1/psse-decrypt.exe",
+        "size": "181080",
+        "hash": "79ff6ba6349463a721f72c864aac662a",
         "hash2": "",
         "data_size": "0",
         "date": "2023-06-04",
@@ -829,7 +829,8 @@
         "tags": "",
         "trailer": "",
         "trophies": "0",
-        "added": "2026-08-05T22:31:52Z"
+        "added": "2026-08-05T22:31:52Z",
+        "updated": "2026-12-08T15:49:01Z"
     },
     {
         "name": "Crow Country Vita Builder",
