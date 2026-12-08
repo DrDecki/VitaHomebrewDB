@@ -3809,14 +3809,14 @@
         "id": "1828",
         "name": "Engram",
         "author": "chazzarchibald-ops",
-        "version": "v.1.6",
+        "version": "v.2.0",
         "description": "Tweaks for the PSVita's home screen.",
         "long_description": "",
         "changelog": "- First Release",
         "requirements": "",
-        "url": "https://github.com/chazzarchibald-ops/engram-vita/releases/download/1.6/engram.suprx",
-        "size": "60967",
-        "hash": "67fd8dc90a57e0031f46e1b44c80e7e7",
+        "url": "https://github.com/chazzarchibald-ops/engram-vita/releases/download/2.0/engram.suprx",
+        "size": "165559",
+        "hash": "aa05f1d4ad72699471005595ef119322",
         "hash2": "",
         "data_size": "0",
         "date": "2026-11-13",
@@ -3829,7 +3829,7 @@
         "trailer": "",
         "trophies": "0",
         "added": "2026-11-13T21:41:34Z",
-        "updated": "2026-11-20T13:03:40Z"
+        "updated": "2026-12-08T15:48:01Z"
     },
     {
         "name": "DD TouchOnVita",
