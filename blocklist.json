@@ -29,6 +29,10 @@
     {
       "match": "^vitaforge",
       "reason": "Distributes pirated games"
+    },
+    {
+      "match": "^ps ?vita ?hub",
+      "reason": "Distributes pirated games (pulls from VitaForge)"
     }
   ]
 }
