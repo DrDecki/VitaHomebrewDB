@@ -31,21 +31,24 @@ rebuilt from a repository.
 | PC tools | 27 | 27 |
 | **Total** | **1289** | **1289 (100%)** |
 
-The table above counts the catalog as it stood on 2026-07-31. Another 3719 entries
+The table above counts the catalog as it stood on 2026-07-31. Another 3768 entries
 have been added since, from VitaDB, from the authors themselves and from the wider
 scene; those are listed separately in [ADDED.md](ADDED.md).
 
-**56.8 GB** in total.
+**57.6 GB** in total.
 
 | Asset | Recovered |
 | --- | ---: |
 | Metadata | 100% (1289 entries) |
-| Icons | 100% (4044) |
-| Data files | 0 missing |
+| Icons | 100% (4088) |
+| Data files | 5 missing |
 | In-game trophies | 28 sets |
 
-Nothing is missing right now. [WANTED.md](WANTED.md) fills up again
-if a link breaks or an entry turns up without one.
+### Help wanted
+
+**0 downloads and 5 data files are still missing.** They are listed with author, version and file size in [WANTED.md](WANTED.md).
+
+This does not need programming. It needs people who recognise a homebrew by its filename, or who still have the file lying on an old memory card. If you can match even one entry, open an issue: every link restored is an application that stops being lost.
 <!-- /STATS -->
 
 ## Files

@@ -33,6 +33,10 @@
     {
       "match": "^ps ?vita ?hub",
       "reason": "Distributes pirated games (pulls from VitaForge)"
+    },
+    {
+      "match": "^vitacraft",
+      "reason": "Not wanted in the catalog (fork of OptiCraft)"
     }
   ]
 }
