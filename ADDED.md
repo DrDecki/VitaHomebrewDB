@@ -4,7 +4,7 @@ Entries added after 31.07.2026. Some came from VitaDB once it was back, some fro
 their authors, some from elsewhere. Kept separate so the preserved catalog stays
 what it was on the day the service went down.
 
-## PSVITA homebrews (652)
+## PSVITA homebrews (653)
 
 | Name | Author | Version | Size | Download | Links |
 | --- | --- | --- | ---: | --- | --- |
@@ -381,6 +381,7 @@ what it was on the day the service went down.
 | Prince of Persia 3D | xesf | v.0.3.0 | 0.7 MB | [download](https://github.com/xesf/k2boy/releases/download/v0.3.0/k2boy.vpk) | [github](https://github.com/xesf/k2boy) |
 | Prince of Persia Classic | MetalSyntax | v.01.60 | 3.1 MB | [download](https://github.com/MetalSyntax/prince-of-persia-classic-psvita-port/releases/download/v01.60/popclassic.vpk) | [github](https://github.com/MetalSyntax/prince-of-persia-classic-psvita-port) |
 | PS Vita Recovery | DrinkingSubset | v.1.2.6 | 0.7 MB | [download](https://github.com/DrinkingSubset/PS-Vita-Recovery-Menu-Project/releases/download/v1.2.6/VitaRecovery_v1.2.6.vpk) | [github](https://github.com/DrinkingSubset/PS-Vita-Recovery-Menu-Project) |
+| PS5ita | Fanatiikon | v.2.1.0 | 6.1 MB | [download](https://github.com/Fanatiikon/PS5ita/releases/download/v2.1.0/PS5ita.vpk) | [github](https://github.com/Fanatiikon/PS5ita) |
 | Psv Cleaner | theheroGAC | v.1.18 | 0.2 MB | [download](https://github.com/theheroGAC/PSV-Cleaner/releases/download/1.18/PSV_Cleaner.vpk) | [github](https://github.com/theherogac/psv-cleaner) |
 | PSVITAMAN | ObsoleteSony | v.0.1.0 Alpha 3 | 17.4 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/vitadb1586-PSVITAMAN.vpk) | [obsoletesony.com](https://www.obsoletesony.com/jp/psvitaman/) |
 | PSVitaman | Biodam | v.1.0.0 | 0.6 MB | [download](https://github.com/Biodam/psvitaman/releases/download/v1.0.0/PSVitaman.vpk) | [github](https://github.com/Biodam/psvitaman) |
@@ -3799,4 +3800,4 @@ what it was on the day the service went down.
 | The Drifter Vita Builder | xob0t | v.1.5.0 | 0.5 MB | [download](https://github.com/xob0t/the-drifter-vita/releases/download/v1.5.0/the-drifter-vita.zip) | [github](https://github.com/xob0t/the-drifter-vita) |
 | VCI-TOOLS | oestriot | v.1.4.1 | 2.8 MB | [download](https://github.com/oestriot/VCI-TOOLS/releases/download/v1.4.1/vci-tools-windows.zip) | [github](https://github.com/oestriot/VCI-TOOLS) |
 
-3775 entries, 28.0 GB in total.
+3776 entries, 28.0 GB in total.

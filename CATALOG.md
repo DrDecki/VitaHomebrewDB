@@ -3,7 +3,7 @@
 Every entry, with the download it currently points at. The ones added since
 31.07.2026 are also listed on their own in [ADDED.md](ADDED.md).
 
-## PSVITA homebrews (1665)
+## PSVITA homebrews (1666)
 
 | Name | Author | Version | Size | Download | Links |
 | --- | --- | --- | ---: | --- | --- |
@@ -985,6 +985,7 @@ Every entry, with the download it currently points at. The ones added since
 | PS Vita Recovery | DrinkingSubset | v.1.2.6 | 0.7 MB | [download](https://github.com/DrinkingSubset/PS-Vita-Recovery-Menu-Project/releases/download/v1.2.6/VitaRecovery_v1.2.6.vpk) | [github](https://github.com/DrinkingSubset/PS-Vita-Recovery-Menu-Project) |
 | PS Vita Sync | add-le | v.0.01 | 1.0 MB | [download](https://github.com/add-le/ps-vita-sync/releases/download/v0.01/ps_vita_sync.vpk) | [github](https://github.com/add-le/ps-vita-sync) |
 | ps4linkcontrols-gui | keltar | v.0.1 | 0.3 MB | [download](https://github.com/keltar/ps4linkcontrols-gui/releases/download/0.1/ps4linkcontrols-gui.vpk) | [github](https://github.com/keltar/ps4linkcontrols-gui) |
+| PS5ita | Fanatiikon | v.2.1.0 | 6.1 MB | [download](https://github.com/Fanatiikon/PS5ita/releases/download/v2.1.0/PS5ita.vpk) | [github](https://github.com/Fanatiikon/PS5ita) |
 | Psee Demo | aDeCon Production | v.0.1 | 32.3 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/1187-psee.vpk) | [anfloppyarts.com](https://www.anfloppyarts.com/psee) |
 | PSM Manager | Yoti | v.2.1 | 0.2 MB | [download](https://github.com/Yoti/psv_npdrmfix/releases/download/v2.1/PSM_Manager.vpk) | [github](https://github.com/Yoti/psv_npdrmfix) |
 | pSNES | Cpasjuste | v.7.2 | 4.2 MB | [download](https://github.com/Cpasjuste/pemu/releases/download/v7.2/psnes.vpk) | [github](https://github.com/Cpasjuste/pemu) [gbatemp.net](https://gbatemp.net/threads/psnes-a-snes9x-port-for-the-ps-vita.509360/) |
@@ -5087,4 +5088,4 @@ Every entry, with the download it currently points at. The ones added since
 | vita-presence-the-server | TheMightyV | v.0.1 | 3.0 MB | [download](https://github.com/TheMightyV/vita-presence-the-server/releases/download/v.0.1/vita-presence-the-server-win32.exe) | [github](https://github.com/TheMightyV/vita-presence-the-server) |
 | VitaPresence | Electry | v.1.0.0 | 0.7 MB | [download](https://github.com/Electry/VitaPresence/releases/download/v1.0.0/VitaPresence-GUI_v1.0.0_x64.zip) | [github](https://github.com/Electry/VitaPresence) |
 
-5064 entries, 57.7 GB in total.
+5065 entries, 57.7 GB in total.
