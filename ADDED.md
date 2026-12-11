@@ -4,7 +4,7 @@ Entries added after 31.07.2026. Some came from VitaDB once it was back, some fro
 their authors, some from elsewhere. Kept separate so the preserved catalog stays
 what it was on the day the service went down.
 
-## PSVITA homebrews (653)
+## PSVITA homebrews (656)
 
 | Name | Author | Version | Size | Download | Links |
 | --- | --- | --- | ---: | --- | --- |
@@ -79,6 +79,7 @@ what it was on the day the service went down.
 | Carnivores Ice Age | MetalSyntax | v.1.2.0 | 1.2 MB | [download](https://github.com/MetalSyntax/Carnivores-Ice-Age-vita/releases/download/v1.2.0/carnivoresiceage.vpk) | [github](https://github.com/MetalSyntax/Carnivores-Ice-Age-vita) |
 | CarsWorld | ricoman13 | v.1 | 2.8 MB | [download](https://github.com/ricoman13/games-for-the-ps-vita-made-with-ai/releases/download/v1/CarsWorldV5.vpk) | [github](https://github.com/ricoman13/games-for-the-ps-vita-made-with-ai) |
 | Castle Crashers | unclejahjah | v.2026.11.05 | 0.7 MB | [download](https://github.com/unclejahjah/cc-vita/releases/download/v2026.11.05/cc-vita.vpk) | [github](https://github.com/unclejahjah/cc-vita) |
+| Castle of Illusion | usineur | v.1.0 | 4.2 MB | [download](https://github.com/usineur/oz/releases/download/v1.0/oz.vpk) | [github](https://github.com/usineur/oz) |
 | Castle of Illusion | jwfeniello | v.0.12 | 2.7 MB | [download](https://github.com/jwfeniello/Castle-of-Illusion-Vita/releases/download/v0.12/castle_of_illusion_vita.vpk) | [github](https://github.com/jwfeniello/Castle-of-Illusion-Vita) |
 | Castlevania Attack | Rocroverss | v.1.0 | 14.5 MB | [download](https://github.com/Rocroverss/Castlevania-Attack-Demo/releases/download/v1.0/Castlevania.Attack.vpk) | [github](https://github.com/Rocroverss/Castlevania-Attack-Demo) |
 | CEX 2 REX 2.0 | LiEnby | v.2.0.1 | 0.2 MB | [download](https://git.silica.codes/Li/cex-2-rex/releases/download/2.0.1/CEX2REX.vpk) | [git.silica.codes](https://git.silica.codes/Li/cex-2-rex) |
@@ -172,6 +173,7 @@ what it was on the day the service went down.
 | Funky n Frank | SoulTieGames | v.1.0 | 37.3 MB | [download](https://github.com/SoulTieGames/FunkynFrank-Vita/releases/download/psVita/FunkynFrank_Vita1.0.VPK) | [github](https://github.com/SoulTieGames/FunkynFrank-Vita) |
 | Fury3 | StaticLift | v.1.01 | 3.0 MB | [download](https://github.com/StaticLift/fury3/releases/download/v1.01/fury3.vpk) | [github](https://github.com/StaticLift/fury3) |
 | Galaxy on Fire 3D | Alberwood | v.01.01 | 2.5 MB | [download](https://github.com/Alberwood/gofvita/releases/download/v01.01/Galaxy.on.Fire.vpk) | [github](https://github.com/Alberwood/gofvita) |
+| GameNexumVita | Paxrisen | v.1.0 | 4.8 MB | [download](https://github.com/Paxrisen/GameNexumVita/releases/download/GameNexumVita-1.0/GameNexumVita_v1.0.vpk) | [github](https://github.com/Paxrisen/GameNexumVita) |
 | Gateway to the Savage Frontier | beaufortribbons | v.0.1 | 1.6 MB | [download](https://github.com/beaufortribbons/goldbox-vita/releases/download/v0.1/gateway.vpk) | [github](https://github.com/beaufortribbons/goldbox-vita) |
 | GBS | camzer | v.1.2.0 | 11.1 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/gbs-1.2.0.vpk) | [gitlab](https://gitlab.com/camzer/gbs) |
 | GCToolKit | oestriot | v.1.9 | 2.0 MB | [download](https://github.com/oestriot/GcToolKit/releases/download/v1.9/GcToolKit.vpk) | [github](https://github.com/oestriot/GcToolKit) |
@@ -488,6 +490,7 @@ what it was on the day the service went down.
 | Super Mario Galaxy (Producdevity) | Producdevity | v.2.0 | 8.2 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/Galaxy-Vita.vpk) | [github](https://github.com/Producdevity/SuperMarioGalaxyVita) |
 | Super Mario Strikers Vita | robin994 | v.1.5.0 | 3.7 MB | [download](https://github.com/robin994/strikersVita/releases/download/v1.5.0/strikers_vita.vpk) | [github](https://github.com/robin994/strikersVita) |
 | Super Metroid Recomp | DarthSully | v.0.4.0 | 20.1 MB | [download](https://github.com/DarthSully/SuperMetroid-Slopified-Vita-Port/releases/download/0.4.0/SuperMetroid-Vita-r21.vpk) | [github](https://github.com/DarthSully/SuperMetroid-Slopified-Vita-Port) |
+| Super Monkey Ball 2 | hypnomalice | v.0.1.0-preview.1 | 2.5 MB | [download](https://github.com/hypnomalice/Super-Vita-Ball-2/releases/download/v0.1.0-preview.1/Super.Monkey.Ball.2.vpk) | [github](https://github.com/hypnomalice/Super-Vita-Ball-2) |
 | SuperTux (DrDecki) | DrDecki | v.1.0 | 5.7 MB | [download](https://github.com/DrDecki/supertux-vita/releases/download/v1.0/supertux2.vpk) | [github](https://github.com/DrDecki/supertux-vita) |
 | SuperTux (effL) | git-effl | v.0.40 | 80.1 MB | [download](https://github.com/git-effl/supertux-vita/releases/download/v0.40/supertux-vita.vpk) | [github](https://github.com/git-effl/supertux-vita) |
 | SuperTux Classic | theheroGAC | v.1.04 | 10.0 MB | [download](https://github.com/theheroGAC/SuperTux-PSVITA/releases/download/1.04/SuperTux-PSVITA.vpk) | [github](https://github.com/theheroGAC/SuperTux-PSVITA) |
@@ -3800,4 +3803,4 @@ what it was on the day the service went down.
 | The Drifter Vita Builder | xob0t | v.1.5.0 | 0.5 MB | [download](https://github.com/xob0t/the-drifter-vita/releases/download/v1.5.0/the-drifter-vita.zip) | [github](https://github.com/xob0t/the-drifter-vita) |
 | VCI-TOOLS | oestriot | v.1.4.1 | 2.8 MB | [download](https://github.com/oestriot/VCI-TOOLS/releases/download/v1.4.1/vci-tools-windows.zip) | [github](https://github.com/oestriot/VCI-TOOLS) |
 
-3776 entries, 28.0 GB in total.
+3779 entries, 28.0 GB in total.

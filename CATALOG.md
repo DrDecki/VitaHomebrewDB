@@ -3,7 +3,7 @@
 Every entry, with the download it currently points at. The ones added since
 31.07.2026 are also listed on their own in [ADDED.md](ADDED.md).
 
-## PSVITA homebrews (1666)
+## PSVITA homebrews (1669)
 
 | Name | Author | Version | Size | Download | Links |
 | --- | --- | --- | ---: | --- | --- |
@@ -205,6 +205,7 @@ Every entry, with the download it currently points at. The ones added since
 | CarsWorld | ricoman13 | v.1 | 2.8 MB | [download](https://github.com/ricoman13/games-for-the-ps-vita-made-with-ai/releases/download/v1/CarsWorldV5.vpk) | [github](https://github.com/ricoman13/games-for-the-ps-vita-made-with-ai) |
 | Cartoon Combatt: Flying Circus | MRKane | v.0.45.5 Beta | 39.2 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/1159-CCFCVitaBuild.vpk) | [itch.io](https://mrkane.itch.io/cartoon-combatt-flying-circus) |
 | Castle Crashers | unclejahjah | v.2026.11.05 | 0.7 MB | [download](https://github.com/unclejahjah/cc-vita/releases/download/v2026.11.05/cc-vita.vpk) | [github](https://github.com/unclejahjah/cc-vita) |
+| Castle of Illusion | usineur | v.1.0 | 4.2 MB | [download](https://github.com/usineur/oz/releases/download/v1.0/oz.vpk) | [github](https://github.com/usineur/oz) |
 | Castle of Illusion | jwfeniello | v.0.12 | 2.7 MB | [download](https://github.com/jwfeniello/Castle-of-Illusion-Vita/releases/download/v0.12/castle_of_illusion_vita.vpk) | [github](https://github.com/jwfeniello/Castle-of-Illusion-Vita) |
 | Castlevania Attack | Rocroverss | v.1.0 | 14.5 MB | [download](https://github.com/Rocroverss/Castlevania-Attack-Demo/releases/download/v1.0/Castlevania.Attack.vpk) | [github](https://github.com/Rocroverss/Castlevania-Attack-Demo) |
 | Cat Quest Vita | PatnosDD | v.1.0 | 16.4 MB | [download](https://github.com/PatnosDD/Cat-Quest-Ps-Vita/releases/download/V1.0/CatQuest.vpk) | [github](https://github.com/PatnosDD/Cat-Quest-Ps-Vita) |
@@ -489,6 +490,7 @@ Every entry, with the download it currently points at. The ones added since
 | Galaxy on Fire 3D | Alberwood | v.01.01 | 2.5 MB | [download](https://github.com/Alberwood/gofvita/releases/download/v01.01/Galaxy.on.Fire.vpk) | [github](https://github.com/Alberwood/gofvita) |
 | Game of Life | Ruben_Wolfe | v.1.0 | 0.9 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/139-gameoflife.vpk) | [wololo.net](https://wololo.net/talk/viewtopic.php?f=116&t=46172) |
 | Game Shrinker | Dakor | v.1.1 | 0.4 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/97-game_shrinker.vpk) | — |
+| GameNexumVita | Paxrisen | v.1.0 | 4.8 MB | [download](https://github.com/Paxrisen/GameNexumVita/releases/download/GameNexumVita-1.0/GameNexumVita_v1.0.vpk) | [github](https://github.com/Paxrisen/GameNexumVita) |
 | Garfield's Wild Ride Vita | memory-hunter | v.1.0 | 2.4 MB | [download](https://github.com/memory-hunter/garfield-wild-ride-vita/releases/download/1.0/garfield.vpk) | [github](https://github.com/memory-hunter/garfield-wild-ride-vita) |
 | Gateway to the Savage Frontier | beaufortribbons | v.0.1 | 1.6 MB | [download](https://github.com/beaufortribbons/goldbox-vita/releases/download/v0.1/gateway.vpk) | [github](https://github.com/beaufortribbons/goldbox-vita) |
 | Gato Roboto | m1s3ry | v.1.0.1 | 2.7 MB | [download](https://github.com/m1s3ry/gato-roboto-vita/releases/download/v1.0.1/Gato_Roboto_v1.0.0.VPK) | [github](https://github.com/m1s3ry/gato-roboto-vita) |
@@ -1265,6 +1267,7 @@ Every entry, with the download it currently points at. The ones added since
 | Super Mario World Vita | Rinnegatamante | v.1.1.1 | 1.5 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/1215-smworld.vpk) | [github](https://github.com/Rinnegatamante/smw) [psx-place.com](https://www.psx-place.com/threads/release-super-mario-world-vita-port-of-a-reverse-engineering-project-for-super-mario-world.43964/) |
 | Super Mega Runners Vita | RegularCharacter07 | v.1.00 | 14.1 MB | [download](https://github.com/RegularCharacter07/SuperMegaRunnersVita/releases/download/1.0/smrun.vpk) | [github](https://github.com/RegularCharacter07/SuperMegaRunnersVita) |
 | Super Metroid Recomp | DarthSully | v.0.4.0 | 20.1 MB | [download](https://github.com/DarthSully/SuperMetroid-Slopified-Vita-Port/releases/download/0.4.0/SuperMetroid-Vita-r21.vpk) | [github](https://github.com/DarthSully/SuperMetroid-Slopified-Vita-Port) |
+| Super Monkey Ball 2 | hypnomalice | v.0.1.0-preview.1 | 2.5 MB | [download](https://github.com/hypnomalice/Super-Vita-Ball-2/releases/download/v0.1.0-preview.1/Super.Monkey.Ball.2.vpk) | [github](https://github.com/hypnomalice/Super-Vita-Ball-2) |
 | Super Pixel Run | RetroGamer74 | v.1.0 | 27.8 MB | [download](https://github.com/RetroGamer74/SuperPixelRun/releases/download/1.0/buildspr.vpk) | [github](https://github.com/RetroGamer74/SuperPixelRun/releases) |
 | Super Pop-up Blocker 2000 | PatchesDoggo | Draft | 47.7 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/761-psvdraft.vpk) | [itch.io](https://patchesdoggo.itch.io/super-pop-up-blocker-2000) |
 | Superfluous Returnz Vita | Rinnegatamante | v.0.5 | 2.1 MB | [download](https://github.com/Rinnegatamante/superfluous-vita/releases/download/v.0.5/superfluous.vpk) | [github](https://github.com/Rinnegatamante/superfluous-vita) |
@@ -5088,4 +5091,4 @@ Every entry, with the download it currently points at. The ones added since
 | vita-presence-the-server | TheMightyV | v.0.1 | 3.0 MB | [download](https://github.com/TheMightyV/vita-presence-the-server/releases/download/v.0.1/vita-presence-the-server-win32.exe) | [github](https://github.com/TheMightyV/vita-presence-the-server) |
 | VitaPresence | Electry | v.1.0.0 | 0.7 MB | [download](https://github.com/Electry/VitaPresence/releases/download/v1.0.0/VitaPresence-GUI_v1.0.0_x64.zip) | [github](https://github.com/Electry/VitaPresence) |
 
-5065 entries, 57.7 GB in total.
+5068 entries, 57.7 GB in total.
