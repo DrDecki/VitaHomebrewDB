@@ -4,10 +4,14 @@
 # Vita homebrews with a VPK in their GitHub release point at that release.
 # Everything else is taken over from VitaDB as it is.
 # Skipped: blocklist entries, Gameloft and nightly-only entries.
-import datetime, hashlib, json, os, re, subprocess, sys, time, urllib.request
+# VitaDB download links (get_hb_url.php) are replaced by the GitHub asset they
+# point at, or by a copy in the mirror release.
+# python3 tools/vitadb_sync.py --fix-urls does that for entries already in the catalog.
+import datetime, hashlib, json, os, re, subprocess, sys, tempfile, time, urllib.parse, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
+sys.path.insert(0, os.path.join(ROOT, 'tools'))
 WRITE = '--write' in sys.argv
 ONLY = sys.argv[sys.argv.index('--only') + 1] if '--only' in sys.argv else None
 VDB = 'https://www.rinnegatamante.eu/vitadb/'
@@ -76,6 +80,56 @@ def icon_from(v, f):
     return PLACEHOLDER.get(f, '')
 
 
+class _Chain(urllib.request.HTTPRedirectHandler):
+    def __init__(self):
+        self.urls = []
+
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        self.urls.append(newurl)
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
+def resolve(url, tag):
+    """Return (url, size, md5) for a VitaDB download link: the GitHub asset it
+    redirects to, or a copy uploaded to the mirror release. size/md5 are None
+    when the file was not downloaded."""
+    ch = _Chain()
+    r = urllib.request.build_opener(ch).open(urllib.request.Request(url, headers={'User-Agent': 'VitaHomebrewDB'}), timeout=900)
+    gh_asset = next((u for u in ch.urls if re.match(r'https://github\.com/[^/]+/[^/]+/releases/download/', u)), None)
+    if gh_asset:
+        r.close()
+        return gh_asset, None, None
+    final = r.geturl()
+    if 'text/html' in (r.headers.get('Content-Type') or ''):
+        r.close()
+        raise ValueError('web page instead of a file: ' + final[:80])
+    data = r.read()
+    base = os.path.basename(urllib.parse.unquote(urllib.parse.urlparse(final).path)) or 'download.bin'
+    p = os.path.join(tempfile.gettempdir(), re.sub(r'[^A-Za-z0-9._-]+', '_', tag + '-' + base))
+    open(p, 'wb').write(data)
+    from media import mirror_upload
+    m = mirror_upload(p)
+    os.unlink(p)
+    if not m:
+        raise ValueError('mirror upload failed')
+    return m, str(len(data)), hashlib.md5(data).hexdigest()
+
+
+def fix_url(e):
+    """Replace a get_hb_url link in entry e. Returns an error text or None."""
+    if 'get_hb_url' not in (e.get('url') or ''):
+        return None
+    m = re.search(r'id=(\d+)', e['url'])
+    try:
+        u, size, md5 = resolve(e['url'], 'vitadb%s' % (m.group(1) if m else e['id']))
+    except Exception as x:
+        return str(x)
+    e['url'] = u
+    if size:
+        e['size'], e['hash'] = size, md5
+    return None
+
+
 def take_over(v, label, author):
     f = EP[label][1]
     d = load(f)
@@ -96,9 +150,25 @@ def take_over(v, label, author):
         e['updated'] = ''
     if 'icon' in keys:
         e['icon'] = icon_from(v, f)
+    err = fix_url(e)
+    if err:
+        print('        Download-Link bleibt bei VitaDB: %s' % err)
     d.insert(0, e)
     save(f, d)
     return e['id'], f
+
+
+def pick_asset(rel, name):
+    """The VPK of the newest release whose file name fits the entry name best
+    (one repository can ship several games, like HeartGold and SoulSilver)."""
+    words = lambda t: set(re.findall(r'[a-z0-9]+', t.lower())) - {'vita', 'psvita', 'ps', 'port', 'vpk'}
+    for r in rel:
+        if r.get('draft'):
+            continue
+        c = [a for a in r.get('assets', []) if a['name'].lower().endswith('.vpk') and not BAD.search(a['name'])]
+        if c:
+            return r, max(c, key=lambda a: len(words(name) & words(a['name'])))
+    return None
 
 
 def from_release(v, name, author, repo, best):
@@ -120,6 +190,19 @@ def from_release(v, name, author, repo, best):
     last = ((out.stdout + out.stderr).strip().splitlines() or ['?'])[-1]
     return out.returncode == 0, ver, last
 
+
+if '--fix-urls' in sys.argv:
+    for f in FILES:
+        d = load(f)
+        hit = False
+        for e in d:
+            if 'get_hb_url' in (e.get('url') or ''):
+                err = fix_url(e)
+                hit = hit or not err
+                print('  %-6s %-34s %s' % ('FEHLER' if err else 'OK', e['name'][:34], err or e['url'][:90]), flush=True)
+        if hit:
+            save(f, d)
+    sys.exit(0)
 
 subprocess.run(['python3', 'watch_vitadb.py'], capture_output=True)
 if not os.path.exists('vitadb_issue.md'):
@@ -152,9 +235,7 @@ for name, author, label, datum, src in neu:
     repo = re.sub(r'(\.git)?/*$', '', m.group(1)) if m else None
     best = None
     if label == 'Vita homebrews' and repo:
-        rel = gh('repos/%s/releases?per_page=3' % repo) or []
-        best = next(((r, a) for r in rel if not r.get('draft') for a in r.get('assets', [])
-                     if a['name'].lower().endswith('.vpk') and not BAD.search(a['name'])), None)
+        best = pick_asset(gh('repos/%s/releases?per_page=3' % repo) or [], name)
     if not WRITE:
         print('  OK    %-34s %s' % (name[:34], 'GitHub-Release' if best else 'von VitaDB (%s)' % label))
         continue
