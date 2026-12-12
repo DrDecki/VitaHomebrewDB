@@ -7565,7 +7565,7 @@
         "data_size": "0",
         "hash": "b1ee024968272b52aced666ce339da60",
         "hash2": "",
-        "changelog": "- First Release",
+        "changelog": "- [HOTFIX] Restored acceleration and braking on the right stick. The left stick keeps its steering and menu navigation controls.\n- [HOTFIX] Fixed a Free Roam vehicle cache issue that could hide a nearby car while its minimap marker remained visible.",
         "requirements": "- Game Data Files: your own copy of the original game",
         "trophies": "0",
         "tags": "",
@@ -7573,7 +7573,7 @@
         "url": "https://pacmanics.com/ps-vita/nfs-underground-2/nfsu2-vita-v0.4.2-20261212.vpk",
         "data": "",
         "added": "2026-11-19T20:27:02Z",
-        "updated": "2026-12-12T17:27:11Z"
+        "updated": "2026-12-12T17:42:45Z"
     },
     {
         "name": "GBS",
