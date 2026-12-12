@@ -40,7 +40,7 @@ scene; those are listed separately in [ADDED.md](ADDED.md).
 | Asset | Recovered |
 | --- | ---: |
 | Metadata | 100% (1289 entries) |
-| Icons | 100% (4099) |
+| Icons | 100% (4100) |
 | Data files | 5 missing |
 | In-game trophies | 28 sets |
 
