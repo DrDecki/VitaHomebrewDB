@@ -96,7 +96,7 @@ for label, ep, datei in ENDPOINTS:
             if treffer and tid and treffer.get('titleid') and treffer['titleid'].upper() != tid and norm(treffer.get('author'))[:4] != au:
                 treffer = None
         if not treffer:
-            if str(a.get('id')) in NIGHTLY_ONLY:
+            if str(a.get('id')) in NIGHTLY_ONLY or 'nightly' in (a.get('version') or '').lower():
                 continue
             neu_alle.append((label, a))
             continue
@@ -113,6 +113,8 @@ for label, ep, datei in ENDPOINTS:
             treffer['_gemeldet'] = True
             upd_alle.append((label, a, treffer))
 
+# newer versions are taken over by tools/vitadb_updates.py in check-updates.yml
+upd_alle = []
 lines = []
 if neu_alle:
     lines.append('## New on VitaDB\n')
