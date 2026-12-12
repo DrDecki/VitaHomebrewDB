@@ -231,7 +231,7 @@ what it was on the day the service went down.
 | Jagged Alliance 2 | wargabcy | v.0.1.2-beta | 18.3 MB | [download](https://github.com/wargabcy/ja2-vita/releases/download/vita-v0.1.2-beta/ja2.vpk) | [github](https://github.com/wargabcy/ja2-vita) |
 | JAVITA: Jedi Academy | NDRWhun | v.1.1.0 | 3.7 MB | [download](https://github.com/NDRWhun/JAVITA/releases/download/release-1.1.0/JAVITA.vpk) | [github](https://github.com/NDRWhun/JAVITA) |
 | JaVitaScript Snake | largepelotas | v.1.2.0 | 1.6 MB | [download](https://github.com/largepelotas/JaVitaScript-Snake/releases/download/v1.2.0/snake.vpk) | [github](https://github.com/largepelotas/JaVitaScript-Snake) |
-| Jazz² Resurrection | deathkiller | Nightly 2026-12-10 (86ff7fa) | 9.3 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/jazz2-resurrection.vpk) | [github](https://github.com/deathkiller/jazz2-native) |
+| Jazz² Resurrection | deathkiller | Nightly 2026-12-11 (1734233) | 9.3 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/jazz2-resurrection.vpk) | [github](https://github.com/deathkiller/jazz2-native) |
 | Jill-EX | JJXB | v.1.02 | 1.5 MB | [download](https://github.com/JJXB/Jill-EX/releases/download/1.02/jill.vpk) | [github](https://github.com/JJXB/Jill-EX) |
 | JK2VITA: Jedi Outcast | NDRWhun | v.release-1.0.1 | 3.3 MB | [download](https://github.com/NDRWhun/JK2VITA/releases/download/release-1.0.1/JK2VITA_1.0.1.vpk) | [github](https://github.com/NDRWhun/JK2VITA) |
 | Kabuto Park | Brendonm17 | v.1.0.0 | 17.3 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/KabutoPark_Vita.vpk) | [itch.io](https://brendonm17.itch.io/kabuto-park-vita) |
