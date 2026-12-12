@@ -6753,7 +6753,7 @@
     {
         "name": "Jazz² Resurrection",
         "icon": "16ecdd2ef720a20c311dc809707dc1e7a655015fbb825e9c283ba514c3ddcc56.png",
-        "version": "Nightly 2026-12-11 (1734233)",
+        "version": "Nightly 2026-12-12 (2b048be)",
         "author": "deathkiller",
         "type": "2",
         "description": "Open-source reimplementation of Jazz Jackrabbit 2 for PSVITA.",
@@ -6767,9 +6767,9 @@
         "source": "https://github.com/deathkiller/jazz2-native",
         "release_page": "https://github.com/deathkiller/jazz2-native/actions",
         "trailer": "",
-        "size": "9742230",
+        "size": "9752945",
         "data_size": "0",
-        "hash": "e90a09140f28ddc36cd6cf3b5c740ddc",
+        "hash": "d3d68b7ab4e87b85d725d23532401185",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "- Game Data Files: your own copy of Jazz Jackrabbit 2",
@@ -6779,7 +6779,7 @@
         "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/jazz2-resurrection.vpk",
         "data": "",
         "added": "2026-11-21T23:01:09Z",
-        "updated": "2026-12-12T02:41:21Z"
+        "updated": "2026-12-12T18:40:04Z"
     },
     {
         "name": "Engram Installer",
@@ -19534,9 +19534,9 @@
         "source": "https://github.com/isledecomp/isle-portable",
         "release_page": "https://github.com/isledecomp/isle-portable/releases",
         "trailer": "",
-        "size": "7202803",
+        "size": "7204819",
         "data_size": "0",
-        "hash": "21b03779f79930f562cf53805b81aa7e",
+        "hash": "5335958117f2f34e4b3b78403c3e426c",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "- Game Data Files: LEGO Island (1997) in ux0:data/isledecomp",
@@ -19547,7 +19547,7 @@
         "data": "",
         "requirements_checked": "1",
         "added": "2026-08-05T20:25:32Z",
-        "updated": "2026-12-10T14:40:03Z"
+        "updated": "2026-12-12T18:39:01Z"
     },
     {
         "name": "Minecraft: Story Mode",
