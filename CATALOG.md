@@ -3,7 +3,7 @@
 Every entry, with the download it currently points at. The ones added since
 31.07.2026 are also listed on their own in [ADDED.md](ADDED.md).
 
-## PSVITA homebrews (1669)
+## PSVITA homebrews (1670)
 
 | Name | Author | Version | Size | Download | Links |
 | --- | --- | --- | ---: | --- | --- |
@@ -822,6 +822,7 @@ Every entry, with the download it currently points at. The ones added since
 | NewF3tas (Tale of Two Wastelands) | Fuxkhead | v.0.1.0 | 13.3 MB | [download](https://github.com/Fuxkhead/NewF3tas/releases/download/v0.1.0/NewF3tas.vpk) | [github](https://github.com/Fuxkhead/NewF3tas) |
 | NextBot For PSVita | soykhaler | v.0.2 | 32.5 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/1155-nextbot-for-psvita-0.2.vpk) | [itch.io](https://soykhaler.itch.io/nextbots-for-psvita) |
 | NFS Carbon | Swisha33 | v.0.7.0 | 15.5 MB | [download](https://github.com/Swisha33/NFSCVita/releases/download/v0.7.0/NFSCVita.vpk) | [github](https://github.com/Swisha33/NFSCVita) |
+| NFS Collection | tmorache | v.1.1.0 | 25.2 MB | [download](https://github.com/tmorache/nfs-collection/releases/download/v1.1.0/NFS-Collection-1.1.0.vpk) | [github](https://github.com/tmorache/nfs-collection) |
 | NFS Hot Pursuit 2 (elmnt22) | elmnt22 | v.0.1.4-alpha | 4.1 MB | [download](https://github.com/elmnt22/vita-nfshp2/releases/download/v0.1.4-alpha/NFSHP2.vpk) | [github](https://github.com/elmnt22/vita-nfshp2) |
 | NFS II SE Recompiled | veitorman | v.1.0.0 | 3.4 MB | [download](https://github.com/veitorman/nfs2se-vita/releases/download/v1.0.0/nfs2se-vita-v1.vpk) | [github](https://github.com/veitorman/nfs2se-vita) |
 | NFS Most Wanted (germanalvarez15) | germanalvarez15 | v.1.7.0 | 3.5 MB | [download](https://github.com/germanalvarez15/nfsmw-vita/releases/download/1.7.0/nfsmw.vpk) | [github](https://github.com/germanalvarez15/nfsmw-vita) |
@@ -5091,4 +5092,4 @@ Every entry, with the download it currently points at. The ones added since
 | vita-presence-the-server | TheMightyV | v.0.1 | 3.0 MB | [download](https://github.com/TheMightyV/vita-presence-the-server/releases/download/v.0.1/vita-presence-the-server-win32.exe) | [github](https://github.com/TheMightyV/vita-presence-the-server) |
 | VitaPresence | Electry | v.1.0.0 | 0.7 MB | [download](https://github.com/Electry/VitaPresence/releases/download/v1.0.0/VitaPresence-GUI_v1.0.0_x64.zip) | [github](https://github.com/Electry/VitaPresence) |
 
-5068 entries, 57.7 GB in total.
+5069 entries, 57.7 GB in total.

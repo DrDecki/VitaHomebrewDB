@@ -30,9 +30,10 @@ for ep in ('list_hbs_by_titleid', 'list_plugins_json', 'list_psp_hbs_json', 'lis
     for v in lst:
         _c = by_tid.get((v.get('titleid') or '').upper(), [])
         hit = next((x for x in _c if norm(x[1]['name']) == norm(v['name'])), None) or next((x for x in _c if same_author(x[1].get('author'), v.get('author')) and norm(x[1]['name'])[:6] == norm(v['name'])[:6] and len(_c) == 1), None)
+        strong = bool(hit)
         if not hit:
             r = by_repo.get(rep(v.get('source'))) or by_repo.get(rep(v.get('release_page')))
-            if r and norm(r[1]['name'])[:6] == norm(v['name'])[:6]: hit = r
+            if r and norm(r[1]['name'])[:6] == norm(v['name'])[:6]: hit = r; strong = True
         if not hit: hit = by_name.get(norm(v['name']))
         if not hit and str(v.get('id')) in by_id and norm(by_id[str(v['id'])][1]['name'])[:4] == norm(v['name'])[:4]: hit = by_id[str(v['id'])]
         if not hit: continue
@@ -41,7 +42,8 @@ for ep in ('list_hbs_by_titleid', 'list_plugins_json', 'list_psp_hbs_json', 'lis
         if 'nightly' in ver.lower() or re.search(r'\d{4}-\d{2}-\d{2}', ver): continue
         nv, ov = vn(ver), vn(a.get('version'))
         if not (nv and ov and nv > ov) or [x for x in nv if x] == [x for x in ov if x]: continue
-        if not same_author(a.get('author'), v.get('author')) or blocked(a['name'], a.get('author'), a.get('source')): continue
+        # title ID plus name, or the same repository, is enough: authors were renamed to the repo owner
+        if (not strong and not same_author(a.get('author'), v.get('author'))) or blocked(a['name'], a.get('author'), a.get('source')): continue
         url = v.get('url') or ''
         if not url: continue
         if not url.startswith('http'): url = 'https://www.rinnegatamante.eu/vitadb/' + url.lstrip('/')

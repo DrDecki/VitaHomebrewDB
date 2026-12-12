@@ -4,7 +4,7 @@ Entries added after 31.07.2026. Some came from VitaDB once it was back, some fro
 their authors, some from elsewhere. Kept separate so the preserved catalog stays
 what it was on the day the service went down.
 
-## PSVITA homebrews (656)
+## PSVITA homebrews (657)
 
 | Name | Author | Version | Size | Download | Links |
 | --- | --- | --- | ---: | --- | --- |
@@ -311,6 +311,7 @@ what it was on the day the service went down.
 | New Vitas | elpepi21 | v.0.5.0 | 14.4 MB | [download](https://github.com/elpepi21/NVForever/releases/download/v0.5.0/newvitas-v0.5.0.vpk) | [github](https://github.com/elpepi21/NVForever) |
 | NewF3tas (Tale of Two Wastelands) | Fuxkhead | v.0.1.0 | 13.3 MB | [download](https://github.com/Fuxkhead/NewF3tas/releases/download/v0.1.0/NewF3tas.vpk) | [github](https://github.com/Fuxkhead/NewF3tas) |
 | NFS Carbon | Swisha33 | v.0.7.0 | 15.5 MB | [download](https://github.com/Swisha33/NFSCVita/releases/download/v0.7.0/NFSCVita.vpk) | [github](https://github.com/Swisha33/NFSCVita) |
+| NFS Collection | tmorache | v.1.1.0 | 25.2 MB | [download](https://github.com/tmorache/nfs-collection/releases/download/v1.1.0/NFS-Collection-1.1.0.vpk) | [github](https://github.com/tmorache/nfs-collection) |
 | NFS Hot Pursuit 2 (elmnt22) | elmnt22 | v.0.1.4-alpha | 4.1 MB | [download](https://github.com/elmnt22/vita-nfshp2/releases/download/v0.1.4-alpha/NFSHP2.vpk) | [github](https://github.com/elmnt22/vita-nfshp2) |
 | NFS II SE Recompiled | veitorman | v.1.0.0 | 3.4 MB | [download](https://github.com/veitorman/nfs2se-vita/releases/download/v1.0.0/nfs2se-vita-v1.vpk) | [github](https://github.com/veitorman/nfs2se-vita) |
 | NFS Most Wanted (germanalvarez15) | germanalvarez15 | v.1.7.0 | 3.5 MB | [download](https://github.com/germanalvarez15/nfsmw-vita/releases/download/1.7.0/nfsmw.vpk) | [github](https://github.com/germanalvarez15/nfsmw-vita) |
@@ -3803,4 +3804,4 @@ what it was on the day the service went down.
 | The Drifter Vita Builder | xob0t | v.1.5.0 | 0.5 MB | [download](https://github.com/xob0t/the-drifter-vita/releases/download/v1.5.0/the-drifter-vita.zip) | [github](https://github.com/xob0t/the-drifter-vita) |
 | VCI-TOOLS | oestriot | v.1.4.1 | 2.8 MB | [download](https://github.com/oestriot/VCI-TOOLS/releases/download/v1.4.1/vci-tools-windows.zip) | [github](https://github.com/oestriot/VCI-TOOLS) |
 
-3779 entries, 28.0 GB in total.
+3780 entries, 28.0 GB in total.
