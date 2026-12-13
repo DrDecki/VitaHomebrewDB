@@ -6839,7 +6839,7 @@
     {
         "name": "Nazi Zombies: Portable",
         "icon": "6bc749208768686bfdca6c2c463fa25a5468c64ae17d2f9d221304e8e7b5f7e6.png",
-        "version": "Nightly 2026-12-02",
+        "version": "Nightly 2026-12-12",
         "author": "NZP Team",
         "type": "2",
         "description": "Nazi Zombies: Portable, a fan-made zombies game on a Quake engine, for PSVITA.",
@@ -6853,9 +6853,9 @@
         "source": "https://github.com/nzp-team/nzportable",
         "release_page": "https://github.com/nzp-team/nzportable/actions",
         "trailer": "",
-        "size": "2870215",
-        "data_size": "81614834",
-        "hash": "bee2cb5da47a202d6ab2dd75174e2d17",
+        "size": "2871551",
+        "data_size": "81625596",
+        "hash": "5cdf980796306b542a57cbdfefcd844f",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "- Data files: extract the data archive to ux0:data/",
@@ -6865,7 +6865,7 @@
         "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/nzportable-vita.vpk",
         "data": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/nzportable-vita-data.zip",
         "added": "2026-11-22T16:51:20Z",
-        "updated": "2026-12-03T02:50:29Z"
+        "updated": "2026-12-13T09:14:40Z"
     },
     {
         "name": "Star Swarm",
@@ -7053,7 +7053,7 @@
     {
         "name": "Jazz² Resurrection",
         "icon": "16ecdd2ef720a20c311dc809707dc1e7a655015fbb825e9c283ba514c3ddcc56.png",
-        "version": "Nightly 2026-12-12 (2b048be)",
+        "version": "Nightly 2026-12-12 (c430428)",
         "author": "deathkiller",
         "type": "2",
         "description": "Open-source reimplementation of Jazz Jackrabbit 2 for PSVITA.",
@@ -7067,9 +7067,9 @@
         "source": "https://github.com/deathkiller/jazz2-native",
         "release_page": "https://github.com/deathkiller/jazz2-native/actions",
         "trailer": "",
-        "size": "9752945",
+        "size": "9755411",
         "data_size": "0",
-        "hash": "d3d68b7ab4e87b85d725d23532401185",
+        "hash": "dddf34abbd9cd94d63d0ccf44540c1e3",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "- Game Data Files: your own copy of Jazz Jackrabbit 2",
@@ -7079,7 +7079,7 @@
         "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/jazz2-resurrection.vpk",
         "data": "",
         "added": "2026-11-21T23:01:09Z",
-        "updated": "2026-12-12T18:40:04Z"
+        "updated": "2026-12-13T09:13:33Z"
     },
     {
         "name": "Engram Installer",
