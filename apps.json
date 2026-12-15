@@ -6986,7 +6986,7 @@
     {
         "name": "DaedalusX64 Vita",
         "icon": "60c60207d3042086a19c85b629f3d15ff3c94afa50584e54887512477e5cd1dd.png",
-        "version": "Nightly 2026-11-24",
+        "version": "Nightly 2026-12-15",
         "author": "Rinnegatamante",
         "type": "5",
         "description": "Nintendo 64 emulator for PSVita, a port of DaedalusX64 through vitaGL.",
@@ -7000,9 +7000,9 @@
         "source": "https://github.com/Rinnegatamante/DaedalusX64-vitaGL",
         "release_page": "https://github.com/Rinnegatamante/DaedalusX64-vitaGL/releases",
         "trailer": "",
-        "size": "3152182",
+        "size": "3162175",
         "data_size": "0",
-        "hash": "ae06dd38ba00cdacb3902795c0a910c6",
+        "hash": "0622e1088af43501dd4ac090a414f783",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "- libshacccg.suprx in ur0:data",
@@ -7011,7 +7011,8 @@
         "score": "0",
         "url": "https://github.com/Rinnegatamante/DaedalusX64-vitaGL/releases/download/Nightly/DaedalusX64.vpk",
         "data": "",
-        "added": "2026-11-24T00:04:42Z"
+        "added": "2026-11-24T00:04:42Z",
+        "updated": "2026-12-15T15:31:44Z"
     },
     {
         "name": "Time Machine",
@@ -20614,9 +20615,9 @@
         "source": "https://github.com/isledecomp/isle-portable",
         "release_page": "https://github.com/isledecomp/isle-portable/releases",
         "trailer": "",
-        "size": "7204819",
+        "size": "7206117",
         "data_size": "0",
-        "hash": "5335958117f2f34e4b3b78403c3e426c",
+        "hash": "dc9083b31e089d60a04a631ebdbd8c9e",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "- Game Data Files: LEGO Island (1997) in ux0:data/isledecomp",
@@ -20627,7 +20628,7 @@
         "data": "",
         "requirements_checked": "1",
         "added": "2026-08-05T20:25:32Z",
-        "updated": "2026-12-12T18:39:01Z"
+        "updated": "2026-12-15T15:32:44Z"
     },
     {
         "name": "Minecraft: Story Mode",
