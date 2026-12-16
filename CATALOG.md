@@ -3,7 +3,7 @@
 Every entry, with the download it currently points at. The ones added since
 31.07.2026 are also listed on their own in [ADDED.md](ADDED.md).
 
-## PSVITA homebrews (1722)
+## PSVITA homebrews (1724)
 
 | Name | Author | Version | Size | Download | Links |
 | --- | --- | --- | ---: | --- | --- |
@@ -420,6 +420,7 @@ Every entry, with the download it currently points at. The ones added since
 | FALLEN KNIGHTS | VitaHEX Games | v.0.2 | 86.4 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/448-Fallen-Knights.vpk) | [wololo.net](http://wololo.net/talk/viewtopic.php?p=424324#p424324) |
 | Falling Fred | rodingley | v.1.0 | 21.6 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/falling-fred-v1.0.vpk) | [github](https://github.com/rodingley/fallingfred_vita) |
 | Fallout 2 CE | Northfear | v.1.3.0-vita.8 | 1.8 MB | [download](https://github.com/Northfear/fallout2-ce-vita/releases/download/v1.3.0-vita.8/fallout2-ce.vpk) | [github](https://github.com/Northfear/fallout2-ce-vita) |
+| Fallout 3 Vitas | Fuxkhead | v.3v0.1.0 | 13.6 MB | [download](https://github.com/Fuxkhead/Fallout3vitas/releases/download/F3v0.1.0/Fallout3vitas.vpk) | [github](https://github.com/Fuxkhead/Fallout3vitas) |
 | Fallout CE | Northfear | v.1.1.0-vita.4 | 1.5 MB | [download](https://github.com/Northfear/fallout1-ce-vita/releases/download/v1.1.0-vita.4/fallout-ce.vpk) | [github](https://github.com/Northfear/fallout1-ce-vita) |
 | Family Fisticuffs Vita | alim395 | v.1.00 | 23.7 MB | [download](https://github.com/alim395/FamilyFisticuffsVita/releases/download/v1.00/FamilyFeud.vpk) | [github](https://github.com/alim395/FamilyFisticuffsVita) |
 | Faraway Space | ParallelProductions | v.0.1 BETA | 58.7 MB | [download](https://github.com/ParallelProductions/FarawaySpace/releases/download/Vita-v0.1b/Faraway.Space.vpk) | [github](https://github.com/ParallelProductions/FarawaySpace) |
@@ -1335,6 +1336,7 @@ Every entry, with the download it currently points at. The ones added since
 | Tanks 2027 | LokiDSx | v.1.3 | 2.5 MB | [download](https://github.com/LokiDSx/Tanks-2027/releases/download/v1.3/Tanks.vpk) | [github](https://github.com/LokiDSx/Tanks-2027) |
 | Techmaniac THPG | VSM GAMMER | v.1.0 | 31.3 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/1119-Techmaniac-THPG.vpk) | [archive.org](https://web.archive.org/web/20251115020000/https://fuhen.homebrew-contest.com/submissions/26/) |
 | Tekken Tag Native | robin994 | v.0.1.0-rc.1 | 1.8 MB | [download](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v0.1.0-rc.1/tekken-tag-native-v0.1.0-rc.1.vpk) | [github](https://github.com/robin994/PSVita-Releases) |
+| Tekken Tag Tournament (native) | robin994 | v.0.1.0-rc.1 | 1.8 MB | [download](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v0.1.0-rc.1/tekken-tag-native-v0.1.0-rc.1.vpk) | [github](https://github.com/robin994/PSVita-Releases) |
 | Tema | Mithrenes & xamthor | v.2.1 | 1.8 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/73-tema.vpk) | [github](https://github.com/xamthor/Tema) [vstema.com](https://vstema.com/tema) |
 | Temple Run | MetalSyntax | v.0.1 | 2.8 MB | [download](https://github.com/MetalSyntax/Temple-Run-iOS-vita/releases/download/v0.1/templerun.vpk) | [github](https://github.com/MetalSyntax/Temple-Run-iOS-vita) |
 | Temporary Space | xanderten50 | v.1.5.1 | 4.5 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/551-TemporarySpace.vpk) | — |
@@ -5145,4 +5147,4 @@ Every entry, with the download it currently points at. The ones added since
 | vita-presence-the-server | TheMightyV | v.0.1 | 3.0 MB | [download](https://github.com/TheMightyV/vita-presence-the-server/releases/download/v.0.1/vita-presence-the-server-win32.exe) | [github](https://github.com/TheMightyV/vita-presence-the-server) |
 | VitaPresence | Electry | v.1.0.0 | 0.7 MB | [download](https://github.com/Electry/VitaPresence/releases/download/v1.0.0/VitaPresence-GUI_v1.0.0_x64.zip) | [github](https://github.com/Electry/VitaPresence) |
 
-5122 entries, 58.3 GB in total.
+5124 entries, 58.3 GB in total.
