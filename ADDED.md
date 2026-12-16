@@ -4,7 +4,7 @@ Entries added after 31.07.2026. Some came from VitaDB once it was back, some fro
 their authors, some from elsewhere. Kept separate so the preserved catalog stays
 what it was on the day the service went down.
 
-## PSVITA homebrews (702)
+## PSVITA homebrews (707)
 
 | Name | Author | Version | Size | Download | Links |
 | --- | --- | --- | ---: | --- | --- |
@@ -256,6 +256,7 @@ what it was on the day the service went down.
 | Kingdom Hearts: Chain of Memories | ggdrn | v.0.9.0 | 4.8 MB | [download](https://github.com/ggdrn/KH_COM_VITA/releases/download/v0.9.0/khcom_v0.9.0.vpk) | [github](https://github.com/ggdrn/KH_COM_VITA) |
 | Kingdom Rush | Przemek031 | v.1.0 | 3.8 MB | [download](https://github.com/Przemek031/kingdomrush-vita/releases/download/v1.0/KingdomRush.vpk) | [github](https://github.com/Przemek031/kingdomrush-vita) |
 | Kingdom Rush Frontiers | Przemek031 | v.1.0 | 4.0 MB | [download](https://github.com/Przemek031/kingdomrush-frontiers-vita/releases/download/v1.0/KingdomRushFrontiers.vpk) | [github](https://github.com/Przemek031/kingdomrush-frontiers-vita) |
+| Kingdom Rush Origins | Przemek031 | v.1.1 | 4.0 MB | [download](https://github.com/Przemek031/kingdomrush-origins-vita/releases/download/v1.1/KingdomRushOrigins.vpk) | [github](https://github.com/Przemek031/kingdomrush-origins-vita) |
 | Kingdom Rush Vita | tomshep1647 | v.0.1 | 1.0 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/vitadb2019-KingdomRushVita.vpk) | [github](https://github.com/tomshep1647/KingdomRushVita) |
 | KOTOR | ScoobyDouche | v.0.5.2 | 2.6 MB | [download](https://github.com/ScoobyDouche/VitaKotor/releases/download/v0.5.2/KOTOR-nolog.vpk) | [github](https://github.com/ScoobyDouche/VitaKotor) |
 | KOTOR II | pyjabox | v.0.6.0 | 2.1 MB | [download](https://github.com/pyjabox/VitaKotor2/releases/download/v0.6.0/KOTOR2.vpk) | [github](https://github.com/pyjabox/VitaKotor2) |
@@ -308,6 +309,7 @@ what it was on the day the service went down.
 | Moonchild | knfn | v.1.0 | 43.2 MB | [download](https://codeberg.org/knfn/moonchild-portable/releases/download/0.0.1/moonchild.vpk) | [codeberg.org](https://codeberg.org/knfn/moonchild-portable) |
 | Moonlight Relay | dubleyu | v.0.15.20-beta | 3.0 MB | [download](https://github.com/dubleyu/vita-moonlight-relay/releases/download/v0.15.20-beta/Moonlight-Relay-v0.15.20.vpk) | [github](https://github.com/dubleyu/vita-moonlight-relay) |
 | MotoRCR97 | PerfectDarkDD | v.0.26 | 3.1 MB | [download](https://github.com/PerfectDarkDD/MotoRCR97/releases/download/v0.26/MotoRCR97v0.26.vpk) | [github](https://github.com/PerfectDarkDD/MotoRCR97) |
+| Mount & Blade: Warband | ShadowKingPSV | v.1.0 | 3.2 MB | [download](https://github.com/ShadowKingPSV/warband-vita/releases/download/v1.0/warband.vpk) | [github](https://github.com/ShadowKingPSV/warband-vita) |
 | Mugen Makai Disgaea Vita | yizhigai & SpriteLisen & KAAAsS | v.1.2 | 1.1 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/vitadb1821-MugenmakaiDisgaea.vpk) | [gitee.com](https://gitee.com/Moqi01/acrodea_runtime) |
 | Mushihimesama | nahucirujano | v.1.11 | 12.6 MB | [download](https://github.com/nahucirujano/mushihimesama-vita/releases/download/v1.11/Mushihimesama_1.11.vpk) | [github](https://github.com/nahucirujano/mushihimesama-vita) |
 | Mushihimesama Futari | nahucirujano | v.1.02 | 35.1 MB | [download](https://github.com/nahucirujano/futari-vita/releases/download/v1.02/MushihimesamaFutari_1.02.vpk) | [github](https://github.com/nahucirujano/futari-vita) |
@@ -462,6 +464,7 @@ what it was on the day the service went down.
 | SC64VITA | edenas | v.1.0 | 3.0 MB | [download](https://github.com/edenas/SC64VITA/releases/download/v1.0/SC64VITA-v1.0.vpk) | [github](https://github.com/edenas/SC64VITA) |
 | SCP - Containment Breach | arielxflores | v.1.0 | 0.8 MB | [download](https://github.com/arielxflores/scpcb-Vita/releases/download/v1.0/scpcb-Vita.vpk) | [github](https://github.com/arielxflores/scpcb-Vita) |
 | Scribblenauts Remix | jwfeniello | v.pk | 2.0 MB | [download](https://github.com/jwfeniello/scribblenauts-remix-vita/releases/download/vpk/Scribblenauts.Remix.vpk) | [github](https://github.com/jwfeniello/scribblenauts-remix-vita) |
+| Sea Salt | Botarguirix | v.0.4.4 | 2.8 MB | [download](https://github.com/Botarguirix/SeaSaltVita/releases/download/v0.4.4/SeaSalt_motor_v0.4.4.vpk) | [github](https://github.com/Botarguirix/SeaSaltVita) |
 | Sega Rally Championship | RetroValou | v.1.0.1 | 3.2 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/sega-rally-championship-1.0.1.vpk) | [github](https://github.com/RetroValou/daytona-arcade-recomp) [archive.org](https://archive.org/details/SegaModel2_PSVITA) |
 | Sega Rally Championship (PC) | MDashK | v.1.0 | 12.0 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/sega-rally-championship-pc-v1.0.vpk) | [github](https://github.com/MDashK/SegaRallyChampionshipPC) |
 | SEGA Rally Championship 2 PC Vita | RetroValou | v.1.0 | 17.9 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/vitadb1977-sr2.vpk) | [github](https://github.com/RetroValou/Sega_Rally_2_PC_Recomp) [archive.org](https://archive.org/details/sr2_20261205) |
@@ -533,6 +536,7 @@ what it was on the day the service went down.
 | T64V | T64NCollection | v.1.1 | 0.5 MB | [download](https://github.com/T64NCollection/T64V-Release/releases/download/v1.1/T64V_v1.1.vpk) | [github](https://github.com/T64NCollection/T64V-Release) |
 | Tails Adventure | kennyheidi | v.1.0 | 4.9 MB | [download](https://github.com/kennyheidi/tails-adventure-vita/releases/download/Release/TailsAdventureSDL.vpk) | [github](https://github.com/kennyheidi/tails-adventure-vita) |
 | Tanks 2027 | LokiDSx | v.1.3 | 2.5 MB | [download](https://github.com/LokiDSx/Tanks-2027/releases/download/v1.3/Tanks.vpk) | [github](https://github.com/LokiDSx/Tanks-2027) |
+| Tekken Tag Native | robin994 | v.0.1.0-rc.1 | 1.8 MB | [download](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v0.1.0-rc.1/tekken-tag-native-v0.1.0-rc.1.vpk) | [github](https://github.com/robin994/PSVita-Releases) |
 | Temple Run | MetalSyntax | v.0.1 | 2.8 MB | [download](https://github.com/MetalSyntax/Temple-Run-iOS-vita/releases/download/v0.1/templerun.vpk) | [github](https://github.com/MetalSyntax/Temple-Run-iOS-vita) |
 | Test Drive II | smart-pickle | v.0.2 | 1.3 MB | [download](https://github.com/smart-pickle/TestDriveII-Vita/releases/download/v0.2/TestDrive2Vita.vpk) | [github](https://github.com/smart-pickle/TestDriveII-Vita) |
 | Test Drive III | smart-pickle | v.0.1 | 1.1 MB | [download](https://github.com/smart-pickle/TestDriveIII-Vita/releases/download/v0.1/TestDrive3Vita.vpk) | [github](https://github.com/smart-pickle/TestDriveIII-Vita) |
@@ -540,6 +544,7 @@ what it was on the day the service went down.
 | The Binding of Isaac: Repentance | 0xl0cal | v.0.2.0-alpha | 34.8 MB | [download](https://github.com/0xl0cal/repentogxm/releases/download/v0.2.0-alpha/repentogxm-v0.2.0-alpha.vpk) | [github](https://github.com/0xl0cal/repentogxm) |
 | The Dark Meadow | DungEater66 | v.r76 | 1.5 MB | [download](https://github.com/DungEater66/darkmeadow-vita/releases/download/r76/DarkMeadow_r76.vpk) | [github](https://github.com/DungEater66/darkmeadow-vita) |
 | The Dark Queen of Mortholme | Rocroverss | v.1.0 | 25.1 MB | [download](https://github.com/Rocroverss/The-Dark-Queen-Of-Mortholme-psvita/releases/download/v1.0/The-Dark-Queen-Of-Mortholme.vpk) | [github](https://github.com/Rocroverss/The-Dark-Queen-Of-Mortholme-psvita) |
+| The Elder Scrolls III: Morrowind | proper-ports | v.1.0 | 92.7 MB | [download](https://github.com/proper-ports/morrowind-vita/releases/download/v1.0/morrowind-vita.vpk) | [github](https://github.com/proper-ports/morrowind-vita) |
 | The Escapists | Atom3x | v.1.0-beta | 4.8 MB | [download](https://github.com/Atom3x/TheEscapistsVita/releases/download/v1.0-beta/TheEscapists.vpk) | [github](https://github.com/Atom3x/TheEscapistsVita) |
 | The Force Engine | GalacticSage | v.00.02-playtest2 | 9.7 MB | [download](https://github.com/GalacticSage/TheForceEngine-VITA/releases/download/v00.02-playtest2/tfe.vpk) | [github](https://github.com/GalacticSage/TheForceEngine-VITA) |
 | The House 1 and 2 | WolffsRoom | v.1.0 | 3.0 MB | [download](https://github.com/WolffsRoom/TheHouse2Vita/releases/download/v1.0/TheHouse2Vita-v1.0.vpk) | [github](https://github.com/WolffsRoom/TheHouse2Vita) |
@@ -3850,4 +3855,4 @@ what it was on the day the service went down.
 | The Drifter Vita Builder | xob0t | v.1.5.0 | 0.5 MB | [download](https://github.com/xob0t/the-drifter-vita/releases/download/v1.5.0/the-drifter-vita.zip) | [github](https://github.com/xob0t/the-drifter-vita) |
 | VCI-TOOLS | oestriot | v.1.4.1 | 2.8 MB | [download](https://github.com/oestriot/VCI-TOOLS/releases/download/v1.4.1/vci-tools-windows.zip) | [github](https://github.com/oestriot/VCI-TOOLS) |
 
-3826 entries, 28.4 GB in total.
+3831 entries, 28.5 GB in total.
