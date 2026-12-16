@@ -1,7 +1,7 @@
 [
     {
         "name": "VitaShade",
-        "version": "v.0.4.2",
+        "version": "v.0.5.0",
         "author": "ToastedFrog2",
         "description": "Swipe-down Quick Settings for PSVita.",
         "id": "5260",
@@ -13,20 +13,21 @@
         "source": "https://github.com/ToastedFrog2/VitaShade",
         "release_page": "https://github.com/ToastedFrog2/VitaShade/releases",
         "trailer": "",
-        "size": "1148671",
+        "size": "2513413",
         "data_size": "0",
-        "hash": "5a6940209d7afa15f8ea1ac2ff685a81",
+        "hash": "69ce3093060dbe4d750fe1e00ca0541d",
         "hash2": "",
         "changelog": "- First Release.",
         "requirements": "",
         "trophies": "0",
         "tags": "",
-        "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/vitadb2038-VitaShade.zip",
-        "added": "2026-12-13T22:15:37Z"
+        "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/5260-vitashade-0.5.0.zip",
+        "added": "2026-12-13T22:15:37Z",
+        "updated": "2026-12-16T15:35:19Z"
     },
     {
         "name": "psp2xmb",
-        "version": "v.0.1",
+        "version": "v.0.2",
         "author": "originalflava",
         "description": "PS3 XMB plugin for PSVita.",
         "id": "5233",
@@ -38,16 +39,17 @@
         "source": "https://github.com/originalflava/psp2xmb",
         "release_page": "https://github.com/originalflava/psp2xmb/releases",
         "trailer": "",
-        "size": "179044",
+        "size": "162266",
         "data_size": "0",
-        "hash": "762ad6652bcf987e62d40c89594dc2d4",
+        "hash": "c6725689ba06500368789cb912b3b3fb",
         "hash2": "",
         "changelog": "- First Release.",
         "requirements": "",
         "trophies": "0",
         "tags": "",
-        "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/vitadb2009-psp2xmb.zip",
-        "added": "2026-12-11T00:08:53Z"
+        "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/5233-psp2xmb-0.2.zip",
+        "added": "2026-12-11T00:08:53Z",
+        "updated": "2026-12-16T15:36:26Z"
     },
     {
         "name": "VitaSaver",
