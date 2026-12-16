@@ -62,7 +62,7 @@
     {
         "name": "Alone in the Dark (AITD)",
         "icon": "69c8d9a67034bd7c494bf68a82d26dfe065782e0ec9b12dced99e314cd62d851.png",
-        "version": "v.0.7.2",
+        "version": "v.0.7.3",
         "author": "xesf",
         "type": "2",
         "description": "Reimplementation of the Alone in the Dark series, one EBOOT per game.",
@@ -76,18 +76,18 @@
         "source": "https://github.com/xesf/aitd",
         "release_page": "https://github.com/xesf/aitd/releases",
         "trailer": "",
-        "size": "2720327",
+        "size": "2721668",
         "data_size": "0",
-        "hash": "c9eb8bb7e09ba54852fc5e58c39b0af2",
+        "hash": "283bb735c8004483504880852db59936",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "Own copy of the games",
         "trophies": "0",
         "tags": "",
-        "url": "https://github.com/xesf/aitd/releases/download/v0.7.2/aitd-psp-0.7.2.zip",
+        "url": "https://github.com/xesf/aitd/releases/download/v0.7.3/aitd-psp-0.7.3.zip",
         "data": "",
         "added": "2026-12-11T16:15:03Z",
-        "updated": ""
+        "updated": "2026-12-16T15:29:32Z"
     },
     {
         "name": "XLT",
@@ -152,7 +152,7 @@
     {
         "name": "WiliMini",
         "icon": "0801c0db4281682fa6e7dfc5eadf86d878485e01a383342f7e0e05cb8df450f4.png",
-        "version": "v.3.11.3",
+        "version": "v.3.12",
         "author": "wilimini",
         "type": "4",
         "description": "Bilibili client for PSP.",
@@ -166,18 +166,18 @@
         "source": "https://github.com/wilimini/WiliMini",
         "release_page": "https://github.com/wilimini/WiliMini/releases",
         "trailer": "",
-        "size": "14668584",
+        "size": "14671163",
         "data_size": "0",
-        "hash": "5e5518193e2a477096762b7a6d7eb510",
+        "hash": "73f95f5588f54cf9616eb0a7cf3d6c1f",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "",
         "trophies": "0",
         "tags": "",
-        "url": "https://github.com/wilimini/WiliMini/releases/download/v3.11.3/WiliMini-v3.11.3.zip",
+        "url": "https://github.com/wilimini/WiliMini/releases/download/v3.12/WiliMini-v3.12.zip",
         "data": "",
         "added": "2026-11-24T20:26:19Z",
-        "updated": "2026-12-10T19:54:00Z"
+        "updated": "2026-12-16T15:29:33Z"
     },
     {
         "name": "NovaOS",
