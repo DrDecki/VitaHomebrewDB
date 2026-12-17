@@ -3,7 +3,7 @@
 Every entry, with the download it currently points at. The ones added since
 31.07.2026 are also listed on their own in [ADDED.md](ADDED.md).
 
-## PSVITA homebrews (1730)
+## PSVITA homebrews (1728)
 
 | Name | Author | Version | Size | Download | Links |
 | --- | --- | --- | ---: | --- | --- |
@@ -805,8 +805,8 @@ Every entry, with the download it currently points at. The ones added since
 | MOTHER Encore Vita | WolffsRoom | v.0.2b | 17.7 MB | [download](https://github.com/WolffsRoom/MotherEncore-PSVita/releases/download/v0.2b/MotherEncore-Vita-v0.2b.vpk) | [github](https://github.com/WolffsRoom/MotherEncore-PSVita) |
 | MotoRCR97 | PerfectDarkDD | v.0.26 | 3.1 MB | [download](https://github.com/PerfectDarkDD/MotoRCR97/releases/download/v0.26/MotoRCR97v0.26.vpk) | [github](https://github.com/PerfectDarkDD/MotoRCR97) |
 | Mount & Blade: Warband | ShadowKingPSV | v.1.0 | 3.2 MB | [download](https://github.com/ShadowKingPSV/warband-vita/releases/download/v1.0/warband.vpk) | [github](https://github.com/ShadowKingPSV/warband-vita) |
-| Mount & Blade: Warband | ShadowKingPSV | v.1.0 | 3.2 MB | [download](https://github.com/ShadowKingPSV/warband-vita/releases/download/v1.0/warband.vpk) | [github](https://github.com/ShadowKingPSV/warband-vita) |
 | MSweep | Creckeryop | v.1.2.1 | 0.7 MB | [download](https://github.com/Creckeryop/MSweep/releases/download/v1.2.1/MSweep.vpk) | [github](https://github.com/Creckeryop/MSweep) [gbatemp.net](https://gbatemp.net/threads/release-msweep-simple-minesweeper-game-for-psvita.533165/) |
+| Muck | GooTube100 | v.0.1-beta | 163.7 MB | [download](https://github.com/GooTube100/Muck-Vita/releases/download/v0.1-beta/muck-2018.2.19f1-vita.vpk) | [github](https://github.com/GooTube100/Muck-Vita) |
 | Mugen Makai Disgaea Vita | yizhigai & SpriteLisen & KAAAsS | v.1.2 | 1.1 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/vitadb1821-MugenmakaiDisgaea.vpk) | [gitee.com](https://gitee.com/Moqi01/acrodea_runtime) |
 | Mushihimesama | nahucirujano | v.1.11 | 12.6 MB | [download](https://github.com/nahucirujano/mushihimesama-vita/releases/download/v1.11/Mushihimesama_1.11.vpk) | [github](https://github.com/nahucirujano/mushihimesama-vita) |
 | Mushihimesama Futari | nahucirujano | v.1.02 | 35.1 MB | [download](https://github.com/nahucirujano/futari-vita/releases/download/v1.02/MushihimesamaFutari_1.02.vpk) | [github](https://github.com/nahucirujano/futari-vita) |
@@ -851,7 +851,7 @@ Every entry, with the download it currently points at. The ones added since
 | NFS Most Wanted (germanalvarez15) | germanalvarez15 | v.1.7.0 | 3.5 MB | [download](https://github.com/germanalvarez15/nfsmw-vita/releases/download/1.7.0/nfsmw.vpk) | [github](https://github.com/germanalvarez15/nfsmw-vita) |
 | NFS Underground 2 (danos-x5) | danos-x5 | v.0.9.8 | 13.1 MB | [download](https://github.com/danos-x5/NFSUG2_VITA/releases/download/v0.9.8/NFSU2VITA.vpk) | [github](https://github.com/danos-x5/NFSUG2_VITA) |
 | NFS Underground 2 (elmnt22) | elmnt22 | v.0.3.1-alpha | 5.0 MB | [download](https://github.com/elmnt22/vita-nfsu2/releases/download/v0.3.1-alpha/NFSU2Vita.vpk) | [github](https://github.com/elmnt22/vita-nfsu2) |
-| NFS Underground 2 (PacmanicS) | PacmanicS | v.0.42 | 13.8 MB | [download](https://pacmanics.com/ps-vita/nfs-underground-2/nfsu2-vita-v0.4.2-20261212.vpk) | [pacmanics.com](https://pacmanics.com/ps-vita/nfs-underground-2/) |
+| NFS Underground 2 (PacmanicS) | PacmanicS | v.0.4.3 | 13.8 MB | [download](https://pacmanics.com/ps-vita/nfs-underground-2/nfsu2-vita-v0.4.3-20261217.vpk) | [pacmanics.com](https://pacmanics.com/ps-vita/nfs-underground-2/) |
 | NFS3VITA | NDRWhun | v.release-1.0 | 4.5 MB | [download](https://github.com/NDRWhun/NFS3VITA/releases/download/release-1.0/NFS3VITA-1.0.vpk) | [github](https://github.com/NDRWhun/NFS3VITA) |
 | NFSHP Vita | Electry | v.1.0 | 1.6 MB | [download](https://github.com/Electry/nfshp_vita/releases/download/v1.0/NFSHP.vpk) | [github](https://github.com/Electry/nfshp_vita) |
 | NFSU2 PacmanicS | PacmanicS | v.0.4.2-hotfix | 13.8 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/vitadb1830-nfsu2-vita.vpk) | [pacmanics.com](https://pacmanics.com/ps-vita/nfs-underground-2/) |
@@ -1006,7 +1006,6 @@ Every entry, with the download it currently points at. The ones added since
 | Prince of Persia 2 Vita | usineur | v.1.3 | 1.7 MB | [download](https://github.com/usineur/pop2-vita/releases/download/v1.3/pop2.vpk) | [github](https://github.com/usineur/pop2-vita) |
 | Prince of Persia 3D | xesf | v.0.3.0 | 0.7 MB | [download](https://github.com/xesf/k2boy/releases/download/v0.3.0/k2boy.vpk) | [github](https://github.com/xesf/k2boy) |
 | Prince of Persia Classic | MetalSyntax | v.01.60 | 3.1 MB | [download](https://github.com/MetalSyntax/prince-of-persia-classic-psvita-port/releases/download/v01.60/popclassic.vpk) | [github](https://github.com/MetalSyntax/prince-of-persia-classic-psvita-port) |
-| Princesse Lila | Hoopshaker | v.02.10 | 30.3 MB | [download](https://github.com/Hoopshaker/princesse-lila/releases/download/v02.10/princesse-02.10.vpk) | [github](https://github.com/Hoopshaker/princesse-lila) |
 | Princesse Lila | Hoopshaker | v.02.10 | 30.3 MB | [download](https://github.com/Hoopshaker/princesse-lila/releases/download/v02.10/princesse-02.10.vpk) | [github](https://github.com/Hoopshaker/princesse-lila) |
 | Pro Camera Vita | VitaHEX-Games | v.1.1 | 2.7 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/297-ProCameraVita.vpk) | [wololo.net](http://wololo.net/talk/viewtopic.php?f=116&t=48379) |
 | Procedural Planets | Primer0 & Ruben_Wolfe | v.1.0 | 0.6 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/91-Procedural_Planets.vpk) | [drive](https://drive.google.com/file/d/0B4QqovA_rXzGT3I3ZUdpTnJtc2s/view) [wololo.net](http://wololo.net/talk/viewtopic.php?p=406861) |
@@ -1341,7 +1340,6 @@ Every entry, with the download it currently points at. The ones added since
 | Techmaniac THPG | VSM GAMMER | v.1.0 | 31.3 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/1119-Techmaniac-THPG.vpk) | [archive.org](https://web.archive.org/web/20251115020000/https://fuhen.homebrew-contest.com/submissions/26/) |
 | Tekken Dark Resurrection | Rinnegatamante | v.1.0 | 99.3 MB | [download](https://github.com/Rinnegatamante/tekken5-vita/releases/download/v.1.0/tekken5.vpk) | [github](https://github.com/Rinnegatamante/tekken5-vita) |
 | Tekken Tag Native | robin994 | v.0.1.0-rc.1 | 1.8 MB | [download](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v0.1.0-rc.1/tekken-tag-native-v0.1.0-rc.1.vpk) | [github](https://github.com/robin994/PSVita-Releases) |
-| Tekken Tag Tournament (native) | robin994 | v.0.1.0-rc.1 | 1.8 MB | [download](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v0.1.0-rc.1/tekken-tag-native-v0.1.0-rc.1.vpk) | [github](https://github.com/robin994/PSVita-Releases) |
 | Tema | Mithrenes & xamthor | v.2.1 | 1.8 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/73-tema.vpk) | [github](https://github.com/xamthor/Tema) [vstema.com](https://vstema.com/tema) |
 | Temple Run | MetalSyntax | v.0.1 | 2.8 MB | [download](https://github.com/MetalSyntax/Temple-Run-iOS-vita/releases/download/v0.1/templerun.vpk) | [github](https://github.com/MetalSyntax/Temple-Run-iOS-vita) |
 | Temporary Space | xanderten50 | v.1.5.1 | 4.5 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/551-TemporarySpace.vpk) | — |
@@ -5153,4 +5151,4 @@ Every entry, with the download it currently points at. The ones added since
 | vita-presence-the-server | TheMightyV | v.0.1 | 3.0 MB | [download](https://github.com/TheMightyV/vita-presence-the-server/releases/download/v.0.1/vita-presence-the-server-win32.exe) | [github](https://github.com/TheMightyV/vita-presence-the-server) |
 | VitaPresence | Electry | v.1.0.0 | 0.7 MB | [download](https://github.com/Electry/VitaPresence/releases/download/v1.0.0/VitaPresence-GUI_v1.0.0_x64.zip) | [github](https://github.com/Electry/VitaPresence) |
 
-5130 entries, 58.5 GB in total.
+5128 entries, 58.6 GB in total.
