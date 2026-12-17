@@ -1,7 +1,7 @@
 [
     {
         "name": "VitaShade",
-        "version": "v.0.5.0",
+        "version": "v.0.5.1",
         "author": "ToastedFrog2",
         "description": "Swipe-down Quick Settings for PSVita.",
         "id": "5260",
@@ -13,21 +13,21 @@
         "source": "https://github.com/ToastedFrog2/VitaShade",
         "release_page": "https://github.com/ToastedFrog2/VitaShade/releases",
         "trailer": "",
-        "size": "2513413",
+        "size": "2514236",
         "data_size": "0",
-        "hash": "69ce3093060dbe4d750fe1e00ca0541d",
+        "hash": "7019f1acc668f17f80fea388276106f7",
         "hash2": "",
         "changelog": "- First Release.",
         "requirements": "",
         "trophies": "0",
         "tags": "",
-        "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/5260-vitashade-0.5.0.zip",
+        "url": "https://github.com/ToastedFrog2/VitaShade/releases/download/v0.5.1/VitaShade-v0.5.1.zip",
         "added": "2026-12-13T22:15:37Z",
-        "updated": "2026-12-16T15:35:19Z"
+        "updated": "2026-12-17T11:12:11Z"
     },
     {
         "name": "psp2xmb",
-        "version": "v.0.2",
+        "version": "v.0.2.4",
         "author": "originalflava",
         "description": "PS3 XMB plugin for PSVita.",
         "id": "5233",
@@ -39,17 +39,17 @@
         "source": "https://github.com/originalflava/psp2xmb",
         "release_page": "https://github.com/originalflava/psp2xmb/releases",
         "trailer": "",
-        "size": "162266",
+        "size": "180969",
         "data_size": "0",
-        "hash": "c6725689ba06500368789cb912b3b3fb",
+        "hash": "1a1fd260c8acbb9be199ebb803ac4b23",
         "hash2": "",
         "changelog": "- First Release.",
         "requirements": "",
         "trophies": "0",
         "tags": "",
-        "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/5233-psp2xmb-0.2.zip",
+        "url": "https://github.com/originalflava/psp2xmb/releases/download/v0.2.4/psp2xmb-v0.2.4.zip",
         "added": "2026-12-11T00:08:53Z",
-        "updated": "2026-12-16T15:36:26Z"
+        "updated": "2026-12-17T11:13:11Z"
     },
     {
         "name": "VitaSaver",
