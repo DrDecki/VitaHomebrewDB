@@ -8373,7 +8373,7 @@
     {
         "name": "Nazi Zombies: Portable",
         "icon": "6bc749208768686bfdca6c2c463fa25a5468c64ae17d2f9d221304e8e7b5f7e6.png",
-        "version": "Nightly 2026-12-12",
+        "version": "Nightly 2026-12-17",
         "author": "NZP Team",
         "type": "2",
         "description": "Nazi Zombies: Portable, a fan-made zombies game on a Quake engine, for PSVITA.",
@@ -8388,7 +8388,7 @@
         "release_page": "https://github.com/nzp-team/nzportable/actions",
         "trailer": "",
         "size": "2871551",
-        "data_size": "81625596",
+        "data_size": "81631482",
         "hash": "5cdf980796306b542a57cbdfefcd844f",
         "hash2": "",
         "changelog": "- First Release",
@@ -8399,7 +8399,7 @@
         "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/nzportable-vita.vpk",
         "data": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/nzportable-vita-data.zip",
         "added": "2026-11-22T16:51:20Z",
-        "updated": "2026-12-13T09:14:40Z"
+        "updated": "2026-12-17T18:01:59Z"
     },
     {
         "name": "Star Swarm",
@@ -21371,9 +21371,9 @@
         "source": "https://github.com/isledecomp/isle-portable",
         "release_page": "https://github.com/isledecomp/isle-portable/releases",
         "trailer": "",
-        "size": "7211801",
+        "size": "7211871",
         "data_size": "0",
-        "hash": "e8d1853162991f93980658d927f28fb6",
+        "hash": "f1cdac08b0260714ed031e71c7bf5fc9",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "- Game Data Files: LEGO Island (1997) in ux0:data/isledecomp",
@@ -21384,7 +21384,7 @@
         "data": "",
         "requirements_checked": "1",
         "added": "2026-08-05T20:25:32Z",
-        "updated": "2026-12-17T10:13:22Z"
+        "updated": "2026-12-17T17:58:50Z"
     },
     {
         "name": "Minecraft: Story Mode",
@@ -31572,7 +31572,7 @@
     {
         "name": "Xash3D-FWGS",
         "icon": "ea21c1e094cc19f20ed4e11d671e28f1cee347b2f07d1c64e03c5923d0928aa6.png",
-        "version": "Nightly 2026-12-16",
+        "version": "Nightly 2026-12-17",
         "author": "Xash3D-FWGS Team & fgsfdsfgs",
         "type": "2",
         "description": "Port of Xash3D-FWGS for PSVITA.",
@@ -31586,9 +31586,9 @@
         "source": "https://github.com/FWGS/xash3d-fwgs",
         "release_page": "https://github.com/FWGS/xash3d-fwgs/release",
         "trailer": "",
-        "size": "27969123",
+        "size": "27970715",
         "data_size": "45288926",
-        "hash": "97bb490c8d6a23f77244f766e3bc37ef",
+        "hash": "ec2c49defd447029217c6dc670a95934",
         "hash2": "",
         "changelog": "- First Release.",
         "requirements": "- libshacccg.suprx in ur0:data\n- kubridge.skprx in ur0:tai\n- Game Data Files: PC in ux0:data/xash3d",
@@ -31599,7 +31599,7 @@
         "data": "https://files.coolatoms.org/xash-data.zip",
         "requirements_checked": "1",
         "added": "2026-08-01T19:07:49Z",
-        "updated": "2026-12-16T19:33:42Z"
+        "updated": "2026-12-17T17:59:50Z"
     },
     {
         "name": "NextBot For PSVita",

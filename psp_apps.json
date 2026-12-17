@@ -67508,7 +67508,7 @@
     {
         "name": "Nazi Zombies Portable: Reboot",
         "icon": "a7515907441df9332404750db6b81b1d4fcd5548543c69b68aa0474e569f5a99.png",
-        "version": "Nightly 2026-12-12",
+        "version": "Nightly 2026-12-17",
         "author": "NZP Team",
         "type": "1",
         "description": "3D shooter game for PSP. Created by: Blubswillrule: Coding, Models, GFX, Sounds, Music Ju[s]tice: Maps, Models, GFX Jukki: Coding Biodude: Sounds Dr_Mabuse1981: Sounds Naievil: Coding, NX Maintaining MotoLegacy: Coding, GFX, Music Derped_Crusader: Models, GFX",
@@ -67522,9 +67522,9 @@
         "source": "https://github.com/nzp-team/nzportable",
         "release_page": "https://github.com/nzp-team/nzportable/releases/tag/nightly",
         "trailer": "",
-        "size": "73002527",
+        "size": "73008413",
         "data_size": "",
-        "hash": "57d91c06f614153a338cbdab4bea1309",
+        "hash": "f1656d06efb90058024c9b973f327b07",
         "hash2": "",
         "changelog": "",
         "requirements": "",
@@ -67533,7 +67533,7 @@
         "url": "https://github.com/nzp-team/nzportable/releases/download/nightly/nzportable-psp.zip",
         "data": "",
         "added": "2026-11-14T22:52:41Z",
-        "updated": "2026-12-13T09:12:29Z"
+        "updated": "2026-12-17T18:00:51Z"
     },
     {
         "name": "PSP Quran",
