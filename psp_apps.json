@@ -422,7 +422,7 @@
     {
         "name": "ARK-5",
         "icon": "69c8d9a67034bd7c494bf68a82d26dfe065782e0ec9b12dced99e314cd62d851.png",
-        "version": "Nightly 2026-12-15",
+        "version": "Nightly 2026-12-17",
         "author": "PSP-Arkfive",
         "type": "4",
         "description": "Custom firmware for PSP and the PSVita ePSP.",
@@ -436,9 +436,9 @@
         "source": "https://github.com/PSP-Arkfive/ARK-5",
         "release_page": "https://github.com/PSP-Arkfive/ARK-5/releases",
         "trailer": "",
-        "size": "354887",
+        "size": "355223",
         "data_size": "0",
-        "hash": "1a66195eb27031f359a462b6113cee9d",
+        "hash": "029b2cd55195b4d973f6891b918911e6",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "",
@@ -447,7 +447,7 @@
         "url": "https://github.com/PSP-Arkfive/ARK-5/releases/download/latest/ARK-5.zip",
         "data": "",
         "added": "2026-11-24T20:26:11Z",
-        "updated": "2026-12-15T15:33:44Z"
+        "updated": "2026-12-17T10:14:22Z"
     },
     {
         "name": "BetterBright",
