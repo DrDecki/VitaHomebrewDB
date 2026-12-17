@@ -3,7 +3,7 @@
 Every entry, with the download it currently points at. The ones added since
 31.07.2026 are also listed on their own in [ADDED.md](ADDED.md).
 
-## PSVITA homebrews (1724)
+## PSVITA homebrews (1730)
 
 | Name | Author | Version | Size | Download | Links |
 | --- | --- | --- | ---: | --- | --- |
@@ -887,6 +887,7 @@ Every entry, with the download it currently points at. The ones added since
 | Open1602 | Colie286 | v.1.11 | 7.2 MB | [download](https://github.com/Colie286/Open1602-Vita/releases/download/v1.11/Open1602-1.11.vpk) | [github](https://github.com/Colie286/Open1602-Vita) |
 | OpenBOR | Cpasjuste & rsn8887 & Plombo | v.4704-rsn8887git-1.2 | 1.0 MB | [download](https://github.com/rsn8887/openbor/releases/download/v4704-rsn8887git-1.2/OpenBOR.vpk) | [github](https://github.com/rsn8887/openbor) [gbatemp.net](https://gbatemp.net/threads/release-openbor-vita-port-by-cpasjuste.527852/) |
 | OpenCMR2 | DrakonPL | v.1.8.7 | 1.9 MB | [download](https://github.com/DrakonPL/OpenCMR2Vita/releases/download/1.8.7/opencmr2.vpk) | [github](https://github.com/DrakonPL/OpenCMR2Vita) |
+| OpenDollhouse | zenaror | v.0.0.2 | 10.3 MB | [download](https://github.com/zenaror/opendollhouse/releases/download/v0.0.2/OpenDollhouse.vpk) | [github](https://github.com/zenaror/opendollhouse) |
 | OpenEnroth | gtrias | v.0.1 | 7.7 MB | [download](https://github.com/gtrias/OpenEnroth/releases/download/vita-v0.1/OpenEnroth.vpk) | [github](https://github.com/gtrias/OpenEnroth) |
 | OpenFodder | isage | v.1.6.1 | 2.2 MB | [download](https://github.com/isage/openfodder/releases/download/1.6.1/openfodder-1.6.1.vpk) | [github](https://github.com/isage/openfodder) |
 | OpenHCL | JeffRuLz | v2021.11.08 | 10.0 MB | [download](https://github.com/JeffRuLz/OpenHCL/releases/download/untagged-289a342ec6863598160c/OpenHCL_Vita.vpk) | [github](https://github.com/JeffRuLz/OpenHCL) |
@@ -1073,6 +1074,7 @@ Every entry, with the download it currently points at. The ones added since
 | Red Space Vita | rerulon | v.1.0 | 108.8 MB | [download](https://github.com/rerulon/redvitas/releases/download/%23redvitas/Red.Space-01.00.vpk) | [github](https://github.com/rerulon/redvitas) |
 | Red Viper | PupueStudios | v.1.1 | 7.8 MB | [download](https://github.com/PupueStudios/red-viper-vita/releases/download/v1.1/red_viper.vpk) | [github](https://github.com/PupueStudios/red-viper-vita) |
 | REDRIVER2 | OsirizX | v.1.0 | 5.2 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/1145-REDRIVER2.vpk) | [github](https://github.com/OsirizX/REDRIVER2/tree/vita) [archive.org](https://web.archive.org/web/20260419151712/https://fuhen.homebrew-contest.com/submissions/61/) |
+| reG2 | SlowpokeVG | v.1.0.4 | 4.6 MB | [download](https://github.com/SlowpokeVG/reG2-Vita/releases/download/vita-v1.0.4/reG2-vita-1.0.4.vpk) | [github](https://github.com/SlowpokeVG/reG2-Vita) |
 | Registry Profiler | Codiak101 | v.1.0 | 1.6 MB | [download](https://github.com/Codiak101/RegistryProfiler/releases/download/v1.0/RegistryProfiler.vpk) | [github](https://github.com/Codiak101/RegistryProfiler) |
 | RegistryEditor | some1psv | v.1.0 | 0.1 MB | [download](https://github.com/some1psv/RegistryEditor/releases/download/v1.0/RegistryEditor.vpk) | [github](https://github.com/some1psv/RegistryEditor) [wololo.net](http://wololo.net/2016/08/25/ps-vita-release-registryeditor-1-0-some1/) |
 | RegistryEditor MOD | devnoname120 | v.2.0 | 0.3 MB | [download](https://github.com/devnoname120/RegistryEditorMOD/releases/download/2.0/RegistryEditor.vpk) | [github](https://github.com/devnoname120/RegistryEditorMOD) |
@@ -1107,6 +1109,7 @@ Every entry, with the download it currently points at. The ones added since
 | rinCheat SE | Rinnegatamante | v.1.1 | 2.5 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/46-rinCheatSE.vpk) | [github](https://github.com/Rinnegatamante/rinCheat/tree/master/SE_module) [wololo.net](http://wololo.net/talk/viewtopic.php?f=116&t=48602) |
 | Riptide GP | MetalSyntax | v.1.0.3 | 1.1 MB | [download](https://github.com/MetalSyntax/Riptide-GP-vita/releases/download/v1.0.3/riptidegp.vpk) | [github](https://github.com/MetalSyntax/Riptide-GP-vita) |
 | Rise of the Half Moon | MDashK | v.1.10 | 3.1 MB | [download](https://github.com/MDashK/Rise-of-the-half-moon-vita/releases/download/v1.10/RiseHalfMoon-PSVita-v1.10.vpk) | [github](https://github.com/MDashK/Rise-of-the-half-moon-vita) |
+| Rivals (traducido) | Botarguirix | v.0.1.0 | 35.8 MB | [download](https://github.com/Botarguirix/RoAVita/releases/download/v0.1.0/RivalsVita_1216.vpk) | [github](https://github.com/Botarguirix/RoAVita) |
 | River Raid | Lapy055 | v.1.0 | 46.5 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/548-RiverRaid.vpk) | — |
 | Road of Mailhem | MRKane | Beta | 65.0 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/1249-RoadOfMailhem.vpk) | — |
 | Rock Recker | SomeonPC | v.1 | 2.3 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/744-RockRecker.vpk) | — |
@@ -1141,6 +1144,7 @@ Every entry, with the download it currently points at. The ones added since
 | Sakura Succubus IV Vita | SilverCrow2323 | v.1.1 | 13.9 MB | [download](https://github.com/SilverCrow2323/Sakura-Succubus-4-Vita/releases/download/v.1.1/Sakura.Succubus.IV-01.10.vpk) | [github](https://github.com/SilverCrow2323/Sakura-Succubus-4-Vita) |
 | Sakura Succubus Vita | SilverCrow2323 | v.1.10 | 13.9 MB | [download](https://github.com/SilverCrow2323/Sakura-Succubus-Vita/releases/download/v.1.1/Sakura.Succubus-01.10.vpk) | [github](https://github.com/SilverCrow2323/Sakura-Succubus-Vita) |
 | Sally Face | PupueStudios | v.1.1 | 15.8 MB | [download](https://github.com/PupueStudios/Sally-Face-Vita/releases/download/v1.1/sallyface.vpk) | [github](https://github.com/PupueStudios/Sally-Face-Vita) |
+| Samorost 1 | PKpro4 | v.1.0 | 0.8 MB | [download](https://github.com/PKpro4/samorost1-vita/releases/download/v1.0/samorost1-vita.vpk) | [github](https://github.com/PKpro4/samorost1-vita) |
 | SanicBall PSVita | SpanishFreddy | v.3 | 124.0 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/1027-sanicball.vpk) | [github](https://github.com/SpanishFreddy/SanicBall-PSVita-Port) |
 | Save Cloud Vita | iamcco | v.2026.04.06 | 5.7 MB | [download](https://github.com/save-cloud/save-cloud-vita/releases/download/v2024.02.28/save-cloud-2026-04-06.vpk) | [github](https://github.com/save-cloud/save-cloud-vita/) |
 | Save Keeper | falkenhawk | v.1.3.1 | 3.0 MB | [download](https://github.com/falkenhawk/vita-save-keeper/releases/download/v1.3.1/save-keeper.vpk) | [github](https://github.com/falkenhawk/vita-save-keeper) |
@@ -1335,6 +1339,7 @@ Every entry, with the download it currently points at. The ones added since
 | Tamatool Vita | nn9dev | v.0.1 | 3.6 MB | [download](https://github.com/nn9dev/tamatool-vita/releases/download/vita-0.1/tamatool-vita-0.1.vpk) | [github](https://github.com/nn9dev/tamatool-vita) |
 | Tanks 2027 | LokiDSx | v.1.3 | 2.5 MB | [download](https://github.com/LokiDSx/Tanks-2027/releases/download/v1.3/Tanks.vpk) | [github](https://github.com/LokiDSx/Tanks-2027) |
 | Techmaniac THPG | VSM GAMMER | v.1.0 | 31.3 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/1119-Techmaniac-THPG.vpk) | [archive.org](https://web.archive.org/web/20251115020000/https://fuhen.homebrew-contest.com/submissions/26/) |
+| Tekken Dark Resurrection | Rinnegatamante | v.1.0 | 99.3 MB | [download](https://github.com/Rinnegatamante/tekken5-vita/releases/download/v.1.0/tekken5.vpk) | [github](https://github.com/Rinnegatamante/tekken5-vita) |
 | Tekken Tag Native | robin994 | v.0.1.0-rc.1 | 1.8 MB | [download](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v0.1.0-rc.1/tekken-tag-native-v0.1.0-rc.1.vpk) | [github](https://github.com/robin994/PSVita-Releases) |
 | Tekken Tag Tournament (native) | robin994 | v.0.1.0-rc.1 | 1.8 MB | [download](https://github.com/robin994/PSVita-Releases/releases/download/ports/tekken-tag-native/v0.1.0-rc.1/tekken-tag-native-v0.1.0-rc.1.vpk) | [github](https://github.com/robin994/PSVita-Releases) |
 | Tema | Mithrenes & xamthor | v.2.1 | 1.8 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/73-tema.vpk) | [github](https://github.com/xamthor/Tema) [vstema.com](https://vstema.com/tema) |
@@ -1684,6 +1689,7 @@ Every entry, with the download it currently points at. The ones added since
 | World of Illusion | LokiDSx | v.1.0 | 1.4 MB | [download](https://github.com/LokiDSx/WorldofIllusionStarringMickeyMouseandDonaldDuck-PS-Vita/releases/download/v1.0/WorldOfIllusion.vpk) | [github](https://github.com/LokiDSx/WorldofIllusionStarringMickeyMouseandDonaldDuck-PS-Vita) |
 | Worlds Hardest Game Vita | Comet-Games | v.01.15 | 41.6 MB | [download](https://github.com/Comet-Games/Worlds-Hardest-Game-Vita/releases/download/v01.15/WHGVita.vpk) | [github](https://github.com/Comet-Games/Worlds-Hardest-Game-Vita) |
 | Worminator 3 | ammeir | v.1.0 | 27.7 MB | [download](https://github.com/ammeir/worminator/releases/download/v1.0/worminator_v10.zip) | [github](https://github.com/ammeir/worminator) [kyuhen.customprotocol.com](https://kyuhen.customprotocol.com/en/submissions/worminator3/) |
+| Worms Armageddon | zenaror | v.0.0.1 | 12.5 MB | [download](https://github.com/zenaror/minhocas-armagedom/releases/download/v0.0.1/Worms-Armageddon.vpk) | [github](https://github.com/zenaror/minhocas-armagedom) |
 | WoWVita | Raizhald | v.0.4.0 | 2.5 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/1747-wowvita-0.4.0.vpk) | [github](https://github.com/Raizhald/WoWVita) |
 | Wrecking Wave | brunu | v.1.0 | 27.2 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/1412-Wrecking_Wave.vpk) | [itch.io](https://brunu.itch.io/wrecking-wave) |
 | WWF No Mercy | SeveerJ | v.1.0 | 3.1 MB | [download](https://github.com/SeveerJ/WWF-No-Mercy-Vita/releases/download/V1.0/WWF-No-Mercy-vita.vpk) | [github](https://github.com/SeveerJ/WWF-No-Mercy-Vita) |
@@ -5147,4 +5153,4 @@ Every entry, with the download it currently points at. The ones added since
 | vita-presence-the-server | TheMightyV | v.0.1 | 3.0 MB | [download](https://github.com/TheMightyV/vita-presence-the-server/releases/download/v.0.1/vita-presence-the-server-win32.exe) | [github](https://github.com/TheMightyV/vita-presence-the-server) |
 | VitaPresence | Electry | v.1.0.0 | 0.7 MB | [download](https://github.com/Electry/VitaPresence/releases/download/v1.0.0/VitaPresence-GUI_v1.0.0_x64.zip) | [github](https://github.com/Electry/VitaPresence) |
 
-5124 entries, 58.3 GB in total.
+5130 entries, 58.5 GB in total.
