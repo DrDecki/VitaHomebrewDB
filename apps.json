@@ -21343,9 +21343,9 @@
         "source": "https://github.com/isledecomp/isle-portable",
         "release_page": "https://github.com/isledecomp/isle-portable/releases",
         "trailer": "",
-        "size": "7212432",
+        "size": "7212712",
         "data_size": "0",
-        "hash": "49f66fac3c9fe6525fbceb8b8895ff68",
+        "hash": "4a040eed3c3c7534b59041213e2ef922",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "- Game Data Files: LEGO Island (1997) in ux0:data/isledecomp",
@@ -21356,7 +21356,7 @@
         "data": "",
         "requirements_checked": "1",
         "added": "2026-08-05T20:25:32Z",
-        "updated": "2026-12-17T22:19:42Z"
+        "updated": "2026-12-18T05:41:22Z"
     },
     {
         "name": "Minecraft: Story Mode",
@@ -31544,7 +31544,7 @@
     {
         "name": "Xash3D-FWGS",
         "icon": "ea21c1e094cc19f20ed4e11d671e28f1cee347b2f07d1c64e03c5923d0928aa6.png",
-        "version": "Nightly 2026-12-17",
+        "version": "Nightly 2026-12-18",
         "author": "Xash3D-FWGS Team & fgsfdsfgs",
         "type": "2",
         "description": "Port of Xash3D-FWGS for PSVITA.",
@@ -31558,9 +31558,9 @@
         "source": "https://github.com/FWGS/xash3d-fwgs",
         "release_page": "https://github.com/FWGS/xash3d-fwgs/release",
         "trailer": "",
-        "size": "27979710",
+        "size": "27980991",
         "data_size": "45288926",
-        "hash": "2abe1aeca0a05a9113df6eb79bc9f21d",
+        "hash": "24585bcc42ab90e2190e6348c6feed55",
         "hash2": "",
         "changelog": "- First Release.",
         "requirements": "- libshacccg.suprx in ur0:data\n- kubridge.skprx in ur0:tai\n- Game Data Files: PC in ux0:data/xash3d",
@@ -31571,7 +31571,7 @@
         "data": "https://files.coolatoms.org/xash-data.zip",
         "requirements_checked": "1",
         "added": "2026-08-01T19:07:49Z",
-        "updated": "2026-12-17T22:20:42Z"
+        "updated": "2026-12-18T05:42:22Z"
     },
     {
         "name": "NextBot For PSVita",
