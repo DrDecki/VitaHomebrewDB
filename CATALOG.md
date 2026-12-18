@@ -3,7 +3,7 @@
 Every entry, with the download it currently points at. The ones added since
 31.07.2026 are also listed on their own in [ADDED.md](ADDED.md).
 
-## PSVITA homebrews (1729)
+## PSVITA homebrews (1733)
 
 | Name | Author | Version | Size | Download | Links |
 | --- | --- | --- | ---: | --- | --- |
@@ -490,6 +490,7 @@ Every entry, with the download it currently points at. The ones added since
 | FTP for Vita | M-Essa11 | v.1.0.0 | 0.1 MB | [download](https://github.com/M-Essa11/FTP-for-Vita/releases/download/v1.0.0/FTPForVita.vpk) | [github](https://github.com/M-Essa11/FTP-for-Vita) |
 | FTPlaystation | StonedModder | v.0.1 | 1.9 MB | [download](https://github.com/StonedModder/FTPlaystation/releases/download/0.1/FTPlaystation.vpk) | [github](https://github.com/ItsDeidara/FTPlaystation) |
 | FTPzilla Vita | DavisDev | v.0.90 | 2.0 MB | [download](https://github.com/DavisDev/FtpzillaVita/releases/download/0.90/FtpzillaVita.vpk) | [github](https://github.com/DavisDev/FtpzillaVita) |
+| Full Spectrum Warrior | FridiNaTor1 | v.0.1.1 | 7.2 MB | [download](https://github.com/FridiNaTor1/FSWLauncher/releases/download/v0.1.1/FSWPORT01.vpk) | [github](https://github.com/FridiNaTor1/FSWLauncher) |
 | Funky n Frank | SoulTieGames | v.1.0 | 37.3 MB | [download](https://github.com/SoulTieGames/FunkynFrank-Vita/releases/download/psVita/FunkynFrank_Vita1.0.VPK) | [github](https://github.com/SoulTieGames/FunkynFrank-Vita) |
 | Funky Smugglers Vita | Rinnegatamante | v.1.1 | 1.0 MB | [download](https://github.com/Rinnegatamante/funky_vita/releases/download/v.1.1/funky.vpk) | [github](https://github.com/Rinnegatamante/funky_vita) |
 | Fury3 | StaticLift | v.1.01 | 3.0 MB | [download](https://github.com/StaticLift/fury3/releases/download/v1.01/fury3.vpk) | [github](https://github.com/StaticLift/fury3) |
@@ -532,6 +533,7 @@ Every entry, with the download it currently points at. The ones added since
 | GoHAN Parallel | OneRice07 | v.2.1.0 | 0.4 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/251-GoHAN_Parallel.vpk) | — |
 | Going Nowhere | koleq | b27 | 65.1 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/767-GoingNowhere.vpk) | — |
 | GoldenBalloon | zm2283145 | v.1.7.2 | 4.5 MB | [download](https://github.com/zm2283145/goldenballoon-vita-port/releases/download/v1.7.2/GoldenBalloon-Vita-v1.7.2.vpk) | [github](https://github.com/zm2283145/goldenballoon-vita-port) |
+| GoldenEye: Rogue Agent | n0man1s | v.1.0 | 1.9 MB | [download](https://github.com/n0man1s/GERA-Vita/releases/download/main/GERA.vpk) | [github](https://github.com/n0man1s/GERA-Vita) |
 | GoldenIdol-Vita | WolffsRoom | v.0.8.7 | 19.5 MB | [download](https://github.com/WolffsRoom/GoldenIdol-PSVita/releases/download/v0.8.7/GoldenIdol-Vita-v0.8.7.vpk) | [github](https://github.com/WolffsRoom/GoldenIdol-PSVita) |
 | Golfing Over It with Alva Majo | PatnosDD | v.1.0 | 12.6 MB | [download](https://github.com/PatnosDD/Golfing-Over-It-with-Alva-Majo-PS-VITA/releases/download/Release/GolfingOverIt.vpk) | [github](https://github.com/PatnosDD/Golfing-Over-It-with-Alva-Majo-PS-VITA) |
 | Gone Home | Soup'um | v.1.0.1 | 508.2 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/1147-Gone_Home_for_PlayStation_Vita_V1.0.1.vpk) | [archive.org](https://web.archive.org/web/20260801143000/https://fuhen.homebrew-contest.com/submissions/67) |
@@ -933,6 +935,7 @@ Every entry, with the download it currently points at. The ones added since
 | PanelPop | sharkwouter | v.0.0.3 | 8.8 MB | [download](https://github.com/sharkwouter/panel-pop/releases/download/0.0.3-vita/panel-pop.vpk) | [github](https://github.com/sharkwouter/panel-pop) |
 | Pang Adventures Vita | Rinnegatamante | v.1.1 | 1.8 MB | [download](https://github.com/Rinnegatamante/pang-vita/releases/download/v.1.1/pang.vpk) | [github](https://github.com/Rinnegatamante/pang-vita) |
 | Paper Mario | kaziema | v.0.6.1 | 7.6 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/PaperMarioVita.vpk) | — |
+| Paper Mario: The Thousand-Year Door | Rinnegatamante | v.0.9 | 12.3 MB | [download](https://github.com/Rinnegatamante/paper-mario-ttyd/releases/download/v.0.9/PaperMarioTTYD.vpk) | [github](https://github.com/Rinnegatamante/paper-mario-ttyd) |
 | Paper Train Reloaded Vita | Rinnegatamante | v.1.0 | 2.7 MB | [download](https://github.com/Rinnegatamante/paper-train-vita/releases/download/v.1.0/papertrain.vpk) | [github](https://github.com/Rinnegatamante/paper-train-vita) |
 | Paper Train: Rush Vita | Rinnegatamante | v.1.0 | 2.4 MB | [download](https://github.com/Rinnegatamante/paper_rush-vita/releases/download/v.1.0/papertrainrush.vpk) | [github](https://github.com/Rinnegatamante/paper_rush-vita) |
 | PaperBoat | Rinnegatamante | v.1.0 | 9.4 MB | [download](https://github.com/Rinnegatamante/PaperBoat/releases/download/v.1.0/PaperBoat.vpk) | [github](https://github.com/Rinnegatamante/PaperBoat) |
@@ -1546,6 +1549,7 @@ Every entry, with the download it currently points at. The ones added since
 | vita-tetromino | svennd | v.0.8 | 3.2 MB | [download](https://github.com/svennd/vita-tetromino/releases/download/0.8/tetromino.vpk) | [github](https://github.com/svennd/vita-tetromino/) [wololo.net](http://wololo.net/talk/viewtopic.php?f=116&t=48591) |
 | vita-timer | sinusinu | v.1.03 | 1.4 MB | [download](https://github.com/sinusinu/vita-timer/releases/download/1.03/vita-timer.vpk) | [github](https://github.com/sinusinu/vita-timer) |
 | vita-webdav-client | cy33hc | v.latest | 15.1 MB | [download](https://github.com/cy33hc/vita-webdav-client/releases/download/latest/webdavclient.vpk) | [github](https://github.com/cy33hc/vita-webdav-client) |
+| Vita-Wind | TheLostPantheon | v.1.0.0 | 2.5 MB | [download](https://github.com/TheLostPantheon/vita-wind/releases/download/v1.0.0/vitawind.vpk) | [github](https://github.com/TheLostPantheon/vita-wind) |
 | vitaAirHockey | LaGaipaG | v.0.2 | 0.2 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/30-vitaAirHockey.vpk) | [github](https://github.com/LaGaipaG/vitaAirHockey) |
 | VitaBatteryAlarm | CallmeBK | v.1.0 | 0.4 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/701-BatteryAlarm.vpk) | [github](https://github.com/CallmeBK/VitaBatteryAlarm) |
 | VitaBooks | BenMitnick | v.1.0 | 2.0 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/274-VitaBooks.vpk) | — |
@@ -5152,4 +5156,4 @@ Every entry, with the download it currently points at. The ones added since
 | vita-presence-the-server | TheMightyV | v.0.1 | 3.0 MB | [download](https://github.com/TheMightyV/vita-presence-the-server/releases/download/v.0.1/vita-presence-the-server-win32.exe) | [github](https://github.com/TheMightyV/vita-presence-the-server) |
 | VitaPresence | Electry | v.1.0.0 | 0.7 MB | [download](https://github.com/Electry/VitaPresence/releases/download/v1.0.0/VitaPresence-GUI_v1.0.0_x64.zip) | [github](https://github.com/Electry/VitaPresence) |
 
-5129 entries, 58.6 GB in total.
+5133 entries, 58.6 GB in total.
