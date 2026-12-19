@@ -1882,7 +1882,7 @@
         "description": "Port of Need for Speed Underground 2 for PSVita.",
         "id": "5255",
         "date": "2026-12-12",
-        "titleid": "NFSU2REL1",
+        "titleid": "NFSU2PAC1",
         "screenshots": "",
         "long_description": "Need for Speed Underground 2 is running on PS Vita with the original PC gameplay, cars, tracks, career mode and game files. The original x86 code runs through an ARMv7 recompilation with native Vita graphics and controls. No Remote Play, OpenUG2 or recreated game.",
         "downloads": "0",
