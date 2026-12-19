@@ -27,7 +27,7 @@
     },
     {
         "name": "psp2xmb",
-        "version": "v.0.2.4",
+        "version": "v.0.3.3",
         "author": "originalflava",
         "description": "PS3 XMB plugin for PSVita.",
         "id": "5233",
@@ -39,17 +39,17 @@
         "source": "https://github.com/originalflava/psp2xmb",
         "release_page": "https://github.com/originalflava/psp2xmb/releases",
         "trailer": "",
-        "size": "180969",
+        "size": "198585",
         "data_size": "0",
-        "hash": "1a1fd260c8acbb9be199ebb803ac4b23",
+        "hash": "433d639dd1254d1fa6b5ceb851fabe0a",
         "hash2": "",
         "changelog": "- First Release.",
         "requirements": "",
         "trophies": "0",
         "tags": "",
-        "url": "https://github.com/originalflava/psp2xmb/releases/download/v0.2.4/psp2xmb-v0.2.4.zip",
+        "url": "https://github.com/originalflava/psp2xmb/releases/download/v0.3.3/psp2xmb-v0.3.3.zip",
         "added": "2026-12-11T00:08:53Z",
-        "updated": "2026-12-17T11:13:11Z"
+        "updated": "2026-12-19T10:32:24Z"
     },
     {
         "name": "VitaSaver",
