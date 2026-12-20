@@ -8929,7 +8929,7 @@
     {
         "name": "Jazz² Resurrection",
         "icon": "16ecdd2ef720a20c311dc809707dc1e7a655015fbb825e9c283ba514c3ddcc56.png",
-        "version": "Nightly 2026-12-19 (5077eea)",
+        "version": "Nightly 2026-12-20 (fe5dc4e)",
         "author": "deathkiller",
         "type": "2",
         "description": "Open-source reimplementation of Jazz Jackrabbit 2 for PSVITA.",
@@ -8943,9 +8943,9 @@
         "source": "https://github.com/deathkiller/jazz2-native",
         "release_page": "https://github.com/deathkiller/jazz2-native/actions",
         "trailer": "",
-        "size": "9780971",
+        "size": "9781006",
         "data_size": "0",
-        "hash": "b36b0f823193c319cb75235b1ae914ac",
+        "hash": "9817190cf162f51fe7d38a5eadd00991",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "- Game Data Files: your own copy of Jazz Jackrabbit 2",
@@ -8955,7 +8955,7 @@
         "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/jazz2-resurrection.vpk",
         "data": "",
         "added": "2026-11-21T23:01:09Z",
-        "updated": "2026-12-19T17:13:37Z"
+        "updated": "2026-12-20T05:27:05Z"
     },
     {
         "name": "Engram Installer",
@@ -21713,9 +21713,9 @@
         "source": "https://github.com/isledecomp/isle-portable",
         "release_page": "https://github.com/isledecomp/isle-portable/releases",
         "trailer": "",
-        "size": "7213218",
+        "size": "7213196",
         "data_size": "0",
-        "hash": "aa68a39dd7e8216b5fe27f55215835d1",
+        "hash": "f5dc0c09670ccd7f646052d691cc5e18",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "- Game Data Files: LEGO Island (1997) in ux0:data/isledecomp",
@@ -21726,7 +21726,7 @@
         "data": "",
         "requirements_checked": "1",
         "added": "2026-08-05T20:25:32Z",
-        "updated": "2026-12-19T21:31:56Z"
+        "updated": "2026-12-20T05:25:01Z"
     },
     {
         "name": "Minecraft: Story Mode",
@@ -31914,7 +31914,7 @@
     {
         "name": "Xash3D-FWGS",
         "icon": "ea21c1e094cc19f20ed4e11d671e28f1cee347b2f07d1c64e03c5923d0928aa6.png",
-        "version": "Nightly 2026-12-19",
+        "version": "Nightly 2026-12-20",
         "author": "Xash3D-FWGS Team & fgsfdsfgs",
         "type": "2",
         "description": "Port of Xash3D-FWGS for PSVITA.",
@@ -31928,9 +31928,9 @@
         "source": "https://github.com/FWGS/xash3d-fwgs",
         "release_page": "https://github.com/FWGS/xash3d-fwgs/release",
         "trailer": "",
-        "size": "27974750",
+        "size": "27988144",
         "data_size": "45288926",
-        "hash": "e8ecfcc256d5fb58133949d6f5a438b3",
+        "hash": "15ec1b385dbf2570c43460030acb6af1",
         "hash2": "",
         "changelog": "- First Release.",
         "requirements": "- libshacccg.suprx in ur0:data\n- kubridge.skprx in ur0:tai\n- Game Data Files: PC in ux0:data/xash3d",
@@ -31941,7 +31941,7 @@
         "data": "https://files.coolatoms.org/xash-data.zip",
         "requirements_checked": "1",
         "added": "2026-08-01T19:07:49Z",
-        "updated": "2026-12-19T21:32:57Z"
+        "updated": "2026-12-20T05:26:02Z"
     },
     {
         "name": "NextBot For PSVita",
