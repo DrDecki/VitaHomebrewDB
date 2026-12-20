@@ -4,7 +4,7 @@ Entries added after 31.07.2026. Some came from VitaDB once it was back, some fro
 their authors, some from elsewhere. Kept separate so the preserved catalog stays
 what it was on the day the service went down.
 
-## PSVITA homebrews (736)
+## PSVITA homebrews (737)
 
 | Name | Author | Version | Size | Download | Links |
 | --- | --- | --- | ---: | --- | --- |
@@ -61,6 +61,7 @@ what it was on the day the service went down.
 | Black Ops Zombies | Voyd282 | v.1.00 | 8.3 MB | [download](https://github.com/Voyd282/bo1-zombies-vita/releases/download/Release/bo1zombies.vpk) | [github](https://github.com/Voyd282/bo1-zombies-vita) |
 | Blackout | dragaron | v.1.01 | 2.6 MB | [download](https://github.com/dragaron/Blackout/releases/download/v1.01/Blackout.vpk) | [github](https://github.com/dragaron/Blackout) |
 | Blobby Volley 2 | Sanya-arbuz | v.1.0 | 3.3 MB | [download](https://github.com/Sanya-arbuz/blobbyvolley2/releases/download/v1.0/blobby.vpk) | [github](https://github.com/Sanya-arbuz/blobbyvolley2) |
+| Block Puzzle Torture | PacmanicS | v.1.0.0 | 22.8 MB | [download](https://github.com/pacmanics/Block-Puzzle-Torture-PSVita/releases/download/v1.0.0/block-puzzle-torture-vita-v1.0.0.vpk) | [github](https://github.com/pacmanics/Block-Puzzle-Torture-PSVita) |
 | Boiled Corn | dos | v.1.0 | 5.0 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/BoiledCorn.vpk) | [itch.io](https://dos.itch.io/boiledcorn) |
 | BombSquad Vita | sexcurrybeats | v.1.0 | 2.3 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/BombSquadVita.vpk) | [gitlab](https://gitlab.com/sexcurrybeats/bombsquad-vita) |
 | Bookworm Adventures Deluxe | tomshep1647 | v.0.1.0 | 1.2 MB | [download](https://github.com/tomshep1647/bookworm-adventures-vita/releases/download/v0.1.0/BookwormAdventuresVita.vpk) | [github](https://github.com/tomshep1647/bookworm-adventures-vita) |
@@ -3884,4 +3885,4 @@ what it was on the day the service went down.
 | The Drifter Vita Builder | xob0t | v.1.5.0 | 0.5 MB | [download](https://github.com/xob0t/the-drifter-vita/releases/download/v1.5.0/the-drifter-vita.zip) | [github](https://github.com/xob0t/the-drifter-vita) |
 | VCI-TOOLS | oestriot | v.1.4.1 | 2.8 MB | [download](https://github.com/oestriot/VCI-TOOLS/releases/download/v1.4.1/vci-tools-windows.zip) | [github](https://github.com/oestriot/VCI-TOOLS) |
 
-3860 entries, 28.9 GB in total.
+3861 entries, 28.9 GB in total.
