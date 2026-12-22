@@ -31,16 +31,16 @@ rebuilt from a repository.
 | PC tools | 27 | 27 |
 | **Total** | **1289** | **1289 (100%)** |
 
-The table above counts the catalog as it stood on 2026-07-31. Another 4137 entries
+The table above counts the catalog as it stood on 2026-07-31. Another 4147 entries
 have been added since, from VitaDB, from the authors themselves and from the wider
 scene; those are listed separately in [ADDED.md](ADDED.md).
 
-**61.4 GB** in total.
+**61.5 GB** in total.
 
 | Asset | Recovered |
 | --- | ---: |
 | Metadata | 100% (1289 entries) |
-| Icons | 100% (4349) |
+| Icons | 100% (4352) |
 | Data files | 5 missing |
 | In-game trophies | 28 sets |
 
@@ -75,8 +75,8 @@ Every entry carries a direct download URL in its `url` field, so a client does n
 redirect endpoint. Most point at a release asset on the author's own repository; what the
 authors no longer host is mirrored here, either on the `mirror` release tag or, for small
 files, served straight from GitHub Pages. A few sit on archive.org items. Every URL is
-checked regularly and all of them answer. Entries that only exist as a nightly build are not
-added, see [REMOVED.md](REMOVED.md) for why.
+checked regularly and all of them answer. Nightly builds are
+welcome too. Their version is the build date, and a job checks them for new builds every three hours.
 
 Download counts are frozen at their 2026-07-31 values, because static hosting cannot count.
 Sorting by popularity still works, it just describes the day the site went down.
@@ -94,9 +94,9 @@ Themes are unaffected. They have always been hosted separately at
 ## Adding an entry
 
 Open an [issue](https://github.com/DrDecki/VitaHomebrewDB/issues) with a link to a
-tagged release, or say so on [Discord](https://discord.gg/bwEVFMnDDA). Author, version and
+release or a nightly build, or say so on [Discord](https://discord.gg/bwEVFMnDDA). Author, version and
 a one-line description help, but a link on its own is fine. Everything else is read out of
-the VPK. Nightly builds are not allowed, see [REMOVED.md](https://github.com/DrDecki/VitaHomebrewDB/blob/main/REMOVED.md) for why.
+the VPK.
 
 Entries are added by hand, not automatically.
 

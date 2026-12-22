@@ -3,7 +3,7 @@
 # Runs watch_vitadb.py first and works through its list of new entries.
 # Vita homebrews with a VPK in their GitHub release point at that release.
 # Everything else is taken over from VitaDB as it is.
-# Skipped: blocklist entries, Gameloft and nightly-only entries.
+# Skipped: blocklist entries and Gameloft. Nightly builds are allowed, tools/nightly.py keeps them current.
 # VitaDB download links (get_hb_url.php) are replaced by the GitHub asset they
 # point at, or by a copy in the mirror release.
 # python3 tools/vitadb_sync.py --fix-urls does that for entries already in the catalog.
@@ -228,8 +228,8 @@ for name, author, label, datum, src in neu:
     if why:
         print('  SKIP  %-34s %s' % (name[:34], why))
         continue
-    if name in SKIP or 'nightly' in (v.get('version') or '').lower():
-        print('  SKIP  %-34s nightly' % name[:34])
+    if name in SKIP:
+        print('  SKIP  %-34s in SKIP' % name[:34])
         continue
     m = re.search(r'github\.com/([^/\s]+/[^/\s?#]+)', src)
     repo = re.sub(r'(\.git)?/*$', '', m.group(1)) if m else None

@@ -6,6 +6,9 @@ report does not suggest them again.
 
 ## Nightly-only builds, removed 2026-09-14
 
+**Update 2026-12-22:** nightly builds are allowed again. `tools/nightly.py` checks them every
+three hours and refreshes version, size and hash. The text below explains the old rule.
+
 A nightly URL always serves the newest build, so the catalog cannot
 describe a defined state: the stored hash is stale within hours, no
 client can tell whether an update is due, and users report bugs that

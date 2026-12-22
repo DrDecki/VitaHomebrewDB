@@ -1,4 +1,4 @@
-import datetime, hashlib, io, json, os, re, subprocess, sys, time, urllib.request, zipfile
+import datetime, email.utils, hashlib, io, json, os, re, subprocess, sys, time, urllib.request, zipfile
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from media import _upload
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); WRITE = '--write' in sys.argv
@@ -10,11 +10,20 @@ def api(p):
     r = subprocess.run(['gh', 'api', p], capture_output=True, text=True)
     return json.loads(r.stdout) if r.returncode == 0 and r.stdout.strip() else None
 def get(u): return urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'VitaHomebrewDB'}), timeout=900).read()
+def head(u):
+    r = urllib.request.urlopen(urllib.request.Request(u, method='HEAD', headers={'User-Agent': 'VitaHomebrewDB'}), timeout=60)
+    d = email.utils.parsedate_to_datetime(r.headers['Last-Modified']) if r.headers.get('Last-Modified') else datetime.datetime.now(datetime.timezone.utc)
+    return r.headers.get('Content-Length'), d.strftime('%Y-%m-%d')
 cat = {}; todo = []
 for f in FILES:
     for a in json.load(open(os.path.join(ROOT, f), encoding='utf-8')):
         cat[a['url']] = (f, a)
         m = ROLL.match(a.get('url') or '')
+        if not m and 'nightly' in (a.get('version') or '').lower() and (a.get('url') or '').startswith('https://') and 'github.com/' not in a['url']:
+            try: size, day = head(a['url'])
+            except Exception as e: print('  %s: %s' % (a['name'], type(e).__name__)); continue
+            if size and size != a.get('size'): todo.append(('roll', f, a['id'], a['name'], a['url'], 'Nightly ' + day, None))
+            continue
         if not m or 'DrDecki/VitaHomebrewDB' in m.group(1): continue
         rel = api('repos/%s/releases/tags/%s' % (m.group(1), m.group(2)))
         x = next((y for y in (rel or {}).get('assets', []) if y['name'] == m.group(3)), None)

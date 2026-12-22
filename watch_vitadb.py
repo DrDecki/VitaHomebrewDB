@@ -31,8 +31,8 @@ def norm(s):
 def vernum(s):
     return [int(x) for x in re.findall(r'\d+', s or '')[:4]]
 
-# Bewusst entfernt: nur als Nightly verfuegbar, siehe REMOVED.md
-NIGHTLY_ONLY = {'186', '405', '553', '815', '910', '1028', '1093', '1504'}
+# Already in the catalog with their own nightly builds (tools/nightly.py keeps them current)
+NIGHTLY_ONLY = {'553', '815', '910', '1028', '1093', '1504'}
 
 AL = json.load(open(os.path.join(ROOT, 'author_aliases.json'), encoding='utf-8'))
 neu_alle, upd_alle = [], []
@@ -96,7 +96,7 @@ for label, ep, datei in ENDPOINTS:
             if treffer and tid and treffer.get('titleid') and treffer['titleid'].upper() != tid and norm(treffer.get('author'))[:4] != au:
                 treffer = None
         if not treffer:
-            if str(a.get('id')) in NIGHTLY_ONLY or 'nightly' in (a.get('version') or '').lower():
+            if str(a.get('id')) in NIGHTLY_ONLY:
                 continue
             neu_alle.append((label, a))
             continue

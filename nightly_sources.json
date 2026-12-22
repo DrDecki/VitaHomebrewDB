@@ -21,5 +21,16 @@
         "author": "NZP Team",
         "desc": "Nazi Zombies: Portable, a fan-made zombies game on a Quake engine, for PSVITA.",
         "requirements": "- Data files: extract the data archive to ux0:data/"
+    },
+    {
+        "name": "NooDS",
+        "repo": "Hydr8gon/NooDS",
+        "tag": "release",
+        "asset": "noods-vita.zip",
+        "file": "noods-vita.vpk",
+        "type": "emulator",
+        "author": "Hydr8gon",
+        "desc": "Nintendo DS and Game Boy Advance emulator.",
+        "requirements": ""
     }
 ]

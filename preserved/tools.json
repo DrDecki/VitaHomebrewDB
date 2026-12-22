@@ -2157,5 +2157,31 @@
         "url": "https://github.com/yyoossk/vita-gallery/releases/download/20261123-1951/VitaGallery-20261123-1951.zip",
         "added": "2026-12-22T14:44:14Z",
         "updated": "2026-12-22T14:44:14Z"
+    },
+    {
+        "name": "Vita3K",
+        "version": "Nightly 2026-12-21",
+        "author": "Vita3K",
+        "description": "Experimental PS Vita emulator for Windows, Linux, macOS and Android.",
+        "id": "5616",
+        "date": "2026-12-22",
+        "screenshots": "",
+        "long_description": "",
+        "downloads": "",
+        "status": "",
+        "source": "https://github.com/Vita3K/Vita3K",
+        "release_page": "https://github.com/Vita3K/Vita3K/releases",
+        "trailer": "",
+        "size": "38595825",
+        "data_size": "",
+        "hash": "38d98c741d28a36150df8ffdbee56cea",
+        "hash2": "",
+        "changelog": "- First Release",
+        "requirements": "",
+        "trophies": "",
+        "tags": "",
+        "url": "https://github.com/Vita3K/Vita3K/releases/download/continuous/windows-latest.zip",
+        "added": "2026-12-22T15:43:21Z",
+        "updated": "2026-12-22T15:43:21Z"
     }
 ]

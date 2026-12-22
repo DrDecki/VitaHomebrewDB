@@ -5362,5 +5362,31 @@
         "url": "https://github.com/Retroaria/combo-peel-vita/releases/download/v1.1/combo_peel.skprx",
         "added": "2026-12-22T14:43:00Z",
         "updated": "2026-12-22T14:43:00Z"
+    },
+    {
+        "name": "retail_razorconnect",
+        "version": "Nightly 2026-10-12",
+        "author": "FlyingFoxEnt",
+        "description": "Connects a retail console to the official SDK tools for debugging and profiling.",
+        "id": "5615",
+        "date": "2026-12-22",
+        "screenshots": "",
+        "long_description": "",
+        "downloads": "",
+        "status": "",
+        "source": "https://github.com/FlyingFoxEnt/retail_razorconnect",
+        "release_page": "https://github.com/FlyingFoxEnt/retail_razorconnect/releases",
+        "trailer": "",
+        "size": "44051",
+        "data_size": "",
+        "hash": "607682be1f144eb5ebcaf9c2e6319ebb",
+        "hash2": "",
+        "changelog": "- First Release",
+        "requirements": "- Official PS Vita SDK tools",
+        "trophies": "",
+        "tags": "",
+        "url": "https://github.com/FlyingFoxEnt/retail_razorconnect/releases/download/release/retail_razorconnect.zip",
+        "added": "2026-12-22T15:43:20Z",
+        "updated": "2026-12-22T15:43:20Z"
     }
 ]
