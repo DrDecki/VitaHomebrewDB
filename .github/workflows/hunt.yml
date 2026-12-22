@@ -1,0 +1,27 @@
+name: Hunt
+
+on:
+  push:
+    branches: [hunt]
+    paths: ['hunt/run.txt']
+
+permissions:
+  contents: write
+
+jobs:
+  hunt:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch release data
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -o pipefail
+          python3 hunt/hunt_releases.py hunt/releases.json | tee hunt/log.txt
+          git config user.name DrDecki
+          git config user.email drdecki@users.noreply.github.com
+          git add hunt/releases.json hunt/log.txt
+          git commit -q -m 'Add release data'
+          git push -q origin HEAD:hunt
