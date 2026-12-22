@@ -32,7 +32,7 @@
     {
         "name": "RetroShell",
         "icon": "df1c7ddc13ba82bc915950807d153e6fff97fd174ffe96ac23418765414ee2b8.png",
-        "version": "v.1.0.0-beta.8",
+        "version": "v.1.0.0-beta.9",
         "author": "dadcapgamer",
         "type": "5",
         "description": "Emulator frontend for the PSP built on libretro cores.",
@@ -46,18 +46,18 @@
         "source": "https://github.com/dadcapgamer/retroshellpsp",
         "release_page": "https://github.com/dadcapgamer/retroshellpsp/releases",
         "trailer": "",
-        "size": "17944647",
+        "size": "17966888",
         "data_size": "0",
-        "hash": "c587d1937bed42e4b5d5fd4f9f2c4905",
+        "hash": "9e87856ab8aeb01c1a9d2d705e36129f",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "Your own games and BIOS files",
         "trophies": "0",
         "tags": "",
-        "url": "https://github.com/dadcapgamer/retroshellpsp/releases/download/v1.0.0-beta.8/RetroShell-PSP-v1.0.0-beta.8.zip",
+        "url": "https://github.com/dadcapgamer/retroshellpsp/releases/download/v1.0.0-beta.9/RetroShell-PSP-v1.0.0-beta.9.zip",
         "data": "",
         "added": "2026-12-11T16:16:06Z",
-        "updated": ""
+        "updated": "2026-12-22T12:26:12Z"
     },
     {
         "name": "Alone in the Dark (AITD)",

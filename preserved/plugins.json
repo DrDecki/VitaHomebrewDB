@@ -27,7 +27,7 @@
     },
     {
         "name": "psp2xmb",
-        "version": "v.0.3.4",
+        "version": "v.0.4.1",
         "author": "originalflava",
         "description": "PS3 XMB plugin for PSVita.",
         "id": "5233",
@@ -39,17 +39,17 @@
         "source": "https://github.com/originalflava/psp2xmb",
         "release_page": "https://github.com/originalflava/psp2xmb/releases",
         "trailer": "",
-        "size": "200292",
+        "size": "203644",
         "data_size": "0",
-        "hash": "c44eb75b9e516c9e4262f829cdcd3507",
+        "hash": "82f621fccc63870d1975c66df11ed9a0",
         "hash2": "",
         "changelog": "- First Release.",
         "requirements": "",
         "trophies": "0",
         "tags": "",
-        "url": "https://github.com/originalflava/psp2xmb/releases/download/v0.3.4/psp2xmb-v0.3.4.zip",
+        "url": "https://github.com/originalflava/psp2xmb/releases/download/v0.4.1/psp2xmb-v0.4.1.zip",
         "added": "2026-12-11T00:08:53Z",
-        "updated": "2026-12-20T10:24:29Z"
+        "updated": "2026-12-22T12:27:12Z"
     },
     {
         "name": "VitaSaver",
@@ -1239,7 +1239,7 @@
     },
     {
         "name": "vitacompanion",
-        "version": "v.1.12",
+        "version": "v.1.13",
         "author": "devnoname120",
         "description": "Development helper plugin.",
         "id": "488",
@@ -1251,17 +1251,17 @@
         "source": "https://github.com/devnoname120/vitacompanion",
         "release_page": "https://github.com/devnoname120/vitacompanion/releases",
         "trailer": "",
-        "size": "46561",
+        "size": "52953",
         "data_size": "0",
-        "hash": "54e84fba893e6e806c0967eeee1c5d28",
+        "hash": "d4890c1f7bd6a2f4cde60fcd26f7f394",
         "hash2": "",
         "changelog": "",
         "requirements": "",
         "trophies": "0",
         "tags": "",
-        "url": "https://github.com/devnoname120/vitacompanion/releases/download/1.12/vitacompanion.suprx",
+        "url": "https://github.com/devnoname120/vitacompanion/releases/download/1.13/vitacompanion.suprx",
         "added": "2026-08-02T18:45:53Z",
-        "updated": "2026-12-07T15:43:58Z"
+        "updated": "2026-12-22T12:28:13Z"
     },
     {
         "name": "pngshot",
@@ -3988,7 +3988,7 @@
     },
     {
         "name": "vitastream",
-        "version": "v.2.3",
+        "version": "v.2.5",
         "author": "devnoname120 & xerpi",
         "description": "USB video and audio streaming for PSVita.",
         "id": "4926",
@@ -4000,17 +4000,17 @@
         "source": "https://github.com/devnoname120/vitastream",
         "release_page": "https://github.com/devnoname120/vitastream/releases",
         "trailer": "",
-        "size": "20240",
+        "size": "28440",
         "data_size": "0",
-        "hash": "b8be7719f5ca639841b6ec56b22fb91a",
+        "hash": "33734f098de326aa48174724f409ed96",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "",
         "trophies": "0",
         "tags": "",
-        "url": "https://github.com/devnoname120/vitastream/releases/download/v2.3/vitastream.skprx",
+        "url": "https://github.com/devnoname120/vitastream/releases/download/v2.5/vitastream.skprx",
         "added": "2026-11-23T17:56:18Z",
-        "updated": "2026-11-23T17:56:18Z"
+        "updated": "2026-12-22T12:29:13Z"
     },
     {
         "name": "unmount",
