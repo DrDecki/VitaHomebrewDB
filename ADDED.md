@@ -4,7 +4,7 @@ Entries added after 31.07.2026. Some came from VitaDB once it was back, some fro
 their authors, some from elsewhere. Kept separate so the preserved catalog stays
 what it was on the day the service went down.
 
-## PSVITA homebrews (894)
+## PSVITA homebrews (895)
 
 | Name | Author | Version | Size | Download | Links |
 | --- | --- | --- | ---: | --- | --- |
@@ -430,6 +430,7 @@ what it was on the day the service went down.
 | Noctopage | stevenjc2009-byte | v.00.05 | 15.1 MB | [download](https://github.com/stevenjc2009-byte/noctopage/releases/download/v00.05/Noctopage.vpk) | [github](https://github.com/stevenjc2009-byte/noctopage) |
 | Noisy Mansion | Extintor Incendiandose | v.1.0 | 34.7 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/Noisy_Mansion.vpk) | [itch.io](https://jalm24.itch.io/noisy-mansion-ps-vita) |
 | Non-Competitive Singing Potatoes | dos \& Holy Pangolin | v.1.0 | 21.9 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/SingingPotatoes.vpk) | [itch.io](https://dos.itch.io/potatoes) |
+| NooDS | Hydr8gon | Nightly 2026-08-09 | 0.5 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/noods-vita.vpk) | [github](https://github.com/Hydr8gon/NooDS) |
 | NoSleep | LiEnby | v.0.1 | 0.0 MB | [download](https://git.silica.codes/Li/nosleep/releases/download/v0.1/NoSleep.vpk) | [git.silica.codes](https://git.silica.codes/Li/nosleep) |
 | Not Tetris 2 | wld-16 | v.0.7 | 4.8 MB | [download](https://github.com/wld-16/nottetris2/releases/download/v0.7/nottetris2.vpk) | [github](https://github.com/wld-16/nottetris2) |
 | NovelReader | basitalitech | v.1.0.0 | 7.7 MB | [download](https://github.com/basitalitech/NovelReader/releases/download/v1.0.0/NovelReader.vpk) | [github](https://github.com/basitalitech/NovelReader) |
@@ -4171,4 +4172,4 @@ what it was on the day the service went down.
 | VitaTheme | jotadev27 | v.1.2.0 | 96.8 MB | [download](https://github.com/jotadev27/VitaTheme/releases/download/v1.2.0/VitaTheme-1.2.0-Windows-x64-Portable.exe) | [github](https://github.com/jotadev27/VitaTheme) |
 | VitaTheme Architect | Slyfalco | v.3.0 | 20.7 MB | [download](https://github.com/Slyfalco/Vita-Theme-Architect/releases/download/v3.0/vitaThemeArchitect-windows-x64-standard.zip) | [github](https://github.com/Slyfalco/Vita-Theme-Architect) |
 
-4147 entries, 31.8 GB in total.
+4148 entries, 31.8 GB in total.
