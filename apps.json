@@ -26740,9 +26740,9 @@
         "source": "https://github.com/isledecomp/isle-portable",
         "release_page": "https://github.com/isledecomp/isle-portable/releases",
         "trailer": "",
-        "size": "7262693",
+        "size": "7262681",
         "data_size": "0",
-        "hash": "aa2dc86352efddc962f26c177e9cc46c",
+        "hash": "9c1b6ff5437d4532e6835bfad81d7336",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "- Game Data Files: LEGO Island (1997) in ux0:data/isledecomp",
@@ -26753,7 +26753,7 @@
         "data": "",
         "requirements_checked": "1",
         "added": "2026-08-05T20:25:32Z",
-        "updated": "2026-12-22T10:33:39Z"
+        "updated": "2026-12-22T19:30:34Z"
     },
     {
         "name": "Minecraft: Story Mode",
