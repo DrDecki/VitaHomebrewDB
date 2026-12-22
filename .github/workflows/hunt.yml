@@ -11,17 +11,23 @@ permissions:
 jobs:
   hunt:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-      - name: Fetch release data
+      - name: Run the script named in hunt/run.txt
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -o pipefail
-          python3 hunt/hunt_releases.py hunt/releases.json | tee hunt/log.txt
+          pip install -q pillow
+          case "$(head -1 hunt/run.txt)" in
+            releases) python3 hunt/hunt_releases.py hunt/releases.json | tee hunt/log.txt ;;
+            shots_find) python3 hunt/shots_find.py | tee hunt/log.txt ;;
+            shots_upload) python3 hunt/shots_upload.py | tee hunt/log.txt ;;
+            *) echo "unknown job"; exit 1 ;;
+          esac
           git config user.name DrDecki
           git config user.email drdecki@users.noreply.github.com
-          git add hunt/releases.json hunt/log.txt
-          git commit -q -m 'Add release data'
+          git add hunt
+          git commit -q -m 'Add hunt results'
           git push -q origin HEAD:hunt
