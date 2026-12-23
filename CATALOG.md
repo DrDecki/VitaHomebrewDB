@@ -3,7 +3,7 @@
 Every entry, with the download it currently points at. The ones added since
 31.07.2026 are also listed on their own in [ADDED.md](ADDED.md).
 
-## PSVITA homebrews (1924)
+## PSVITA homebrews (1925)
 
 | Name | Author | Version | Size | Download | Links |
 | --- | --- | --- | ---: | --- | --- |
@@ -1438,6 +1438,7 @@ Every entry, with the download it currently points at. The ones added since
 | Super Dungeon Delta | ParallelProductions | v1.0.2-vita | 25.7 MB | [download](https://github.com/ParallelProductions/super-dungeon-delve-vita/releases/download/v1.0.1-vita.2/Dungeon.UI.Update.vpk) | [github](https://github.com/ParallelProductions/super-dungeon-delve-vita) |
 | Super Hero Chronicles | island-games | v.1.0 | 6.0 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/32-Super_Hero_Chronicles.vpk) | [wololo.net](https://wololo.net/talk/viewtopic.php?f=116&t=46677) |
 | Super Hexagon Vita | mcallbosco | v.1.0 | 1.8 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/1408-superhexagon_vita.vpk) | [github](https://github.com/mcallbosco/super-hexagon-vita) |
+| Super Mario 63 Vita | DrDecki | v.1.0 | 126.9 MB | [download](https://github.com/DrDecki/sm63-vita/releases/download/1.0/sm63.vpk) | [github](https://github.com/DrDecki/sm63-vita) |
 | Super Mario All-Stars Vita | Rinnegatamante | v.1.1.1 | 1.5 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/1280-super-mario-all-stars-vita-1.1.1.vpk) | [github](https://github.com/Rinnegatamante/smw) [psx-place.com](https://www.psx-place.com/threads/release-super-mario-all-stars-vita.47994/) |
 | Super Mario BOOM | MEGAgameBoy | v.1.0 | 17.4 MB | [download](https://github.com/MEGAgameBoy/Super-Mario-Boom-PS-Vita-Port/releases/download/1.0/smb1.0.VPK) | [github](https://github.com/MEGAgameBoy/Super-Mario-Boom-PS-Vita-Port) |
 | Super Mario Galaxy | CBOC-Vita-Lab | v.3.2.3 | 13.4 MB | [download](https://github.com/CBOC-Vita-Lab/galaxy-vita/releases/download/v3.2.3/Galaxy-Vita.vpk) | [github](https://github.com/cboc-vita-lab/galaxy-vita) |
@@ -5476,4 +5477,4 @@ Every entry, with the download it currently points at. The ones added since
 | VitaTheme | jotadev27 | v.1.2.0 | 96.8 MB | [download](https://github.com/jotadev27/VitaTheme/releases/download/v1.2.0/VitaTheme-1.2.0-Windows-x64-Portable.exe) | [github](https://github.com/jotadev27/VitaTheme) |
 | VitaTheme Architect | Slyfalco | v.3.0 | 20.7 MB | [download](https://github.com/Slyfalco/Vita-Theme-Architect/releases/download/v3.0/vitaThemeArchitect-windows-x64-standard.zip) | [github](https://github.com/Slyfalco/Vita-Theme-Architect) |
 
-5453 entries, 61.8 GB in total.
+5454 entries, 62.0 GB in total.

@@ -4,7 +4,7 @@ Entries added after 31.07.2026. Some came from VitaDB once it was back, some fro
 their authors, some from elsewhere. Kept separate so the preserved catalog stays
 what it was on the day the service went down.
 
-## PSVITA homebrews (911)
+## PSVITA homebrews (912)
 
 | Name | Author | Version | Size | Download | Links |
 | --- | --- | --- | ---: | --- | --- |
@@ -666,6 +666,7 @@ what it was on the day the service went down.
 | STSPSVITA | mmrmagno | v.1.0.4 | 0.4 MB | [download](https://github.com/mmrmagno/stspsvita/releases/download/v1.0.4/STSPSVITA.vpk) | [github](https://github.com/mmrmagno/stspsvita) |
 | Sudorku | dragaron | v.1.01 | 3.1 MB | [download](https://github.com/dragaron/Sudorku/releases/download/v1.01/Sudorku.vpk) | [github](https://github.com/dragaron/Sudorku) |
 | Sumvita | stevenjc2009-byte | v.1.2.0 | 2.4 MB | [download](https://github.com/stevenjc2009-byte/sumvita/releases/download/v1.2.0/Sumvita.vpk) | [github](https://github.com/stevenjc2009-byte/sumvita) |
+| Super Mario 63 Vita | DrDecki | v.1.0 | 126.9 MB | [download](https://github.com/DrDecki/sm63-vita/releases/download/1.0/sm63.vpk) | [github](https://github.com/DrDecki/sm63-vita) |
 | Super Mario Galaxy | CBOC-Vita-Lab | v.3.2.3 | 13.4 MB | [download](https://github.com/CBOC-Vita-Lab/galaxy-vita/releases/download/v3.2.3/Galaxy-Vita.vpk) | [github](https://github.com/cboc-vita-lab/galaxy-vita) |
 | Super Mario Galaxy (Producdevity) | Producdevity | v.2.0 | 8.2 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/Galaxy-Vita.vpk) | [github](https://github.com/Producdevity/SuperMarioGalaxyVita) |
 | Super Mario Strikers Vita | robin994 | v.1.5.0 | 3.7 MB | [download](https://github.com/robin994/strikersVita/releases/download/v1.5.0/strikers_vita.vpk) | [github](https://github.com/robin994/strikersVita) |
@@ -4188,4 +4189,4 @@ what it was on the day the service went down.
 | VitaTheme | jotadev27 | v.1.2.0 | 96.8 MB | [download](https://github.com/jotadev27/VitaTheme/releases/download/v1.2.0/VitaTheme-1.2.0-Windows-x64-Portable.exe) | [github](https://github.com/jotadev27/VitaTheme) |
 | VitaTheme Architect | Slyfalco | v.3.0 | 20.7 MB | [download](https://github.com/Slyfalco/Vita-Theme-Architect/releases/download/v3.0/vitaThemeArchitect-windows-x64-standard.zip) | [github](https://github.com/Slyfalco/Vita-Theme-Architect) |
 
-4164 entries, 32.2 GB in total.
+4165 entries, 32.3 GB in total.
