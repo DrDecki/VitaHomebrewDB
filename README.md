@@ -31,16 +31,16 @@ rebuilt from a repository.
 | PC tools | 27 | 27 |
 | **Total** | **1289** | **1289 (100%)** |
 
-The table above counts the catalog as it stood on 2026-07-31. Another 4148 entries
+The table above counts the catalog as it stood on 2026-07-31. Another 4164 entries
 have been added since, from VitaDB, from the authors themselves and from the wider
 scene; those are listed separately in [ADDED.md](ADDED.md).
 
-**61.5 GB** in total.
+**61.8 GB** in total.
 
 | Asset | Recovered |
 | --- | ---: |
 | Metadata | 100% (1289 entries) |
-| Icons | 100% (4354) |
+| Icons | 100% (4368) |
 | Data files | 5 missing |
 | In-game trophies | 28 sets |
 
