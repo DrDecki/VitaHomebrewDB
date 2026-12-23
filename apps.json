@@ -27647,7 +27647,7 @@
         "data_size": "354971",
         "hash": "e98b85d919626c86b7dd4e86ed02fad6",
         "hash2": "",
-        "changelog": "- OpenGL renderer and 60 FPS are now the default\n- libshacccg.suprx is now required\n- Old settings are converted once on first start",
+        "changelog": "- New OpenGL renderer, the game now runs on the GPU instead of the CPU\n- 60 FPS in Marathon, Marathon 2 and Marathon Infinity\n- Needs libshacccg.suprx now (you can install it with ShaRKBR33D)\n- The Marathon logo now fades into the Scenario Chooser when you start the app\n- The cheat console now shows what you type above the keyboard\n- Existing preferences are updated to the new renderer and 60 FPS once (you can change it back in the Graphics settings)",
         "requirements": "- libshacccg.suprx in ur0:data\n- Game Data Files: PC in ux0:data/AlephOne",
         "trophies": "0",
         "tags": "",
