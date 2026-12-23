@@ -2243,7 +2243,7 @@ what it was on the day the service went down.
 | Lux Aeterna | chriopter | v.1.0 | 1.6 MB | [download](https://archive.org/download/cathedral_202610/Cathedral.zip) | [archive.org](https://archive.org/details/cathedral_202610) |
 | LVGL Demo | Paul Sajna (sajattack) | v.1.0 | 0.6 MB | [download](https://archive.org/download/psp-lvgl/psp-lvgl.zip) | [archive.org](https://archive.org/details/psp-lvgl) |
 | LyricShow Player Mod | 诗诺比 | v.1.0 | 1.5 MB | [download](https://archive.org/download/lyricshow-player-v0.9.7-mod/Mp3Player.zip) | [archive.org](https://archive.org/details/lyricshow-player-v0.9.7-mod) |
-| M33-8 | PSP-Arkfive | Nightly 2026-12-21 | 1.3 MB | [download](https://github.com/PSP-Arkfive/M33-8/releases/download/latest/M33-8.zip) | [github](https://github.com/PSP-Arkfive/M33-8) |
+| M33-8 | PSP-Arkfive | Nightly 2026-12-23 | 1.3 MB | [download](https://github.com/PSP-Arkfive/M33-8/releases/download/latest/M33-8.zip) | [github](https://github.com/PSP-Arkfive/M33-8) |
 | m4c | mcidclan | v.2.4 | 3.1 MB | [download](https://archive.org/download/m-4-c-00621-00000/m4c_v2.4.zip) | [archive.org](https://archive.org/details/m-4-c-00621-00000) |
 | M4C Demo Camera Control | Mcidclan | v.1.0 | 0.9 MB | [download](https://archive.org/download/m4c-demo-camera-control/m4c-demo-camera-control.zip) | [archive.org](https://archive.org/details/m4c-demo-camera-control) |
 | Mac 10 | MrX256 | v.1.0 | 0.8 MB | [download](https://archive.org/download/mac-10.7z/MAC10.zip) | [archive.org](https://archive.org/details/mac-10.7z) |

@@ -93789,7 +93789,7 @@
     {
         "name": "M33-8",
         "icon": "69c8d9a67034bd7c494bf68a82d26dfe065782e0ec9b12dced99e314cd62d851.png",
-        "version": "Nightly 2026-12-21",
+        "version": "Nightly 2026-12-23",
         "author": "PSP-Arkfive",
         "type": "4",
         "description": "Continuation of the M33 custom firmware for several older PSP firmwares.",
@@ -93803,9 +93803,9 @@
         "source": "https://github.com/PSP-Arkfive/M33-8",
         "release_page": "https://github.com/PSP-Arkfive/M33-8/releases",
         "trailer": "",
-        "size": "1377150",
+        "size": "1377095",
         "data_size": "",
-        "hash": "adbeb30ba1c0d1f38ce9f483b854ba9e",
+        "hash": "c2d25cdc328362202e641f079585d219",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "",
@@ -93814,7 +93814,7 @@
         "url": "https://github.com/PSP-Arkfive/M33-8/releases/download/latest/M33-8.zip",
         "data": "",
         "added": "2026-12-22T15:43:18Z",
-        "updated": "2026-12-22T15:43:18Z"
+        "updated": "2026-12-23T01:31:36Z"
     },
     {
         "name": "PRO-D",
