@@ -53,7 +53,7 @@ Every entry, with the download it currently points at. The ones added since
 | AGWOAN | Borad Games | Demo | 3.1 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/457-AGWOAN-PSV.vpk) | [drive](https://drive.google.com/file/d/1r23ZFlm_0RnJdARX2FEJ9JbbsciDeAnM/view) |
 | Air Pressure | majonessyltetoy | v.1.0.0 | 25.6 MB | [download](https://github.com/majonessyltetoy/airpressure/releases/download/v1.0.0/airpressure.vpk) | [github](https://github.com/majonessyltetoy/airpressure) |
 | AirVita | hide1983 | v.1.09 | 3.4 MB | [download](https://github.com/hide1983/air-vita/releases/download/v1.09/AirVita.vpk) | [github](https://github.com/hide1983/air-vita) |
-| Aleph One Vita | DrDecki | v.2.1.1 | 6.5 MB | [download](https://github.com/DrDecki/Aleph-One-PsVita/releases/download/AlephOneVita2.1.1/alephone.vpk) | [github](https://github.com/DrDecki/Aleph-One-PsVita) |
+| Aleph One Vita | DrDecki | v.3.0 | 7.0 MB | [download](https://github.com/DrDecki/alephone-vita/releases/download/3.0/alephone.vpk) | [github](https://github.com/DrDecki/alephone-vita) |
 | Alex 4 | withLogic | v.1.0 | 0.8 MB | [download](https://github.com/withLogic/alex4/releases/download/1.0/alex4.vpk) | [github](https://github.com/withLogic/alex4) |
 | Alien Hominid | unclejahjah | v.build-2026-11-05 | 0.4 MB | [download](https://github.com/unclejahjah/ahhd-vita/releases/download/build-2026-11-05/ahhd_vita.vpk) | [github](https://github.com/unclejahjah/ahhd-vita) |
 | Aliens versus Predator: Extinction | omgparkingspace | v.1.0 | 11.2 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/aliens-versus-predator-extinction-v1.0.vpk) | [github](https://github.com/omgparkingspace/AvP-Extinction-Vita) |
