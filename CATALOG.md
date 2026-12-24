@@ -1829,7 +1829,7 @@ Every entry, with the download it currently points at. The ones added since
 | VitaWave | Jyotiraditya-Samal | v.1.0 | 43.1 MB | [download](https://github.com/Jyotiraditya-Samal/Vitawave/releases/download/v1.0.0-stable/VitaWave.vpk) | [github](https://github.com/Jyotiraditya-Samal/Vitawave) [itch.io](https://jyotiraditya-samal.itch.io/vitawave) |
 | VitaWave (SadXresto) | SadXresto | v.1.0.0 | 4.1 MB | [download](https://github.com/SadXresto/VitaWave/releases/download/v1.0.0/VitaWave.vpk) | [github](https://github.com/SadXresto/VitaWave) |
 | vitaWolfen | Rinnegatamante | v.1.7 | 7.9 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/31-vitaWolfen.vpk) | [github](https://github.com/Rinnegatamante/vitaWolfen) [psx-place.com](https://www.psx-place.com/threads/vitawolfen.31918/) |
-| VitaWoW | drugpilled | v.1.0 | 13.1 MB | [download](https://github.com/drugpilled/VitaWoW/releases/download/nightly/VitaWoW.vpk) | [github](https://github.com/drugpilled/VitaWoW) |
+| VitaWoW | drugpilled | v.1.0 | 13.2 MB | [download](https://github.com/drugpilled/VitaWoW/releases/download/nightly/VitaWoW.vpk) | [github](https://github.com/drugpilled/VitaWoW) |
 | vitaXash3D | fgsfdsfgs | v.4 fix | 1.7 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/365-vitaXash3D.vpk) | [github](https://github.com/fgsfdsfgs/vitaXash3D) |
 | VitaXMB | dekiller82 | v.1.11.0 | 11.8 MB | [download](https://github.com/dekiller82/VitaXMB/releases/download/v1.11.0/VitaXMB-v1.11.0.vpk) | [github](https://github.com/dekiller82/VitaXMB) |
 | VitDirStat | liambsulliva | v.1.1.0 | 4.4 MB | [download](https://github.com/liambsulliva/vitdirstat/releases/download/v1.1.0/vitdirstat-v1.1.0.vpk) | [github](https://github.com/liambsulliva/vitdirstat) |
@@ -5471,7 +5471,7 @@ Every entry, with the download it currently points at. The ones added since
 | Vita Theme Builder | AntHJ | v.1 | 85.8 MB | [download](https://github.com/AntHJ/ThemeBUILDER/releases/download/v1/ThemeBUILDER.zip) | [github](https://github.com/AntHJ/ThemeBUILDER) |
 | vita-presence-the-server | TheMightyV | v.0.1 | 3.0 MB | [download](https://github.com/TheMightyV/vita-presence-the-server/releases/download/v.0.1/vita-presence-the-server-win32.exe) | [github](https://github.com/TheMightyV/vita-presence-the-server) |
 | vita2ctf | rodrigorod | v.0.2.1 | 2.0 MB | [download](https://github.com/rodrigorod/vita2ctf/releases/download/v0.2.1/vita2ctf-v0.2.1-windows-amd64.zip) | [github](https://github.com/rodrigorod/vita2ctf) |
-| Vita3K | Vita3K | Nightly 2026-12-23 | 36.8 MB | [download](https://github.com/Vita3K/Vita3K/releases/download/continuous/windows-latest.zip) | [github](https://github.com/Vita3K/Vita3K) |
+| Vita3K | Vita3K | Nightly 2026-12-24 | 36.8 MB | [download](https://github.com/Vita3K/Vita3K/releases/download/continuous/windows-latest.zip) | [github](https://github.com/Vita3K/Vita3K) |
 | VitaPresence | Electry | v.1.0.0 | 0.7 MB | [download](https://github.com/Electry/VitaPresence/releases/download/v1.0.0/VitaPresence-GUI_v1.0.0_x64.zip) | [github](https://github.com/Electry/VitaPresence) |
 | VitaSync | jotadev27 | v.3.0 | 17.4 MB | [download](https://github.com/jotadev27/VitaSync/releases/download/v3.0/VitaSync-Setup.exe) | [github](https://github.com/jotadev27/VitaSync) |
 | VitaTheme | jotadev27 | v.1.2.0 | 96.8 MB | [download](https://github.com/jotadev27/VitaTheme/releases/download/v1.2.0/VitaTheme-1.2.0-Windows-x64-Portable.exe) | [github](https://github.com/jotadev27/VitaTheme) |
