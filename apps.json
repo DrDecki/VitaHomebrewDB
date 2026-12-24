@@ -617,9 +617,9 @@
         "source": "https://github.com/drugpilled/VitaWoW",
         "release_page": "https://github.com/drugpilled/VitaWoW/releases",
         "trailer": "",
-        "size": "14177287",
+        "size": "14188399",
         "data_size": "0",
-        "hash": "14464db4a5026f3083a0d8021ddedc5c",
+        "hash": "1c9c453c098f528a699aa42d00bc578b",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "- Game Data Files: PC",
@@ -629,7 +629,7 @@
         "url": "https://github.com/drugpilled/VitaWoW/releases/download/nightly/VitaWoW.vpk",
         "data": "",
         "added": "2026-12-23T14:33:07Z",
-        "updated": "2026-12-24T10:44:38Z"
+        "updated": "2026-12-24T19:01:38Z"
     },
     {
         "name": "Pizza Frenzy",
@@ -14822,7 +14822,7 @@
     {
         "name": "Nazi Zombies: Portable",
         "icon": "6bc749208768686bfdca6c2c463fa25a5468c64ae17d2f9d221304e8e7b5f7e6.png",
-        "version": "Nightly 2026-12-17",
+        "version": "Nightly 2026-12-24",
         "author": "NZP Team",
         "type": "2",
         "description": "Nazi Zombies: Portable, a fan-made zombies game on a Quake engine, for PSVITA.",
@@ -14836,9 +14836,9 @@
         "source": "https://github.com/nzp-team/nzportable",
         "release_page": "https://github.com/nzp-team/nzportable/actions",
         "trailer": "",
-        "size": "2871551",
-        "data_size": "81631482",
-        "hash": "5cdf980796306b542a57cbdfefcd844f",
+        "size": "2934127",
+        "data_size": "81761545",
+        "hash": "74f771b925200dd3afd0e70a3d6e6d83",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "- Data files: extract the data archive to ux0:data/",
@@ -14848,7 +14848,7 @@
         "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/nzportable-vita.vpk",
         "data": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/nzportable-vita-data.zip",
         "added": "2026-11-22T16:51:20Z",
-        "updated": "2026-12-17T18:01:59Z"
+        "updated": "2026-12-24T19:04:56Z"
     },
     {
         "name": "Star Swarm",
