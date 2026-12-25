@@ -909,7 +909,7 @@ what it was on the day the service went down.
 | VitaUSBStream | BMK-Studio | v.1.4 | 0.7 MB | [download](https://github.com/BMK-Studio/VitaUSBStream/releases/download/1.4/VUSC00001-01.40-VitaUSBStream.vpk) | [github](https://github.com/bmk-studio/vitausbstream) |
 | vitaVoyagerSP | crylessengine | v.1.1 | 3.4 MB | [download](https://github.com/crylessengine/vitaVoyagerSP/releases/download/v1.1/vitaVoyagerSP.vpk) | [github](https://github.com/crylessengine/vitaVoyagerSP) |
 | VitaWave (SadXresto) | SadXresto | v.1.0.0 | 4.1 MB | [download](https://github.com/SadXresto/VitaWave/releases/download/v1.0.0/VitaWave.vpk) | [github](https://github.com/SadXresto/VitaWave) |
-| VitaWoW | drugpilled | v.1.0 | 13.6 MB | [download](https://github.com/drugpilled/VitaWoW/releases/download/nightly/VitaWoW.vpk) | [github](https://github.com/drugpilled/VitaWoW) |
+| VitaWoW | drugpilled | v.1.0 | 13.7 MB | [download](https://github.com/drugpilled/VitaWoW/releases/download/nightly/VitaWoW.vpk) | [github](https://github.com/drugpilled/VitaWoW) |
 | VitaXMB | dekiller82 | v.1.11.0 | 11.8 MB | [download](https://github.com/dekiller82/VitaXMB/releases/download/v1.11.0/VitaXMB-v1.11.0.vpk) | [github](https://github.com/dekiller82/VitaXMB) |
 | VitDirStat | liambsulliva | v.1.1.0 | 4.4 MB | [download](https://github.com/liambsulliva/vitdirstat/releases/download/v1.1.0/vitdirstat-v1.1.0.vpk) | [github](https://github.com/liambsulliva/vitdirstat) |
 | Vitesin | isage | v.1.1 | 0.6 MB | [download](https://github.com/isage/vitesin/releases/download/v1.1/vitesin.vpk) | [github](https://github.com/isage/vitesin) |
@@ -1214,7 +1214,7 @@ what it was on the day the service went down.
 | Area 32 | Green Fort | v.1.0 | 1.0 MB | [download](https://archive.org/download/area-32/Area32.zip) | [archive.org](https://archive.org/details/area-32) |
 | Arithmétik | JiiCeii | v.1.0 | 0.9 MB | [download](https://archive.org/download/arithmetique-jii-ceii.-7z/Arithm%C3%A9tique_JiiCeii.zip) | [archive.org](https://archive.org/details/arithmetique-jii-ceii.-7z) |
 | ARK-4 | PSP-Archive | v.42069r206 | 38.3 MB | [download](https://github.com/PSP-Archive/ARK-4/releases/download/v42069r206/ARK4.zip) | [github](https://github.com/PSP-Archive/ARK-4) |
-| ARK-5 | PSP-Arkfive | Nightly 2026-12-22 | 0.3 MB | [download](https://github.com/PSP-Arkfive/ARK-5/releases/download/latest/ARK-5.zip) | [github](https://github.com/PSP-Arkfive/ARK-5) |
+| ARK-5 | PSP-Arkfive | Nightly 2026-12-25 | 0.3 MB | [download](https://github.com/PSP-Arkfive/ARK-5/releases/download/latest/ARK-5.zip) | [github](https://github.com/PSP-Arkfive/ARK-5) |
 | Arkanoid | Qubitz | v.1.0 | 3.4 MB | [download](https://archive.org/download/arkanoid.-7z/Arkanoid.zip) | [archive.org](https://archive.org/details/arkanoid.-7z) |
 | ArkanoidUJI | saulotmalo | v.1.0 | 2.1 MB | [download](https://archive.org/download/arkanoid-uji.-7z/ArkanoidUJI.zip) | [archive.org](https://archive.org/details/arkanoid-uji.-7z) |
 | Arrow | Alexandre Rimbot (Kinow) | v.1.0 | 1.5 MB | [download](https://archive.org/download/arrow.-7z/Arrow.zip) | [archive.org](https://archive.org/details/arrow.-7z) |
@@ -2228,7 +2228,7 @@ what it was on the day the service went down.
 | Llama2PSP | Caio Madeira | v.1.0 | 1.3 MB | [download](https://archive.org/download/llama2pspv1/llama2pspv1.zip) | [archive.org](https://archive.org/details/llama2pspv1) |
 | LLMPSP | thatblend | v.1.3 | 49.9 MB | [download](https://archive.org/download/llmpsp-v-1.3/LLMPSP-v1.3.zip) | [archive.org](https://archive.org/details/llmpsp-v-1.3) |
 | LME Firmware - Light Minimum Edition | neur0n | v.2.3 | 0.9 MB | [download](https://archive.org/download/release_660lme.7z/release_661lme2.3.zip) | [archive.org](https://archive.org/details/release_660lme.7z) |
-| LME-3 | PSP-Arkfive | Nightly 2026-12-21 | 2.2 MB | [download](https://github.com/PSP-Arkfive/LME-3/releases/download/latest/LME-3.zip) | [github](https://github.com/PSP-Arkfive/LME-3) |
+| LME-3 | PSP-Arkfive | Nightly 2026-12-25 | 2.2 MB | [download](https://github.com/PSP-Arkfive/LME-3/releases/download/latest/LME-3.zip) | [github](https://github.com/PSP-Arkfive/LME-3) |
 | Lock the Folder | Knopper | v.1.1 | 1.7 MB | [download](https://archive.org/download/lock-the-folder-1.1.7z/LockTheFolder1.1.zip) | [archive.org](https://archive.org/details/lock-the-folder-1.1.7z) |
 | Lode PSP | N.I | v.1.0 | 0.1 MB | [download](https://archive.org/download/lode_20221109/Lode.zip) | [archive.org](https://archive.org/details/lode_20221109) |
 | Lonpos | XArt Software & Design | v.1.0 | 1.0 MB | [download](https://archive.org/download/lonpos-100256.7z/Lonpos_100256.zip) | [archive.org](https://archive.org/details/lonpos-100256.7z) |
@@ -2303,7 +2303,7 @@ what it was on the day the service went down.
 | Lux Aeterna | chriopter | v.1.0 | 1.6 MB | [download](https://archive.org/download/cathedral_202610/Cathedral.zip) | [archive.org](https://archive.org/details/cathedral_202610) |
 | LVGL Demo | Paul Sajna (sajattack) | v.1.0 | 0.6 MB | [download](https://archive.org/download/psp-lvgl/psp-lvgl.zip) | [archive.org](https://archive.org/details/psp-lvgl) |
 | LyricShow Player Mod | 诗诺比 | v.1.0 | 1.5 MB | [download](https://archive.org/download/lyricshow-player-v0.9.7-mod/Mp3Player.zip) | [archive.org](https://archive.org/details/lyricshow-player-v0.9.7-mod) |
-| M33-8 | PSP-Arkfive | Nightly 2026-12-23 | 1.3 MB | [download](https://github.com/PSP-Arkfive/M33-8/releases/download/latest/M33-8.zip) | [github](https://github.com/PSP-Arkfive/M33-8) |
+| M33-8 | PSP-Arkfive | Nightly 2026-12-25 | 1.3 MB | [download](https://github.com/PSP-Arkfive/M33-8/releases/download/latest/M33-8.zip) | [github](https://github.com/PSP-Arkfive/M33-8) |
 | m4c | mcidclan | v.2.4 | 3.1 MB | [download](https://archive.org/download/m-4-c-00621-00000/m4c_v2.4.zip) | [archive.org](https://archive.org/details/m-4-c-00621-00000) |
 | M4C Demo Camera Control | Mcidclan | v.1.0 | 0.9 MB | [download](https://archive.org/download/m4c-demo-camera-control/m4c-demo-camera-control.zip) | [archive.org](https://archive.org/details/m4c-demo-camera-control) |
 | Mac 10 | MrX256 | v.1.0 | 0.8 MB | [download](https://archive.org/download/mac-10.7z/MAC10.zip) | [archive.org](https://archive.org/details/mac-10.7z) |

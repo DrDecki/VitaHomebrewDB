@@ -2312,7 +2312,7 @@
     {
         "name": "ARK-5",
         "icon": "69c8d9a67034bd7c494bf68a82d26dfe065782e0ec9b12dced99e314cd62d851.png",
-        "version": "Nightly 2026-12-22",
+        "version": "Nightly 2026-12-25",
         "author": "PSP-Arkfive",
         "type": "4",
         "description": "Custom firmware for PSP and the PSVita ePSP.",
@@ -2326,9 +2326,9 @@
         "source": "https://github.com/PSP-Arkfive/ARK-5",
         "release_page": "https://github.com/PSP-Arkfive/ARK-5/releases",
         "trailer": "",
-        "size": "355266",
+        "size": "355609",
         "data_size": "0",
-        "hash": "7972c01a3bbf7e295cae8b6e18017b3e",
+        "hash": "0c46a0aeab8c016201f6e51c36c44143",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "",
@@ -2337,7 +2337,7 @@
         "url": "https://github.com/PSP-Arkfive/ARK-5/releases/download/latest/ARK-5.zip",
         "data": "",
         "added": "2026-11-24T20:26:11Z",
-        "updated": "2026-12-22T02:46:33Z"
+        "updated": "2026-12-25T18:54:25Z"
     },
     {
         "name": "BetterBright",
@@ -93789,7 +93789,7 @@
     {
         "name": "M33-8",
         "icon": "69c8d9a67034bd7c494bf68a82d26dfe065782e0ec9b12dced99e314cd62d851.png",
-        "version": "Nightly 2026-12-23",
+        "version": "Nightly 2026-12-25",
         "author": "PSP-Arkfive",
         "type": "4",
         "description": "Continuation of the M33 custom firmware for several older PSP firmwares.",
@@ -93803,9 +93803,9 @@
         "source": "https://github.com/PSP-Arkfive/M33-8",
         "release_page": "https://github.com/PSP-Arkfive/M33-8/releases",
         "trailer": "",
-        "size": "1377095",
+        "size": "1377328",
         "data_size": "",
-        "hash": "c2d25cdc328362202e641f079585d219",
+        "hash": "f589afed98ad842aa0bfa340bd94bd6e",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "",
@@ -93814,7 +93814,7 @@
         "url": "https://github.com/PSP-Arkfive/M33-8/releases/download/latest/M33-8.zip",
         "data": "",
         "added": "2026-12-22T15:43:18Z",
-        "updated": "2026-12-23T01:31:36Z"
+        "updated": "2026-12-25T18:55:25Z"
     },
     {
         "name": "PRO-D",
@@ -93849,7 +93849,7 @@
     {
         "name": "LME-3",
         "icon": "69c8d9a67034bd7c494bf68a82d26dfe065782e0ec9b12dced99e314cd62d851.png",
-        "version": "Nightly 2026-12-21",
+        "version": "Nightly 2026-12-25",
         "author": "PSP-Arkfive",
         "type": "4",
         "description": "Updated version of the LME custom firmware by Neur0n.",
@@ -93863,9 +93863,9 @@
         "source": "https://github.com/PSP-Arkfive/LME-3",
         "release_page": "https://github.com/PSP-Arkfive/LME-3/releases",
         "trailer": "",
-        "size": "2317115",
+        "size": "2317545",
         "data_size": "",
-        "hash": "40d235e2d65c76c6c96909a9c37c7bfc",
+        "hash": "3f354c3f0eb41f88929d614fc5a8a472",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "",
@@ -93874,6 +93874,6 @@
         "url": "https://github.com/PSP-Arkfive/LME-3/releases/download/latest/LME-3.zip",
         "data": "",
         "added": "2026-12-22T15:43:19Z",
-        "updated": "2026-12-22T15:43:19Z"
+        "updated": "2026-12-25T18:56:25Z"
     }
 ]
