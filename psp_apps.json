@@ -92,7 +92,7 @@
     {
         "name": "RecentSort",
         "icon": "",
-        "version": "v.0.4.0-rc4",
+        "version": "v.0.4.0-rc6",
         "author": "Lolight2",
         "type": "",
         "description": "Plugin that keeps recently played games at the top.",
@@ -106,18 +106,18 @@
         "source": "https://github.com/Lolight2/RecentSort",
         "release_page": "https://github.com/Lolight2/RecentSort/releases",
         "trailer": "",
-        "size": "48436",
+        "size": "62553",
         "data_size": "",
-        "hash": "a3225de7039dd52370def3ce96d0569f",
+        "hash": "711a1f4725e1a55978f0d398ebcb2e53",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "- Game Categories",
         "trophies": "",
         "tags": "",
-        "url": "https://github.com/Lolight2/RecentSort/releases/download/v0.4.0-rc4/RecentSort-0.4.0-rc4.zip",
+        "url": "https://github.com/Lolight2/RecentSort/releases/download/v0.4.0-rc6/RecentSort-0.4.0-rc6.zip",
         "data": "",
         "added": "2026-12-22T14:42:51Z",
-        "updated": "2026-12-22T14:42:51Z"
+        "updated": "2026-12-26T11:02:46Z"
     },
     {
         "name": "POPSWide",
@@ -422,7 +422,7 @@
     {
         "name": "GPSemu",
         "icon": "",
-        "version": "v.1.0",
+        "version": "v.50908228301",
         "author": "RegularRabbit05",
         "type": "",
         "description": "Kernel plugin that emulates the GPS receiver.",
@@ -447,7 +447,7 @@
         "url": "https://github.com/RegularRabbit05/GPSemu/releases/download/50908228301/GPSemu.prx",
         "data": "",
         "added": "2026-12-22T14:42:46Z",
-        "updated": "2026-12-22T14:42:46Z"
+        "updated": "2026-12-26T11:02:47Z"
     },
     {
         "name": "PSP Battery Fix",
@@ -512,7 +512,7 @@
     {
         "name": "PocketAmp",
         "icon": "514839f69086149c737d7cdc59edc112a033460058d232e1d375c1b93ada0942.png",
-        "version": "v.1.1",
+        "version": "v.1.2",
         "author": "VizhTheGod",
         "type": "4",
         "description": "Music player in the style of Winamp.",
@@ -526,18 +526,18 @@
         "source": "https://github.com/VizhTheGod/PocketAmp",
         "release_page": "https://github.com/VizhTheGod/PocketAmp/releases",
         "trailer": "",
-        "size": "7864359",
+        "size": "7871719",
         "data_size": "0",
-        "hash": "39184a2215c75146692ee63bc1f510c1",
+        "hash": "7956cc7f75be6be0336bd5a153d17a56",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "",
         "trophies": "0",
         "tags": "",
-        "url": "https://github.com/VizhTheGod/PocketAmp/releases/download/1.1/PocketAmp.1.1.zip",
+        "url": "https://github.com/VizhTheGod/PocketAmp/releases/download/1.2/PocketAmp.1.2.zip",
         "data": "",
         "added": "2026-12-22T14:42:44Z",
-        "updated": ""
+        "updated": "2026-12-26T11:02:47Z"
     },
     {
         "name": "Pocket Jumper",
@@ -1022,7 +1022,7 @@
     {
         "name": "DOOM for PSP",
         "icon": "e4d5db50120bb9b66dd7fa85c6b4db85311565d6a801481701e07b72f3797d5d.png",
-        "version": "v.1.10.1",
+        "version": "v.1.13.1",
         "author": "RetroKingArthur",
         "type": "2",
         "description": "Plays DOOM, DOOM II, Final DOOM, Freedoom and community mods.",
@@ -1036,18 +1036,18 @@
         "source": "https://github.com/RetroKingArthur/doom-psp",
         "release_page": "https://github.com/RetroKingArthur/doom-psp/releases",
         "trailer": "",
-        "size": "3344877",
+        "size": "2779700",
         "data_size": "0",
-        "hash": "ea26bae21a2e109c1abf3797e02a67ca",
+        "hash": "7e3f6d570412a9c6fc785ed9c66feba0",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "- Game Data Files: WAD files",
         "trophies": "0",
         "tags": "",
-        "url": "https://github.com/RetroKingArthur/doom-psp/releases/download/1.10.1/DOOM-for-PSP-1.10.1.zip",
+        "url": "https://github.com/RetroKingArthur/doom-psp/releases/download/1.13.1/DOOM-for-PSP-1.13.1.zip",
         "data": "",
         "added": "2026-12-22T14:42:32Z",
-        "updated": ""
+        "updated": "2026-12-26T11:02:47Z"
     },
     {
         "name": "Respira PSP",
@@ -1532,7 +1532,7 @@
     {
         "name": "Aglantha",
         "icon": "a6ad4bbc7d959c5c8c1bfb93af9657abff156a177482374423b4505a087901e9.png",
-        "version": "v.1.21.0",
+        "version": "v.1.22.0",
         "author": "gyenchev",
         "type": "4",
         "description": "Jellyfin client with built-in WireGuard support.",
@@ -1546,18 +1546,18 @@
         "source": "https://github.com/gyenchev/aglantha",
         "release_page": "https://github.com/gyenchev/aglantha/releases",
         "trailer": "",
-        "size": "2643832",
+        "size": "2645481",
         "data_size": "0",
-        "hash": "0799bb87cb904983a637621219434f68",
+        "hash": "953d771954b2326fa180de6ed3716355",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "- Jellyfin server",
         "trophies": "0",
         "tags": "",
-        "url": "https://github.com/gyenchev/aglantha/releases/download/v1.21.0/aglantha-psp.zip",
+        "url": "https://github.com/gyenchev/aglantha/releases/download/v1.22.0/aglantha-psp.zip",
         "data": "",
         "added": "2026-12-22T14:42:21Z",
-        "updated": ""
+        "updated": "2026-12-26T11:02:48Z"
     },
     {
         "name": "Sonic Mania PSP (ghurone)",
@@ -2042,7 +2042,7 @@
     {
         "name": "WiliMini",
         "icon": "0801c0db4281682fa6e7dfc5eadf86d878485e01a383342f7e0e05cb8df450f4.png",
-        "version": "v.3.12",
+        "version": "v.4.4",
         "author": "wilimini",
         "type": "4",
         "description": "Bilibili client for PSP.",
@@ -2056,18 +2056,18 @@
         "source": "https://github.com/wilimini/WiliMini",
         "release_page": "https://github.com/wilimini/WiliMini/releases",
         "trailer": "",
-        "size": "14671163",
+        "size": "14693527",
         "data_size": "0",
-        "hash": "73f95f5588f54cf9616eb0a7cf3d6c1f",
+        "hash": "26adf4faaab562f1093eb5d81e0ca2e7",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "",
         "trophies": "0",
         "tags": "",
-        "url": "https://github.com/wilimini/WiliMini/releases/download/v3.12/WiliMini-v3.12.zip",
+        "url": "https://github.com/wilimini/WiliMini/releases/download/v4.4/WiliMini-v4.4.zip",
         "data": "",
         "added": "2026-11-24T20:26:19Z",
-        "updated": "2026-12-16T15:29:33Z"
+        "updated": "2026-12-26T11:02:48Z"
     },
     {
         "name": "NovaOS",
@@ -2132,7 +2132,7 @@
     {
         "name": "Platform Shooter",
         "icon": "ee423689afa54e284eed99b7b92984add247700081985489c0592dbf73a3e685.png",
-        "version": "v.0.6.2-alpha",
+        "version": "v.0.7.0-alpha",
         "author": "jmgamer1199",
         "type": "1",
         "description": "Platformer for PSP with mod packs.",
@@ -2146,18 +2146,18 @@
         "source": "https://github.com/jmgamer1199/platform-shooter",
         "release_page": "https://github.com/jmgamer1199/platform-shooter/releases",
         "trailer": "",
-        "size": "3557029",
+        "size": "4862266",
         "data_size": "0",
-        "hash": "beeef45a9b64e791f61865421aefa21b",
+        "hash": "a5da3a156d92fb6df7099f026369b529",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "",
         "trophies": "0",
         "tags": "",
-        "url": "https://github.com/jmgamer1199/platform-shooter/releases/download/v0.6.2-alpha/platform-shooter-0.6.2-alpha.zip",
+        "url": "https://github.com/jmgamer1199/platform-shooter/releases/download/v0.7.0-alpha/platform-shooter-0.7.0-alpha.zip",
         "data": "",
         "added": "2026-11-24T20:26:15Z",
-        "updated": "2026-11-24T20:26:15Z"
+        "updated": "2026-12-26T11:02:49Z"
     },
     {
         "name": "Viz Tape",
@@ -3992,7 +3992,7 @@
     {
         "name": "Apollo Save Tool",
         "icon": "6dfa4c6a101e35286b1682491881364b052ca4fc0339fb4e159fcb53773035d6.png",
-        "version": "v.2.3.2",
+        "version": "v.2.5.0",
         "author": "bucanero",
         "type": "14",
         "description": "Savegame manager for PSP.",
@@ -4006,18 +4006,18 @@
         "source": "https://github.com/bucanero/apollo-psp",
         "release_page": "https://github.com/bucanero/apollo-psp/releases",
         "trailer": "",
-        "size": "7362152",
+        "size": "7893749",
         "data_size": "0",
-        "hash": "5fc271b0dd73fd2cf4e834471fc027cf",
+        "hash": "82dd5ff39a6f6cc8d43780b3b05e7dc0",
         "hash2": "",
         "changelog": "Added:\n- Apollo Patch Engine v2.0.2\n- Add Python scripting support\n-- Run custom Python scripts on the console (for save-game editing)\n-- Add apollo module for Python scripts to interact with Apollo's features\n- Add Hex Search option to Hex Editor",
         "requirements": "",
         "trophies": "0",
         "tags": "",
-        "url": "https://github.com/bucanero/apollo-psp/releases/download/v2.3.2/apollo-psp.zip",
+        "url": "https://github.com/bucanero/apollo-psp/releases/download/v2.5.0/apollo-psp.zip",
         "data": "",
         "added": "2026-08-01T19:07:49Z",
-        "updated": "2026-11-11T21:05:52Z"
+        "updated": "2026-12-26T11:02:49Z"
     },
     {
         "name": "Blockamok Remix",
