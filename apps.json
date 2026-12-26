@@ -1307,9 +1307,9 @@
         "source": "https://github.com/drugpilled/VitaWoW",
         "release_page": "https://github.com/drugpilled/VitaWoW/releases",
         "trailer": "",
-        "size": "14416912",
+        "size": "14478410",
         "data_size": "0",
-        "hash": "2f8f86addbc5f81d3ea26f0b657ec18f",
+        "hash": "be770c93d1dad3a46921a7fbf1d0bb67",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "- Game Data Files: PC",
@@ -1319,7 +1319,7 @@
         "url": "https://github.com/drugpilled/VitaWoW/releases/download/nightly/VitaWoW.vpk",
         "data": "",
         "added": "2026-12-23T14:33:07Z",
-        "updated": "2026-12-26T01:26:11Z"
+        "updated": "2026-12-26T10:24:55Z"
     },
     {
         "name": "Pizza Frenzy",
@@ -38714,7 +38714,7 @@
     {
         "name": "Xash3D-FWGS",
         "icon": "ea21c1e094cc19f20ed4e11d671e28f1cee347b2f07d1c64e03c5923d0928aa6.png",
-        "version": "Nightly 2026-12-22",
+        "version": "Nightly 2026-12-26",
         "author": "Xash3D-FWGS Team & fgsfdsfgs",
         "type": "2",
         "description": "Port of Xash3D-FWGS for PSVITA.",
@@ -38728,9 +38728,9 @@
         "source": "https://github.com/FWGS/xash3d-fwgs",
         "release_page": "https://github.com/FWGS/xash3d-fwgs/release",
         "trailer": "",
-        "size": "27992135",
+        "size": "28014734",
         "data_size": "45288926",
-        "hash": "7e99525efdf24444f7e54799cd8ce0cb",
+        "hash": "6159bc4ed5f7f574057e010a5bf51a67",
         "hash2": "",
         "changelog": "- First Release.",
         "requirements": "- libshacccg.suprx in ur0:data\n- kubridge.skprx in ur0:tai\n- Game Data Files: PC in ux0:data/xash3d",
@@ -38741,7 +38741,7 @@
         "data": "https://files.coolatoms.org/xash-data.zip",
         "requirements_checked": "1",
         "added": "2026-08-01T19:07:49Z",
-        "updated": "2026-12-22T15:49:37Z"
+        "updated": "2026-12-26T10:25:56Z"
     },
     {
         "name": "NextBot For PSVita",
