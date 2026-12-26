@@ -1607,9 +1607,9 @@
         "source": "https://github.com/drugpilled/VitaWoW",
         "release_page": "https://github.com/drugpilled/VitaWoW/releases",
         "trailer": "",
-        "size": "14478410",
+        "size": "14533652",
         "data_size": "0",
-        "hash": "be770c93d1dad3a46921a7fbf1d0bb67",
+        "hash": "184ef9c448826dc2add454014a1f3a78",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "- Game Data Files: PC",
@@ -1619,7 +1619,7 @@
         "url": "https://github.com/drugpilled/VitaWoW/releases/download/nightly/VitaWoW.vpk",
         "data": "",
         "added": "2026-12-23T14:33:07Z",
-        "updated": "2026-12-26T10:24:55Z"
+        "updated": "2026-12-26T17:46:34Z"
     },
     {
         "name": "Pizza Frenzy",
