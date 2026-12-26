@@ -1068,7 +1068,7 @@
     },
     {
         "name": "PPSSPP",
-        "version": "v.2.0.1",
+        "version": "v.2.0.2",
         "author": "hrydgard",
         "description": "PSP emulator for many platforms.",
         "id": "5565",
@@ -1080,17 +1080,17 @@
         "source": "https://github.com/hrydgard/ppsspp",
         "release_page": "https://github.com/hrydgard/ppsspp/releases",
         "trailer": "",
-        "size": "20702743",
+        "size": "20742586",
         "data_size": "",
-        "hash": "23d595b075580511fd8e6d6f57cf25a0",
+        "hash": "17c4b0b93b1dbdd4873531bb18d7a643",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "",
         "trophies": "",
         "tags": "",
-        "url": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-v2.0.1-Windows-x64.zip",
+        "url": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.2/PPSSPP-v2.0.2-Windows-x64.zip",
         "added": "2026-12-22T14:43:02Z",
-        "updated": "2026-12-22T14:43:02Z"
+        "updated": "2026-12-26T11:02:50Z"
     },
     {
         "name": "Jpcsp",
@@ -1380,7 +1380,7 @@
     },
     {
         "name": "VitaTheme Architect",
-        "version": "v.3.0",
+        "version": "v.4.0",
         "author": "Slyfalco",
         "description": "Creates and manages Vita themes.",
         "id": "5577",
@@ -1392,17 +1392,17 @@
         "source": "https://github.com/Slyfalco/Vita-Theme-Architect",
         "release_page": "https://github.com/Slyfalco/Vita-Theme-Architect/releases",
         "trailer": "",
-        "size": "21747312",
+        "size": "24454081",
         "data_size": "",
-        "hash": "909e90007810aa0840f42f59dd1fe4fb",
+        "hash": "f89dec90fc1d2f595fdc6e216da92831",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "",
         "trophies": "",
         "tags": "",
-        "url": "https://github.com/Slyfalco/Vita-Theme-Architect/releases/download/v3.0/vitaThemeArchitect-windows-x64-standard.zip",
+        "url": "https://github.com/Slyfalco/Vita-Theme-Architect/releases/download/v4.0/vitaThemeArchitect-windows-x64-standard.zip",
         "added": "2026-12-22T14:43:15Z",
-        "updated": "2026-12-22T14:43:15Z"
+        "updated": "2026-12-26T11:02:51Z"
     },
     {
         "name": "VitaTheme",
@@ -1510,7 +1510,7 @@
     },
     {
         "name": "Vita Dock",
-        "version": "v.3.0.0",
+        "version": "v.3.5.0",
         "author": "BulbaTrainerYT",
         "description": "Shows the Vita screen on Windows and Linux over USB.",
         "id": "5582",
@@ -1522,17 +1522,17 @@
         "source": "https://github.com/BulbaTrainerYT/vita-dock-app",
         "release_page": "https://github.com/BulbaTrainerYT/vita-dock-app/releases",
         "trailer": "",
-        "size": "122086374",
+        "size": "122463339",
         "data_size": "",
-        "hash": "68c7003dccf432fab6aa73f4b41d9674",
+        "hash": "327c0814e0704ed5c50ead80ffd21502",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "",
         "trophies": "",
         "tags": "",
-        "url": "https://github.com/BulbaTrainerYT/vita-dock-app/releases/download/v3.0.0/VitaDock-windows.zip",
+        "url": "https://github.com/BulbaTrainerYT/vita-dock-app/releases/download/v3.5.0/VitaDock-windows.zip",
         "added": "2026-12-22T14:43:26Z",
-        "updated": "2026-12-22T14:43:26Z"
+        "updated": "2026-12-26T11:02:52Z"
     },
     {
         "name": "PSX2PSP Reborn",
@@ -1874,7 +1874,7 @@
     },
     {
         "name": "PSP Projector",
-        "version": "v.1.1.0",
+        "version": "v.1.1.1",
         "author": "ryukinouu",
         "description": "Shows the PSP screen and plays its sound on a computer.",
         "id": "5596",
@@ -1886,17 +1886,17 @@
         "source": "https://github.com/ryukinouu/PSP-Projector",
         "release_page": "https://github.com/ryukinouu/PSP-Projector/releases",
         "trailer": "",
-        "size": "524608",
+        "size": "525120",
         "data_size": "",
-        "hash": "0d169893fd601d808c65cc62cdcfefc4",
+        "hash": "732c6f83f0e75f0a6fc251e3cb643082",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "",
         "trophies": "",
         "tags": "",
-        "url": "https://github.com/ryukinouu/PSP-Projector/releases/download/v1.1.0/PSP-Projector.exe",
+        "url": "https://github.com/ryukinouu/PSP-Projector/releases/download/v1.1.1/PSP-Projector.exe",
         "added": "2026-12-22T14:43:47Z",
-        "updated": "2026-12-22T14:43:47Z"
+        "updated": "2026-12-26T11:02:53Z"
     },
     {
         "name": "PSPTools",

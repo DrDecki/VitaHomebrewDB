@@ -4923,7 +4923,7 @@
     },
     {
         "name": "VitaWarm",
-        "version": "v.1.0-beta",
+        "version": "v.1.5",
         "author": "AgiLityOps",
         "description": "Warm screen filter in the style of f.lux.",
         "id": "5546",
@@ -4935,17 +4935,17 @@
         "source": "https://github.com/AgiLityOps/VitaWarmBeta",
         "release_page": "https://github.com/AgiLityOps/VitaWarmBeta/releases",
         "trailer": "",
-        "size": "6752",
+        "size": "16320",
         "data_size": "",
-        "hash": "ea4c54ff7d0d59c26374182a09d7cc1c",
+        "hash": "5683c064aa8fe4d633211dd422e2515a",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "",
         "trophies": "",
         "tags": "",
-        "url": "https://github.com/AgiLityOps/VitaWarmBeta/releases/download/v1.0-beta/VitaWarm.skprx",
+        "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/5546-vitawarm-1.5.zip",
         "added": "2026-12-22T14:42:54Z",
-        "updated": "2026-12-22T14:42:54Z"
+        "updated": "2026-12-26T11:10:03Z"
     },
     {
         "name": "Vita2TV USB Fix",
@@ -5313,7 +5313,7 @@
     },
     {
         "name": "vtatheme",
-        "version": "v.1.5.0",
+        "version": "v.1.7.1",
         "author": "Slyfalco",
         "description": "Adds custom waves, effects and animations to themes.",
         "id": "5561",
@@ -5325,17 +5325,17 @@
         "source": "https://github.com/Slyfalco/vtatheme",
         "release_page": "https://github.com/Slyfalco/vtatheme/releases",
         "trailer": "",
-        "size": "192040",
+        "size": "133544",
         "data_size": "",
-        "hash": "7fbef09d59b81ff3819ff7d3bac167fa",
+        "hash": "cedf975cf943ef0ccf6f55f2a49160b3",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "",
         "trophies": "",
         "tags": "",
-        "url": "https://github.com/Slyfalco/vtatheme/releases/download/v1.5.0/vtatheme.suprx",
+        "url": "https://github.com/Slyfalco/vtatheme/releases/download/v1.7.1/vtatheme.suprx",
         "added": "2026-12-22T14:43:00Z",
-        "updated": "2026-12-22T14:43:00Z"
+        "updated": "2026-12-26T11:02:49Z"
     },
     {
         "name": "divasplit",
