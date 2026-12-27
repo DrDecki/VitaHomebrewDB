@@ -846,7 +846,7 @@ what it was on the day the service went down.
 | VCMI | firmajp | v.1.1.0 | 16.7 MB | [download](https://github.com/firmajp/VCMI-Vita/releases/download/v1.1.0/vcmi_vita_1.1.0.vpk) | [github](https://github.com/firmajp/VCMI-Vita) |
 | Vector | franciscoclou | v.1.0 | 1.1 MB | [download](https://github.com/franciscoclou/vector-vita/releases/download/v1.0/Vector.vpk) | [github](https://github.com/franciscoclou/vector-vita) |
 | Vector | PKpro4 | v.1.0.0 | 0.7 MB | [download](https://github.com/PKpro4/VectorVita/releases/download/v1.0.0/VectorVita.vpk) | [github](https://github.com/PKpro4/VectorVita) |
-| VegPlayer | HarommelRabbid | Nightly 2026-12-09 | 0.5 MB | [download](https://github.com/HarommelRabbid/VegPlayer/releases/download/latest/VegPlayer.vpk) | [github](https://github.com/HarommelRabbid/VegPlayer) |
+| VegPlayer | HarommelRabbid | Nightly 2026-12-27 | 1.3 MB | [download](https://github.com/HarommelRabbid/VegPlayer/releases/download/latest/VegPlayer.vpk) | [github](https://github.com/HarommelRabbid/VegPlayer) |
 | VI-NET RADIO | Kostick84 | v.1.0.0 | 1.2 MB | [download](https://github.com/Kostick84/VI-NET-RADIO/releases/download/v1.0.0/VI-NET-RADIO-1.0.0.vpk) | [github](https://github.com/Kostick84/VI-NET-RADIO) |
 | Vibe | disp06 | v.1.47 | 2.1 MB | [download](https://github.com/disp06/vibe-ps-vita-music-player/releases/download/v1.47/vibe.vpk) | [github](https://github.com/disp06/vibe-ps-vita-music-player) |
 | Violet Override | rayzor826 | v.0.15-beta | 2.2 MB | [download](https://github.com/rayzor826/VioletOverride/releases/download/v0.15-beta/VioletOverride.vpk) | [github](https://github.com/rayzor826/VioletOverride) |
@@ -2632,7 +2632,7 @@ what it was on the day the service went down.
 | OASIS_OS | Andrew Showers (AndrewAltimit) | v.1.0 | 2.8 MB | [download](https://archive.org/download/OASISOS/OASISOS.zip) | [archive.org](https://archive.org/details/OASISOS) |
 | objLoader | Nems | v.1.0 | 0.1 MB | [download](https://archive.org/download/objLoader.7z/objLoader.zip) | [archive.org](https://archive.org/details/objLoader.7z) |
 | Obstacle | fede94boss | v.1.0 | 7.7 MB | [download](https://archive.org/download/obstacle.-7z/OBSTACLE.zip) | [archive.org](https://archive.org/details/obstacle.-7z) |
-| Ocarina of Time PSP | z2442 | Nightly 2026-12-17 | 2.7 MB | [download](https://github.com/z2442/oot-PSP/releases/download/latest/oot-psp-ntsc-1.0.zip) | [github](https://github.com/z2442/oot-PSP) |
+| Ocarina of Time PSP | z2442 | Nightly 2026-12-27 | 2.7 MB | [download](https://github.com/z2442/oot-PSP/releases/download/latest/oot-psp-ntsc-1.0.zip) | [github](https://github.com/z2442/oot-PSP) |
 | ODE Test | Matthew Harris (AnonymousTipster) | v.1.0 | 1.1 MB | [download](https://archive.org/download/ode-test/ODE-test.zip) | [archive.org](https://archive.org/details/ode-test) |
 | Odyssey For Panic | 240-185 | v.1.0 | 2.6 MB | [download](https://archive.org/download/odyssey-for-panic.-7z/OdysseyForPanic.zip) | [archive.org](https://archive.org/details/odyssey-for-panic.-7z) |
 | Ograniser | modsyn | v.1.0 | 1.2 MB | [download](https://archive.org/download/ogranise_v2.7z/ogranise_v2.zip) | [archive.org](https://archive.org/details/ogranise_v2.7z) |

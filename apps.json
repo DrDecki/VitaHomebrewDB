@@ -2237,9 +2237,9 @@
         "source": "https://github.com/drugpilled/VitaWoW",
         "release_page": "https://github.com/drugpilled/VitaWoW/releases",
         "trailer": "",
-        "size": "25878002",
+        "size": "25878479",
         "data_size": "0",
-        "hash": "1b25f73d2999906d6140dd5efcec3362",
+        "hash": "c1e324f6ca36450b67d40dba6202c832",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "- Game Data Files: PC",
@@ -2249,7 +2249,7 @@
         "url": "https://github.com/drugpilled/VitaWoW/releases/download/nightly/VitaWoW.vpk",
         "data": "",
         "added": "2026-12-23T14:33:07Z",
-        "updated": "2026-12-27T13:44:26Z"
+        "updated": "2026-12-27T19:54:46Z"
     },
     {
         "name": "Pizza Frenzy",
@@ -2734,7 +2734,7 @@
     {
         "name": "VegPlayer",
         "icon": "dfa46e5dc65c7393c6c96da122997fc7fe8eaee3d941a10f5e9622b37b39c962.png",
-        "version": "Nightly 2026-12-09",
+        "version": "Nightly 2026-12-27",
         "author": "HarommelRabbid",
         "type": "4",
         "description": "Plays VEGAS Pro project files in real time.",
@@ -2748,9 +2748,9 @@
         "source": "https://github.com/HarommelRabbid/VegPlayer",
         "release_page": "https://github.com/HarommelRabbid/VegPlayer/releases",
         "trailer": "",
-        "size": "498034",
+        "size": "1326078",
         "data_size": "0",
-        "hash": "6c59a3a4ca0226e87c6035c8c51269a6",
+        "hash": "2ec4c6bd0c2c06fc0b4bc43fa6a4f376",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "- libshacccg.suprx",
@@ -2759,7 +2759,8 @@
         "score": "0",
         "url": "https://github.com/HarommelRabbid/VegPlayer/releases/download/latest/VegPlayer.vpk",
         "data": "",
-        "added": "2026-12-22T15:43:18Z"
+        "added": "2026-12-22T15:43:18Z",
+        "updated": "2026-12-27T19:55:46Z"
     },
     {
         "name": "Eternal Siege",
@@ -29443,9 +29444,9 @@
         "source": "https://github.com/isledecomp/isle-portable",
         "release_page": "https://github.com/isledecomp/isle-portable/releases",
         "trailer": "",
-        "size": "7252909",
+        "size": "7255171",
         "data_size": "0",
-        "hash": "533ba450f738ebc66f80597edd5d77bd",
+        "hash": "cf115fb82257a8a1ca516e05ec3b8302",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "- Game Data Files: LEGO Island (1997) in ux0:data/isledecomp",
@@ -29456,7 +29457,7 @@
         "data": "",
         "requirements_checked": "1",
         "added": "2026-08-05T20:25:32Z",
-        "updated": "2026-12-27T06:10:22Z"
+        "updated": "2026-12-27T19:56:46Z"
     },
     {
         "name": "Minecraft: Story Mode",
