@@ -1354,7 +1354,7 @@
     },
     {
         "name": "CBOC Vita Installer",
-        "version": "v.2.1",
+        "version": "v.2.2",
         "author": "CBOC-Vita-Lab",
         "description": "Copies and installs games and homebrew on the Vita.",
         "id": "5576",
@@ -1366,17 +1366,17 @@
         "source": "https://github.com/CBOC-Vita-Lab/vita-installer",
         "release_page": "https://github.com/CBOC-Vita-Lab/vita-installer/releases",
         "trailer": "",
-        "size": "7883776",
+        "size": "7928320",
         "data_size": "",
-        "hash": "a11a3815e7c78bd2693252a2675cb4a2",
+        "hash": "446bff8c56440c34cbfb25bbcc69abe6",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "",
         "trophies": "",
         "tags": "",
-        "url": "https://github.com/CBOC-Vita-Lab/vita-installer/releases/download/v2.1/CBOC-Vita-Installer-2.1-windows-x64.exe",
+        "url": "https://github.com/CBOC-Vita-Lab/vita-installer/releases/download/v2.2/CBOC-Vita-Installer-2.2-windows-x64.exe",
         "added": "2026-12-22T14:43:14Z",
-        "updated": "2026-12-22T14:43:14Z"
+        "updated": "2026-12-28T13:48:18Z"
     },
     {
         "name": "VitaTheme Architect",

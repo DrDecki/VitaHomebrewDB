@@ -2042,7 +2042,7 @@
     {
         "name": "WiliMini",
         "icon": "0801c0db4281682fa6e7dfc5eadf86d878485e01a383342f7e0e05cb8df450f4.png",
-        "version": "v.4.5",
+        "version": "v.4.6",
         "author": "wilimini",
         "type": "4",
         "description": "Bilibili client for PSP.",
@@ -2056,18 +2056,18 @@
         "source": "https://github.com/wilimini/WiliMini",
         "release_page": "https://github.com/wilimini/WiliMini/releases",
         "trailer": "",
-        "size": "14719134",
+        "size": "14726153",
         "data_size": "0",
-        "hash": "2adbae8aeb28576131ff74b71c60ad9c",
+        "hash": "1bb6de2c0af6a3c41f055fc6ea9867fd",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "",
         "trophies": "0",
         "tags": "",
-        "url": "https://github.com/wilimini/WiliMini/releases/download/v4.5/WiliMini-v4.5.zip",
+        "url": "https://github.com/wilimini/WiliMini/releases/download/v4.6/WiliMini-v4.6.zip",
         "data": "",
         "added": "2026-11-24T20:26:19Z",
-        "updated": "2026-12-27T11:14:53Z"
+        "updated": "2026-12-28T13:46:17Z"
     },
     {
         "name": "NovaOS",

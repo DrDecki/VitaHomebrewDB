@@ -27,7 +27,7 @@
     },
     {
         "name": "Power Menu Plus",
-        "version": "v.1.0",
+        "version": "v.1.0.1",
         "author": "rodingley",
         "description": "Add a Restart button on the Power Menu.",
         "id": "5706",
@@ -39,17 +39,17 @@
         "source": "https://github.com/rodingley/powermenuplus_vita",
         "release_page": "https://github.com/rodingley/powermenuplus_vita/releases",
         "trailer": "",
-        "size": "22160",
+        "size": "22260",
         "data_size": "0",
-        "hash": "f4aaabc4c77687829944d7d346a4e831",
+        "hash": "2271d9123160ec8bea9b37c9878b5949",
         "hash2": "",
         "changelog": "- First Release.",
         "requirements": "",
         "trophies": "0",
         "tags": "",
-        "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/vitadb2207-PowerMenuPlus.suprx",
+        "url": "https://github.com/rodingley/powermenuplus_vita/releases/download/v1.0.1/PowerMenuPlus.suprx",
         "added": "2026-12-27T14:13:15Z",
-        "updated": ""
+        "updated": "2026-12-28T13:47:18Z"
     },
     {
         "name": "libROM",
