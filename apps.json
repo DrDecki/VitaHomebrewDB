@@ -2237,9 +2237,9 @@
         "source": "https://github.com/drugpilled/VitaWoW",
         "release_page": "https://github.com/drugpilled/VitaWoW/releases",
         "trailer": "",
-        "size": "25878479",
+        "size": "25895342",
         "data_size": "0",
-        "hash": "c1e324f6ca36450b67d40dba6202c832",
+        "hash": "5383c2dc07c0b02d0bc218b53b5285a9",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "- Game Data Files: PC",
@@ -2249,7 +2249,7 @@
         "url": "https://github.com/drugpilled/VitaWoW/releases/download/nightly/VitaWoW.vpk",
         "data": "",
         "added": "2026-12-23T14:33:07Z",
-        "updated": "2026-12-27T19:54:46Z"
+        "updated": "2026-12-28T01:25:26Z"
     },
     {
         "name": "Pizza Frenzy",
@@ -2748,9 +2748,9 @@
         "source": "https://github.com/HarommelRabbid/VegPlayer",
         "release_page": "https://github.com/HarommelRabbid/VegPlayer/releases",
         "trailer": "",
-        "size": "1326078",
+        "size": "1331318",
         "data_size": "0",
-        "hash": "2ec4c6bd0c2c06fc0b4bc43fa6a4f376",
+        "hash": "9ed4b8c175d5845d67b01f059726fd3e",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "- libshacccg.suprx",
@@ -2760,7 +2760,7 @@
         "url": "https://github.com/HarommelRabbid/VegPlayer/releases/download/latest/VegPlayer.vpk",
         "data": "",
         "added": "2026-12-22T15:43:18Z",
-        "updated": "2026-12-27T19:55:46Z"
+        "updated": "2026-12-28T01:26:26Z"
     },
     {
         "name": "Eternal Siege",
@@ -16657,7 +16657,7 @@
     {
         "name": "Jazz² Resurrection",
         "icon": "16ecdd2ef720a20c311dc809707dc1e7a655015fbb825e9c283ba514c3ddcc56.png",
-        "version": "Nightly 2026-12-21 (38149ab)",
+        "version": "Nightly 2026-12-27 (3088c00)",
         "author": "deathkiller",
         "type": "2",
         "description": "Open-source reimplementation of Jazz Jackrabbit 2 for PSVITA.",
@@ -16671,9 +16671,9 @@
         "source": "https://github.com/deathkiller/jazz2-native",
         "release_page": "https://github.com/deathkiller/jazz2-native/actions",
         "trailer": "",
-        "size": "9774398",
+        "size": "10358541",
         "data_size": "0",
-        "hash": "f36f951dfdc91a6d4bc61d3cf4e050f4",
+        "hash": "501fb8b1b9fe9705c5792399f6637e89",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "- Game Data Files: your own copy of Jazz Jackrabbit 2",
@@ -16683,7 +16683,7 @@
         "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/jazz2-resurrection.vpk",
         "data": "",
         "added": "2026-11-21T23:01:09Z",
-        "updated": "2026-12-21T21:13:12Z"
+        "updated": "2026-12-28T01:30:45Z"
     },
     {
         "name": "Engram Installer",
@@ -29444,9 +29444,9 @@
         "source": "https://github.com/isledecomp/isle-portable",
         "release_page": "https://github.com/isledecomp/isle-portable/releases",
         "trailer": "",
-        "size": "7255171",
+        "size": "7255439",
         "data_size": "0",
-        "hash": "cf115fb82257a8a1ca516e05ec3b8302",
+        "hash": "0d70028e0f77dffa590be99808036903",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "- Game Data Files: LEGO Island (1997) in ux0:data/isledecomp",
@@ -29457,7 +29457,7 @@
         "data": "",
         "requirements_checked": "1",
         "added": "2026-08-05T20:25:32Z",
-        "updated": "2026-12-27T19:56:46Z"
+        "updated": "2026-12-28T01:27:26Z"
     },
     {
         "name": "Minecraft: Story Mode",

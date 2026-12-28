@@ -3332,7 +3332,7 @@
     {
         "name": "Ocarina of Time PSP",
         "icon": "0ff68d915351a430876ec1d6b95326f700ffb48df51e5c249dc7dc3f8f67e13a.png",
-        "version": "Nightly 2026-12-27",
+        "version": "Nightly 2026-12-28",
         "author": "z2442",
         "type": "2",
         "description": "Port of the Ocarina of Time decompilation for PSP.",
@@ -3346,9 +3346,9 @@
         "source": "https://github.com/z2442/oot-PSP",
         "release_page": "https://github.com/z2442/oot-PSP/releases",
         "trailer": "",
-        "size": "2802312",
+        "size": "2804209",
         "data_size": "0",
-        "hash": "402ab47468f2e1d1e49a051eb9894827",
+        "hash": "f51f5185e654a24e381ba50a5c0a5cb8",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "- Game Data Files: your own Ocarina of Time NTSC 1.0 ROM",
@@ -3357,7 +3357,7 @@
         "url": "https://github.com/z2442/oot-PSP/releases/download/latest/oot-psp-ntsc-1.0.zip",
         "data": "",
         "added": "2026-11-24T20:24:55Z",
-        "updated": "2026-12-27T19:57:47Z"
+        "updated": "2026-12-28T01:28:27Z"
     },
     {
         "name": "ToadGBA",

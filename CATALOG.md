@@ -740,7 +740,7 @@ Every entry, with the download it currently points at. The ones added since
 | Jailbreaker Vita | VSM GAMMER | v.1.0 | 25.7 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/1075-Jailbreaker.vpk) | — |
 | JAVITA: Jedi Academy | NDRWhun | v.1.1.0 | 3.7 MB | [download](https://github.com/NDRWhun/JAVITA/releases/download/release-1.1.0/JAVITA.vpk) | [github](https://github.com/NDRWhun/JAVITA) |
 | JaVitaScript Snake | largepelotas | v.1.2.0 | 1.6 MB | [download](https://github.com/largepelotas/JaVitaScript-Snake/releases/download/v1.2.0/snake.vpk) | [github](https://github.com/largepelotas/JaVitaScript-Snake) |
-| Jazz² Resurrection | deathkiller | Nightly 2026-12-21 (38149ab) | 9.3 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/jazz2-resurrection.vpk) | [github](https://github.com/deathkiller/jazz2-native) |
+| Jazz² Resurrection | deathkiller | Nightly 2026-12-27 (3088c00) | 9.9 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/jazz2-resurrection.vpk) | [github](https://github.com/deathkiller/jazz2-native) |
 | JellyCar | DrakonPL | v.1.1 | 32.9 MB | [download](https://github.com/DrakonPL/JellyCar/releases/download/1.1/JellyCarVita.vpk) | [github](https://github.com/DrakonPL/JellyCar) |
 | Jet Car Stunts 2 Vita | Rinnegatamante | v.1.0 | 1.2 MB | [download](https://github.com/Rinnegatamante/jetcarstunts_vita/releases/download/v.1.0/jetcarstunts.vpk) | [github](https://github.com/Rinnegatamante/jetcarstunts_vita) |
 | Jet Set Radio Future | SonicMastr | v.1.0 | 4.8 MB | [download](https://github.com/SonicMastr/JSRF-Vita/releases/download/v1.0/JSRF-Vita.vpk) | [github](https://github.com/SonicMastr/JSRF-Vita) |
@@ -3823,7 +3823,7 @@ Every entry, with the download it currently points at. The ones added since
 | OASIS_OS | Andrew Showers (AndrewAltimit) | v.1.0 | 2.8 MB | [download](https://archive.org/download/OASISOS/OASISOS.zip) | [archive.org](https://archive.org/details/OASISOS) |
 | objLoader | Nems | v.1.0 | 0.1 MB | [download](https://archive.org/download/objLoader.7z/objLoader.zip) | [archive.org](https://archive.org/details/objLoader.7z) |
 | Obstacle | fede94boss | v.1.0 | 7.7 MB | [download](https://archive.org/download/obstacle.-7z/OBSTACLE.zip) | [archive.org](https://archive.org/details/obstacle.-7z) |
-| Ocarina of Time PSP | z2442 | Nightly 2026-12-27 | 2.7 MB | [download](https://github.com/z2442/oot-PSP/releases/download/latest/oot-psp-ntsc-1.0.zip) | [github](https://github.com/z2442/oot-PSP) |
+| Ocarina of Time PSP | z2442 | Nightly 2026-12-28 | 2.7 MB | [download](https://github.com/z2442/oot-PSP/releases/download/latest/oot-psp-ntsc-1.0.zip) | [github](https://github.com/z2442/oot-PSP) |
 | ODE Test | Matthew Harris (AnonymousTipster) | v.1.0 | 1.1 MB | [download](https://archive.org/download/ode-test/ODE-test.zip) | [archive.org](https://archive.org/details/ode-test) |
 | Odyssey For Panic | 240-185 | v.1.0 | 2.6 MB | [download](https://archive.org/download/odyssey-for-panic.-7z/OdysseyForPanic.zip) | [archive.org](https://archive.org/details/odyssey-for-panic.-7z) |
 | Ograniser | modsyn | v.1.0 | 1.2 MB | [download](https://archive.org/download/ogranise_v2.7z/ogranise_v2.zip) | [archive.org](https://archive.org/details/ogranise_v2.7z) |
@@ -5547,7 +5547,7 @@ Every entry, with the download it currently points at. The ones added since
 | Vita Theme Builder | AntHJ | v.1 | 85.8 MB | [download](https://github.com/AntHJ/ThemeBUILDER/releases/download/v1/ThemeBUILDER.zip) | [github](https://github.com/AntHJ/ThemeBUILDER) |
 | vita-presence-the-server | TheMightyV | v.0.1 | 3.0 MB | [download](https://github.com/TheMightyV/vita-presence-the-server/releases/download/v.0.1/vita-presence-the-server-win32.exe) | [github](https://github.com/TheMightyV/vita-presence-the-server) |
 | vita2ctf | rodrigorod | v.0.2.1 | 2.0 MB | [download](https://github.com/rodrigorod/vita2ctf/releases/download/v0.2.1/vita2ctf-v0.2.1-windows-amd64.zip) | [github](https://github.com/rodrigorod/vita2ctf) |
-| Vita3K | Vita3K | Nightly 2026-12-27 | 36.7 MB | [download](https://github.com/Vita3K/Vita3K/releases/download/continuous/windows-latest.zip) | [github](https://github.com/Vita3K/Vita3K) |
+| Vita3K | Vita3K | Nightly 2026-12-28 | 36.7 MB | [download](https://github.com/Vita3K/Vita3K/releases/download/continuous/windows-latest.zip) | [github](https://github.com/Vita3K/Vita3K) |
 | VitaPresence | Electry | v.1.0.0 | 0.7 MB | [download](https://github.com/Electry/VitaPresence/releases/download/v1.0.0/VitaPresence-GUI_v1.0.0_x64.zip) | [github](https://github.com/Electry/VitaPresence) |
 | VitaSync | jotadev27 | v.3.0 | 17.4 MB | [download](https://github.com/jotadev27/VitaSync/releases/download/v3.0/VitaSync-Setup.exe) | [github](https://github.com/jotadev27/VitaSync) |
 | VitaTheme | jotadev27 | v.1.2.0 | 96.8 MB | [download](https://github.com/jotadev27/VitaTheme/releases/download/v1.2.0/VitaTheme-1.2.0-Windows-x64-Portable.exe) | [github](https://github.com/jotadev27/VitaTheme) |

@@ -336,7 +336,7 @@ what it was on the day the service went down.
 | Jagged Alliance 2 | wargabcy | v.0.1.3 beta | 18.3 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/5220-jagged-alliance-2-0.1.3beta.vpk) | [github](https://github.com/wargabcy/ja2-vita) |
 | JAVITA: Jedi Academy | NDRWhun | v.1.1.0 | 3.7 MB | [download](https://github.com/NDRWhun/JAVITA/releases/download/release-1.1.0/JAVITA.vpk) | [github](https://github.com/NDRWhun/JAVITA) |
 | JaVitaScript Snake | largepelotas | v.1.2.0 | 1.6 MB | [download](https://github.com/largepelotas/JaVitaScript-Snake/releases/download/v1.2.0/snake.vpk) | [github](https://github.com/largepelotas/JaVitaScript-Snake) |
-| Jazz² Resurrection | deathkiller | Nightly 2026-12-21 (38149ab) | 9.3 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/jazz2-resurrection.vpk) | [github](https://github.com/deathkiller/jazz2-native) |
+| Jazz² Resurrection | deathkiller | Nightly 2026-12-27 (3088c00) | 9.9 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/jazz2-resurrection.vpk) | [github](https://github.com/deathkiller/jazz2-native) |
 | Jet Set Radio Future | SonicMastr | v.1.0 | 4.8 MB | [download](https://github.com/SonicMastr/JSRF-Vita/releases/download/v1.0/JSRF-Vita.vpk) | [github](https://github.com/SonicMastr/JSRF-Vita) |
 | Jill-EX | JJXB | v.1.04 | 1.5 MB | [download](https://github.com/JJXB/Jill-EX/releases/download/1.04/jill.vpk) | [github](https://github.com/JJXB/Jill-EX) |
 | JK2VITA: Jedi Outcast | NDRWhun | v.release-1.0.1 | 3.3 MB | [download](https://github.com/NDRWhun/JK2VITA/releases/download/release-1.0.1/JK2VITA_1.0.1.vpk) | [github](https://github.com/NDRWhun/JK2VITA) |
@@ -2632,7 +2632,7 @@ what it was on the day the service went down.
 | OASIS_OS | Andrew Showers (AndrewAltimit) | v.1.0 | 2.8 MB | [download](https://archive.org/download/OASISOS/OASISOS.zip) | [archive.org](https://archive.org/details/OASISOS) |
 | objLoader | Nems | v.1.0 | 0.1 MB | [download](https://archive.org/download/objLoader.7z/objLoader.zip) | [archive.org](https://archive.org/details/objLoader.7z) |
 | Obstacle | fede94boss | v.1.0 | 7.7 MB | [download](https://archive.org/download/obstacle.-7z/OBSTACLE.zip) | [archive.org](https://archive.org/details/obstacle.-7z) |
-| Ocarina of Time PSP | z2442 | Nightly 2026-12-27 | 2.7 MB | [download](https://github.com/z2442/oot-PSP/releases/download/latest/oot-psp-ntsc-1.0.zip) | [github](https://github.com/z2442/oot-PSP) |
+| Ocarina of Time PSP | z2442 | Nightly 2026-12-28 | 2.7 MB | [download](https://github.com/z2442/oot-PSP/releases/download/latest/oot-psp-ntsc-1.0.zip) | [github](https://github.com/z2442/oot-PSP) |
 | ODE Test | Matthew Harris (AnonymousTipster) | v.1.0 | 1.1 MB | [download](https://archive.org/download/ode-test/ODE-test.zip) | [archive.org](https://archive.org/details/ode-test) |
 | Odyssey For Panic | 240-185 | v.1.0 | 2.6 MB | [download](https://archive.org/download/odyssey-for-panic.-7z/OdysseyForPanic.zip) | [archive.org](https://archive.org/details/odyssey-for-panic.-7z) |
 | Ograniser | modsyn | v.1.0 | 1.2 MB | [download](https://archive.org/download/ogranise_v2.7z/ogranise_v2.zip) | [archive.org](https://archive.org/details/ogranise_v2.7z) |
@@ -4260,7 +4260,7 @@ what it was on the day the service went down.
 | Vita Save Decryptor | Johnzx07 | v.0.3.1 | 52.1 MB | [download](https://github.com/Johnzx07/vita-save-decryptor/releases/download/v0.3.1-native/VitaSaveDecryptor.exe) | [github](https://github.com/Johnzx07/vita-save-decryptor) |
 | Vita Screen | marcellomassardo-collab | v.2.0 | 1.7 MB | [download](https://github.com/marcellomassardo-collab/vita-pc/releases/download/v2.0/vita-pc-windows.zip) | [github](https://github.com/marcellomassardo-collab/vita-pc) |
 | vita2ctf | rodrigorod | v.0.2.1 | 2.0 MB | [download](https://github.com/rodrigorod/vita2ctf/releases/download/v0.2.1/vita2ctf-v0.2.1-windows-amd64.zip) | [github](https://github.com/rodrigorod/vita2ctf) |
-| Vita3K | Vita3K | Nightly 2026-12-27 | 36.7 MB | [download](https://github.com/Vita3K/Vita3K/releases/download/continuous/windows-latest.zip) | [github](https://github.com/Vita3K/Vita3K) |
+| Vita3K | Vita3K | Nightly 2026-12-28 | 36.7 MB | [download](https://github.com/Vita3K/Vita3K/releases/download/continuous/windows-latest.zip) | [github](https://github.com/Vita3K/Vita3K) |
 | VitaSync | jotadev27 | v.3.0 | 17.4 MB | [download](https://github.com/jotadev27/VitaSync/releases/download/v3.0/VitaSync-Setup.exe) | [github](https://github.com/jotadev27/VitaSync) |
 | VitaTheme | jotadev27 | v.1.2.0 | 96.8 MB | [download](https://github.com/jotadev27/VitaTheme/releases/download/v1.2.0/VitaTheme-1.2.0-Windows-x64-Portable.exe) | [github](https://github.com/jotadev27/VitaTheme) |
 | VitaTheme Architect | Slyfalco | v.3.0 | 20.7 MB | [download](https://github.com/Slyfalco/Vita-Theme-Architect/releases/download/v3.0/vitaThemeArchitect-windows-x64-standard.zip) | [github](https://github.com/Slyfalco/Vita-Theme-Architect) |
