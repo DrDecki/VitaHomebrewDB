@@ -248,7 +248,7 @@ vd = {}
 for label, (ep, _) in EP.items():
     req = urllib.request.Request(VDB + ep + '.php', data=b'', headers={'User-Agent': 'VitaHomebrewDB'})
     for a in json.load(urllib.request.urlopen(req, timeout=90)):
-        vd[(label, a['name'])] = a
+        vd[(label, a['name'], a.get('author') or '?')] = a
 t = open('vitadb_issue.md', encoding='utf-8').read()
 neu = re.findall(r'^- \*\*(.+?)\*\* by (.+?) \*\((.+?), (.+?)\)\*  —  (.+)$', t, re.M)
 if ONLY:
@@ -256,7 +256,7 @@ if ONLY:
 done = ok = 0
 for name, author, label, datum, src in neu:
     src = '' if src.strip() == 'no repository' else src.strip()
-    v = vd.get((label, name))
+    v = vd.get((label, name, author))
     if not v:
         print('  HAND  %-34s nicht mehr auf VitaDB' % name[:34])
         continue
