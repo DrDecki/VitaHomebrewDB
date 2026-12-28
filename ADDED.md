@@ -355,7 +355,7 @@ what it was on the day the service went down.
 | Jagged Alliance 2 | wargabcy | v.0.1.3 beta | 18.3 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/5220-jagged-alliance-2-0.1.3beta.vpk) | [github](https://github.com/wargabcy/ja2-vita) |
 | JAVITA: Jedi Academy | NDRWhun | v.1.1.0 | 3.7 MB | [download](https://github.com/NDRWhun/JAVITA/releases/download/release-1.1.0/JAVITA.vpk) | [github](https://github.com/NDRWhun/JAVITA) |
 | JaVitaScript Snake | largepelotas | v.1.2.0 | 1.6 MB | [download](https://github.com/largepelotas/JaVitaScript-Snake/releases/download/v1.2.0/snake.vpk) | [github](https://github.com/largepelotas/JaVitaScript-Snake) |
-| Jazz² Resurrection | deathkiller | Nightly 2026-12-28 (8056525) | 9.9 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/jazz2-resurrection.vpk) | [github](https://github.com/deathkiller/jazz2-native) |
+| Jazz² Resurrection | deathkiller | Nightly 2026-12-28 (1544138) | 9.9 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/jazz2-resurrection.vpk) | [github](https://github.com/deathkiller/jazz2-native) |
 | Jet Set Radio Future | SonicMastr | v.1.01 | 4.8 MB | [download](https://github.com/SonicMastr/JSRF-Vita/releases/download/v1.01/JSRF-Vita.vpk) | [github](https://github.com/SonicMastr/JSRF-Vita) |
 | Jill-EX | JJXB | v.1.04 | 1.5 MB | [download](https://github.com/JJXB/Jill-EX/releases/download/1.04/jill.vpk) | [github](https://github.com/JJXB/Jill-EX) |
 | JK2VITA: Jedi Outcast | NDRWhun | v.release-1.0.1 | 3.3 MB | [download](https://github.com/NDRWhun/JK2VITA/releases/download/release-1.0.1/JK2VITA_1.0.1.vpk) | [github](https://github.com/NDRWhun/JK2VITA) |
@@ -893,7 +893,7 @@ what it was on the day the service went down.
 | VCMI | firmajp | v.1.1.0 | 16.7 MB | [download](https://github.com/firmajp/VCMI-Vita/releases/download/v1.1.0/vcmi_vita_1.1.0.vpk) | [github](https://github.com/firmajp/VCMI-Vita) |
 | Vector | franciscoclou | v.1.0 | 1.1 MB | [download](https://github.com/franciscoclou/vector-vita/releases/download/v1.0/Vector.vpk) | [github](https://github.com/franciscoclou/vector-vita) |
 | Vector | PKpro4 | v.1.0.0 | 0.7 MB | [download](https://github.com/PKpro4/VectorVita/releases/download/v1.0.0/VectorVita.vpk) | [github](https://github.com/PKpro4/VectorVita) |
-| VegPlayer | HarommelRabbid | Nightly 2026-12-27 | 1.3 MB | [download](https://github.com/HarommelRabbid/VegPlayer/releases/download/latest/VegPlayer.vpk) | [github](https://github.com/HarommelRabbid/VegPlayer) |
+| VegPlayer | HarommelRabbid | Nightly 2026-12-28 | 1.3 MB | [download](https://github.com/HarommelRabbid/VegPlayer/releases/download/latest/VegPlayer.vpk) | [github](https://github.com/HarommelRabbid/VegPlayer) |
 | VI-NET RADIO | Kostick84 | v.1.0.0 | 1.2 MB | [download](https://github.com/Kostick84/VI-NET-RADIO/releases/download/v1.0.0/VI-NET-RADIO-1.0.0.vpk) | [github](https://github.com/Kostick84/VI-NET-RADIO) |
 | Vibe | disp06 | v.1.57 | 3.6 MB | [download](https://github.com/disp06/vibe-ps-vita-music-player/releases/download/v1.57/vibe.vpk) | [github](https://github.com/disp06/vibe-ps-vita-music-player) |
 | Violet Override | rayzor826 | v.0.15-beta | 2.2 MB | [download](https://github.com/rayzor826/VioletOverride/releases/download/v0.15-beta/VioletOverride.vpk) | [github](https://github.com/rayzor826/VioletOverride) |
