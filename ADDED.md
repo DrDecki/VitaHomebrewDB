@@ -4,7 +4,7 @@ Entries added after 31.07.2026. Some came from VitaDB once it was back, some fro
 their authors, some from elsewhere. Kept separate so the preserved catalog stays
 what it was on the day the service went down.
 
-## PSVITA homebrews (1014)
+## PSVITA homebrews (1019)
 
 | Name | Author | Version | Size | Download | Links |
 | --- | --- | --- | ---: | --- | --- |
@@ -157,6 +157,7 @@ what it was on the day the service went down.
 | Dark Souls (Ds1Vita) | Nep-Darksouls | v.0.89 | 1.5 MB | [download](https://github.com/Nep-Darksouls/Ds1Vita/releases/download/v0.89/ds1vita-r89.vpk) | [github](https://github.com/Nep-Darksouls/Ds1Vita) |
 | Daytona USA | RetroValou | v.1.0.1 | 2.8 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/daytona-usa-1.0.1.vpk) | [github](https://github.com/RetroValou/daytona-arcade-recomp) [archive.org](https://archive.org/details/SegaModel2_PSVITA) |
 | Daytona USA Deluxe | MDashK | v.1.10 | 1.3 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/4874-daytona-usa-deluxe-1.10.vpk) | [github](https://github.com/MDashK/Daytona-USA-Deluxe-Recomp) |
+| Daytona USA PC Vita | MDashK | v.1.0 | 5.4 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/vitadb2266-daytonausapc.vpk) | [github](https://github.com/MDashK/Daytona-USA-PC-Recomp) |
 | DDNet | ilopiko | v.1.0 | 51.6 MB | [download](https://github.com/ilopiko/ddnet-psvita/releases/download/v1.0/DDNet-PSVita-ilopiko.vpk) | [github](https://github.com/ilopiko/ddnet-psvita) |
 | de Blob | DR34M1FY | v.0.1.15 | 3.7 MB | [download](https://github.com/DR34M1FY/deblob-vita/releases/download/v0.1.15/de_blob_vita_v0.1.15.vpk) | [github](https://github.com/DR34M1FY/deblob-vita) |
 | Dead Estate | Botarguirix | v.0.2.6-alpha | 1.7 MB | [download](https://github.com/Botarguirix/DeadEstateVita/releases/download/v0.2.6-alpha/devita.vpk) | [github](https://github.com/Botarguirix/DeadEstateVita) |
@@ -332,6 +333,7 @@ what it was on the day the service went down.
 | Infection | Palidino | v.1.0 | 7.3 MB | [download](https://github.com/Palidino/vita-dot-hack-imoq/releases/download/vpk/Infection.vpk) | [github](https://github.com/Palidino/vita-dot-hack-imoq) |
 | InfiniteGame Vita | DrDecki | v.1.0 | 3.4 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/vitadb2221-InfiniteGame.vpk) | [itch.io](https://drdecki.itch.io/infinitegame-psvita) |
 | Infinity Blade | samicocm12 | v.1.03 | 2.3 MB | [download](https://github.com/samicocm12/infinity-blade-vita/releases/download/v1.03/InfinityBlade.vpk) | [github](https://github.com/samicocm12/infinity-blade-vita) |
+| Infinity Blade Vita | rodingley | v.1.0 | 9.0 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/vitadb2193-InfinityBlade2.vpk) | [github](https://github.com/rodingley/infinityblade_vita) |
 | Inotia 2 | MetalSyntax | v.1.2.0 | 1.5 MB | [download](https://github.com/MetalSyntax/Inotia2-vita/releases/download/v1.2.0/inotia2.vpk) | [github](https://github.com/MetalSyntax/Inotia2-vita) |
 | Inotia 3 | MetalSyntax | v.1.0.4 | 1.6 MB | [download](https://github.com/MetalSyntax/Inotia3-vita/releases/download/1.0.4/inotia3.vpk) | [github](https://github.com/MetalSyntax/Inotia3-vita) |
 | Inotia 4 | MetalSyntax | v.0.2 | 2.7 MB | [download](https://github.com/MetalSyntax/Inotia4-iOS-vita/releases/download/v0.2/inotia4ios.vpk) | [github](https://github.com/MetalSyntax/Inotia4-iOS-vita) |
@@ -370,6 +372,7 @@ what it was on the day the service went down.
 | Kingdom Rush Origins | Przemek031 | v.1.1 | 4.0 MB | [download](https://github.com/Przemek031/kingdomrush-origins-vita/releases/download/v1.1/KingdomRushOrigins.vpk) | [github](https://github.com/Przemek031/kingdomrush-origins-vita) |
 | Kingdom Rush Vita | tomshep1647 | v.0.1.2 | 1.0 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/kingdom-rush-vita-0.1.2.vpk) | [github](https://github.com/tomshep1647/KingdomRushVita) |
 | Kirikiri Vita | shoui520 | v.0.1.2 | 30.2 MB | [download](https://github.com/shoui520/Kirikiri-Vita/releases/download/v0.1.2/krkrvita-yuri.vpk) | [github](https://github.com/shoui520/Kirikiri-Vita) |
+| Kit Mystery Challenge: Demystified | huckleberrypie | v.0.4.0 | 2.8 MB | [download](https://github.com/huckleberrypie/KitMysteryChallengeDemystified/releases/download/v0.4.0/kit-mystery-0.4.0-vita.vpk) | [github](https://github.com/huckleberrypie/KitMysteryChallengeDemystified) |
 | Knights and Merchants | podlezlpetzr | v.0.22 | 4.7 MB | [download](https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita/releases/download/v0.22/kam_vita.vpk) | [github](https://github.com/podlezlpetzr/Kinghts-and-Merchants-PSVita) |
 | Komawari | kwap | v.0.1.0 | 1.0 MB | [download](https://github.com/kwap/komawari/releases/download/v0.1.0/komawari.vpk) | [github](https://github.com/kwap/komawari) |
 | KOTOR | ScoobyDouche | v.0.5.5 | 2.7 MB | [download](https://github.com/ScoobyDouche/VitaKotor/releases/download/v0.5.5/KOTOR-nolog.vpk) | [github](https://github.com/ScoobyDouche/VitaKotor) |
@@ -710,6 +713,7 @@ what it was on the day the service went down.
 | Solitude | mattthw | v.0.1.0 | 1.9 MB | [download](https://github.com/mattthw/QuakespasmSolitude/releases/download/v0.1.0/quakehalo.vpk) | [github](https://github.com/mattthw/QuakespasmSolitude) |
 | Sonic 1 Forever | MDashK | v.1.5.1 | 1.8 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/1681-sonic-1-forever-1.5.1.vpk) | [github](https://github.com/MDashK/TeamForever-v4-1.3-vita) |
 | Sonic 2 Absolute | MDashK | v.1.2 | 1.8 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/Sonic2Absolute.vpk) | [github](https://github.com/MDashK/TeamForever-v4-1.3-vita) |
+| Sonic Advance 2 Redux Vita | MDashK | v.1.1.0 | 2.9 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/vitadb2263-sa2_redux_vita.vpk) | [github](https://github.com/MDashK/Sonic-Advance-2-Redux) |
 | Sonic Adventure | SaNch0sE | v.0.2.0 | 38.5 MB | [download](https://github.com/SaNch0sE/sonic-adventure/releases/download/v0.2.0/sonic-adventure-020.vpk) | [github](https://github.com/SaNch0sE/sonic-adventure) |
 | Sonic Adventure 2: Battle Definitive Edition Vita | Cool_Pain_6315 | v.0.9 | 31.0 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/vitadb2155-SA2BDE.vpk) | [github](https://github.com/CoolPain6315/SA2BDE) |
 | Sonic Adventure DX | Acer-2006 | v.0.02 | 3.5 MB | [download](https://github.com/Acer-2006/Sonic-Adventure-DX-PSVita-port/releases/download/pre_alpha/sadx_vita.vpk) | [github](https://github.com/Acer-2006/Sonic-Adventure-DX-PSVita-port) |
@@ -925,6 +929,7 @@ what it was on the day the service went down.
 | VitaIRC | ArchelKrozt | v.1.5 | 3.4 MB | [download](https://github.com/ArchelKrozt/VitaIRC/releases/download/v1.5/VitaIRC.vpk) | [github](https://github.com/ArchelKrozt/VitaIRC) |
 | VitaJ2ME | MetalSyntax | v.1.0.1 | 3.7 MB | [download](https://github.com/MetalSyntax/vita-j2me-emulator/releases/download/v1.0.1/VitaJ2ME-v1.0.1.vpk) | [github](https://github.com/MetalSyntax/vita-j2me-emulator) |
 | VitaJS | AlphaSystemsPL | v.0.5.1 | 5.4 MB | [download](https://github.com/AlphaSystemsPL/PSVitaJS/releases/download/0.5.1/vitajs-0.5.1.vpk) | [github](https://github.com/AlphaSystemsPL/PSVitaJS) |
+| VitaKoel | MakeInLab | v.1.0.0 | 5.6 MB | [download](https://github.com/MakeInLab/VitaKoel/releases/download/v1.0.0/VitaKoel.vpk) | [github](https://github.com/MakeInLab/VitaKoel) |
 | vitals | nyirish & devnoname120 | v.2.1 | 3.9 MB | [download](https://github.com/nyirsh/vitals/releases/download/2.1/vitals-psv-app.vpk) | [github](https://github.com/nyirsh/vitals) |
 | VitaLuna | Arterious | v.0.63 | 3.4 MB | [download](https://github.com/Arterious/VitaLuna/releases/download/v0.63/VitaLuna.vpk) | [github](https://github.com/Arterious/VitaLuna) |
 | VitaMail | Windows98SE-dev | v.1.0.2 | 2.2 MB | [download](https://github.com/Windows98SE-dev/VitaMail/releases/download/v1.0.2/VitaMail.vpk) | [github](https://github.com/Windows98SE-dev/VitaMail) |
@@ -4295,4 +4300,4 @@ what it was on the day the service went down.
 | VitaTheme | jotadev27 | v.1.2.0 | 96.8 MB | [download](https://github.com/jotadev27/VitaTheme/releases/download/v1.2.0/VitaTheme-1.2.0-Windows-x64-Portable.exe) | [github](https://github.com/jotadev27/VitaTheme) |
 | VitaTheme Architect | Slyfalco | v.4.0 | 23.3 MB | [download](https://github.com/Slyfalco/Vita-Theme-Architect/releases/download/v4.0/vitaThemeArchitect-windows-x64-standard.zip) | [github](https://github.com/Slyfalco/Vita-Theme-Architect) |
 
-4271 entries, 33.3 GB in total.
+4276 entries, 33.3 GB in total.
