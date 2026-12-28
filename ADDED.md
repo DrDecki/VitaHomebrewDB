@@ -336,7 +336,7 @@ what it was on the day the service went down.
 | Jagged Alliance 2 | wargabcy | v.0.1.3 beta | 18.3 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/5220-jagged-alliance-2-0.1.3beta.vpk) | [github](https://github.com/wargabcy/ja2-vita) |
 | JAVITA: Jedi Academy | NDRWhun | v.1.1.0 | 3.7 MB | [download](https://github.com/NDRWhun/JAVITA/releases/download/release-1.1.0/JAVITA.vpk) | [github](https://github.com/NDRWhun/JAVITA) |
 | JaVitaScript Snake | largepelotas | v.1.2.0 | 1.6 MB | [download](https://github.com/largepelotas/JaVitaScript-Snake/releases/download/v1.2.0/snake.vpk) | [github](https://github.com/largepelotas/JaVitaScript-Snake) |
-| Jazz² Resurrection | deathkiller | Nightly 2026-12-27 (3088c00) | 9.9 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/jazz2-resurrection.vpk) | [github](https://github.com/deathkiller/jazz2-native) |
+| Jazz² Resurrection | deathkiller | Nightly 2026-12-28 (8056525) | 9.9 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/jazz2-resurrection.vpk) | [github](https://github.com/deathkiller/jazz2-native) |
 | Jet Set Radio Future | SonicMastr | v.1.0 | 4.8 MB | [download](https://github.com/SonicMastr/JSRF-Vita/releases/download/v1.0/JSRF-Vita.vpk) | [github](https://github.com/SonicMastr/JSRF-Vita) |
 | Jill-EX | JJXB | v.1.04 | 1.5 MB | [download](https://github.com/JJXB/Jill-EX/releases/download/1.04/jill.vpk) | [github](https://github.com/JJXB/Jill-EX) |
 | JK2VITA: Jedi Outcast | NDRWhun | v.release-1.0.1 | 3.3 MB | [download](https://github.com/NDRWhun/JK2VITA/releases/download/release-1.0.1/JK2VITA_1.0.1.vpk) | [github](https://github.com/NDRWhun/JK2VITA) |
@@ -939,7 +939,7 @@ what it was on the day the service went down.
 | VitaUSBStream | BMK-Studio | v.1.4 | 0.7 MB | [download](https://github.com/BMK-Studio/VitaUSBStream/releases/download/1.4/VUSC00001-01.40-VitaUSBStream.vpk) | [github](https://github.com/bmk-studio/vitausbstream) |
 | vitaVoyagerSP | crylessengine | v.1.1 | 3.4 MB | [download](https://github.com/crylessengine/vitaVoyagerSP/releases/download/v1.1/vitaVoyagerSP.vpk) | [github](https://github.com/crylessengine/vitaVoyagerSP) |
 | VitaWave (SadXresto) | SadXresto | v.1.0.0 | 4.1 MB | [download](https://github.com/SadXresto/VitaWave/releases/download/v1.0.0/VitaWave.vpk) | [github](https://github.com/SadXresto/VitaWave) |
-| VitaWoW | drugpilled | v.1.0 | 24.7 MB | [download](https://github.com/drugpilled/VitaWoW/releases/download/nightly/VitaWoW.vpk) | [github](https://github.com/drugpilled/VitaWoW) |
+| VitaWoW | drugpilled | v.1.0 | 24.8 MB | [download](https://github.com/drugpilled/VitaWoW/releases/download/nightly/VitaWoW.vpk) | [github](https://github.com/drugpilled/VitaWoW) |
 | VitaXMB | dekiller82 | v.1.11.0 | 11.8 MB | [download](https://github.com/dekiller82/VitaXMB/releases/download/v1.11.0/VitaXMB-v1.11.0.vpk) | [github](https://github.com/dekiller82/VitaXMB) |
 | VitDirStat | liambsulliva | v.1.1.0 | 4.4 MB | [download](https://github.com/liambsulliva/vitdirstat/releases/download/v1.1.0/vitdirstat-v1.1.0.vpk) | [github](https://github.com/liambsulliva/vitdirstat) |
 | Vitesin | isage | v.1.1 | 0.6 MB | [download](https://github.com/isage/vitesin/releases/download/v1.1/vitesin.vpk) | [github](https://github.com/isage/vitesin) |

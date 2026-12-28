@@ -2237,9 +2237,9 @@
         "source": "https://github.com/drugpilled/VitaWoW",
         "release_page": "https://github.com/drugpilled/VitaWoW/releases",
         "trailer": "",
-        "size": "25895342",
+        "size": "26025970",
         "data_size": "0",
-        "hash": "5383c2dc07c0b02d0bc218b53b5285a9",
+        "hash": "0cf4595fd0dc8ba5a2d5b879cb38e15d",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "- Game Data Files: PC",
@@ -2249,7 +2249,7 @@
         "url": "https://github.com/drugpilled/VitaWoW/releases/download/nightly/VitaWoW.vpk",
         "data": "",
         "added": "2026-12-23T14:33:07Z",
-        "updated": "2026-12-28T01:25:26Z"
+        "updated": "2026-12-28T11:59:50Z"
     },
     {
         "name": "Pizza Frenzy",
@@ -16657,7 +16657,7 @@
     {
         "name": "Jazz² Resurrection",
         "icon": "16ecdd2ef720a20c311dc809707dc1e7a655015fbb825e9c283ba514c3ddcc56.png",
-        "version": "Nightly 2026-12-27 (3088c00)",
+        "version": "Nightly 2026-12-28 (8056525)",
         "author": "deathkiller",
         "type": "2",
         "description": "Open-source reimplementation of Jazz Jackrabbit 2 for PSVITA.",
@@ -16671,9 +16671,9 @@
         "source": "https://github.com/deathkiller/jazz2-native",
         "release_page": "https://github.com/deathkiller/jazz2-native/actions",
         "trailer": "",
-        "size": "10358541",
+        "size": "10357530",
         "data_size": "0",
-        "hash": "501fb8b1b9fe9705c5792399f6637e89",
+        "hash": "88cae5f7e533fb02cd78f1a2ea64b03b",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "- Game Data Files: your own copy of Jazz Jackrabbit 2",
@@ -16683,7 +16683,7 @@
         "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/jazz2-resurrection.vpk",
         "data": "",
         "added": "2026-11-21T23:01:09Z",
-        "updated": "2026-12-28T01:30:45Z"
+        "updated": "2026-12-28T12:01:57Z"
     },
     {
         "name": "Engram Installer",

@@ -740,7 +740,7 @@ Every entry, with the download it currently points at. The ones added since
 | Jailbreaker Vita | VSM GAMMER | v.1.0 | 25.7 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/1075-Jailbreaker.vpk) | — |
 | JAVITA: Jedi Academy | NDRWhun | v.1.1.0 | 3.7 MB | [download](https://github.com/NDRWhun/JAVITA/releases/download/release-1.1.0/JAVITA.vpk) | [github](https://github.com/NDRWhun/JAVITA) |
 | JaVitaScript Snake | largepelotas | v.1.2.0 | 1.6 MB | [download](https://github.com/largepelotas/JaVitaScript-Snake/releases/download/v1.2.0/snake.vpk) | [github](https://github.com/largepelotas/JaVitaScript-Snake) |
-| Jazz² Resurrection | deathkiller | Nightly 2026-12-27 (3088c00) | 9.9 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/jazz2-resurrection.vpk) | [github](https://github.com/deathkiller/jazz2-native) |
+| Jazz² Resurrection | deathkiller | Nightly 2026-12-28 (8056525) | 9.9 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/jazz2-resurrection.vpk) | [github](https://github.com/deathkiller/jazz2-native) |
 | JellyCar | DrakonPL | v.1.1 | 32.9 MB | [download](https://github.com/DrakonPL/JellyCar/releases/download/1.1/JellyCarVita.vpk) | [github](https://github.com/DrakonPL/JellyCar) |
 | Jet Car Stunts 2 Vita | Rinnegatamante | v.1.0 | 1.2 MB | [download](https://github.com/Rinnegatamante/jetcarstunts_vita/releases/download/v.1.0/jetcarstunts.vpk) | [github](https://github.com/Rinnegatamante/jetcarstunts_vita) |
 | Jet Set Radio Future | SonicMastr | v.1.0 | 4.8 MB | [download](https://github.com/SonicMastr/JSRF-Vita/releases/download/v1.0/JSRF-Vita.vpk) | [github](https://github.com/SonicMastr/JSRF-Vita) |
@@ -1900,7 +1900,7 @@ Every entry, with the download it currently points at. The ones added since
 | VitaWave | Jyotiraditya-Samal | v.1.0 | 43.1 MB | [download](https://github.com/Jyotiraditya-Samal/Vitawave/releases/download/v1.0.0-stable/VitaWave.vpk) | [github](https://github.com/Jyotiraditya-Samal/Vitawave) [itch.io](https://jyotiraditya-samal.itch.io/vitawave) |
 | VitaWave (SadXresto) | SadXresto | v.1.0.0 | 4.1 MB | [download](https://github.com/SadXresto/VitaWave/releases/download/v1.0.0/VitaWave.vpk) | [github](https://github.com/SadXresto/VitaWave) |
 | vitaWolfen | Rinnegatamante | v.1.7 | 7.9 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/31-vitaWolfen.vpk) | [github](https://github.com/Rinnegatamante/vitaWolfen) [psx-place.com](https://www.psx-place.com/threads/vitawolfen.31918/) |
-| VitaWoW | drugpilled | v.1.0 | 24.7 MB | [download](https://github.com/drugpilled/VitaWoW/releases/download/nightly/VitaWoW.vpk) | [github](https://github.com/drugpilled/VitaWoW) |
+| VitaWoW | drugpilled | v.1.0 | 24.8 MB | [download](https://github.com/drugpilled/VitaWoW/releases/download/nightly/VitaWoW.vpk) | [github](https://github.com/drugpilled/VitaWoW) |
 | vitaXash3D | fgsfdsfgs | v.4 fix | 1.7 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/365-vitaXash3D.vpk) | [github](https://github.com/fgsfdsfgs/vitaXash3D) |
 | VitaXMB | dekiller82 | v.1.11.0 | 11.8 MB | [download](https://github.com/dekiller82/VitaXMB/releases/download/v1.11.0/VitaXMB-v1.11.0.vpk) | [github](https://github.com/dekiller82/VitaXMB) |
 | VitDirStat | liambsulliva | v.1.1.0 | 4.4 MB | [download](https://github.com/liambsulliva/vitdirstat/releases/download/v1.1.0/vitdirstat-v1.1.0.vpk) | [github](https://github.com/liambsulliva/vitdirstat) |

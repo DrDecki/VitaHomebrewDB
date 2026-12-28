@@ -2172,9 +2172,9 @@
         "source": "https://github.com/Vita3K/Vita3K",
         "release_page": "https://github.com/Vita3K/Vita3K/releases",
         "trailer": "",
-        "size": "38449402",
+        "size": "38449028",
         "data_size": "",
-        "hash": "8cccddf770e3b894d5cbca785ade3c74",
+        "hash": "d0123148e39a3a8199190ea7d7de695a",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "",
@@ -2182,6 +2182,6 @@
         "tags": "",
         "url": "https://github.com/Vita3K/Vita3K/releases/download/continuous/windows-latest.zip",
         "added": "2026-12-22T15:43:21Z",
-        "updated": "2026-12-28T01:29:28Z"
+        "updated": "2026-12-28T12:00:51Z"
     }
 ]
