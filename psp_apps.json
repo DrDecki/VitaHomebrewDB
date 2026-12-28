@@ -422,7 +422,7 @@
     {
         "name": "GPSemu",
         "icon": "",
-        "version": "v.50908228301",
+        "version": "v.1.0",
         "author": "RegularRabbit05",
         "type": "",
         "description": "Kernel plugin that emulates the GPS receiver.",
@@ -447,7 +447,7 @@
         "url": "https://github.com/RegularRabbit05/GPSemu/releases/download/50908228301/GPSemu.prx",
         "data": "",
         "added": "2026-12-22T14:42:46Z",
-        "updated": "2026-12-27T11:14:50Z"
+        "updated": "2026-12-28T12:10:20Z"
     },
     {
         "name": "PSP Battery Fix",

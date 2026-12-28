@@ -93,6 +93,7 @@ for f in FILES:
         if not re.match(r'^[0-9]+(\.[0-9]+)*[a-z]?(-?(alpha|beta|rc)[.-]?[0-9]*)?$', kern, re.I): continue
         nv, av, bv = 'v.' + kern, vernum(kern), vernum(a.get('version'))
         if [i for i in av if i] == [i for i in bv if i] or av <= bv: continue
+        if x['browser_download_url'] == a['url']: continue
         data = None
         d0 = (a.get('data') or '').strip()
         if d0 and '/releases/download/' in d0:

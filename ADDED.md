@@ -4,7 +4,7 @@ Entries added after 31.07.2026. Some came from VitaDB once it was back, some fro
 their authors, some from elsewhere. Kept separate so the preserved catalog stays
 what it was on the day the service went down.
 
-## PSVITA homebrews (985)
+## PSVITA homebrews (980)
 
 | Name | Author | Version | Size | Download | Links |
 | --- | --- | --- | ---: | --- | --- |
@@ -135,6 +135,7 @@ what it was on the day the service went down.
 | Costume Quest | ggdrn | v.1.0.1 | 1.0 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/CostumeQuestVita.vpk) | [github](https://github.com/ggdrn/CostumeQuestVita) |
 | CoverFlow Vita | Swaggheavyy | v.1.25 | 34.3 MB | [download](https://github.com/Swaggheavyy/CoverFlowVita/releases/download/v1.25/CoverFlowVita.vpk) | [github](https://github.com/Swaggheavyy/CoverFlowVita) |
 | Crash Bandicoot: The Wrath of Cortex | greencalxtal | v.0.4.0-beta | 4.3 MB | [download](https://github.com/greencalxtal/crashwoc-vita/releases/download/v0.4.0-beta/crashwoc.vpk) | [github](https://github.com/greencalxtal/crashwoc-vita) |
+| Crash Nitro Kart | robin994 | v.0.1.0-beta.1 | 9.7 MB | [download](https://github.com/robin994/PSVita-Releases/releases/download/ports/crash-nitro-kart/v0.1.0-beta.1/crash-nitro-kart-v0.1.0-beta.1.vpk) | [github](https://github.com/robin994/PSVita-Releases) |
 | Crash Nitro Kart 2 | MetalSyntax | v.0.1 | 1.4 MB | [download](https://github.com/MetalSyntax/Crash-Nitro-Kart-2-iOS-vita/releases/download/v0.1/crashnitro2.vpk) | [github](https://github.com/MetalSyntax/Crash-Nitro-Kart-2-iOS-vita) |
 | Crash Nitro Kart 3D | MetalSyntax | v.0.1 | 1.2 MB | [download](https://github.com/MetalSyntax/Crash-Nitro-Kart-iOS-vita/releases/download/v0.1/crashnitro1.vpk) | [github](https://github.com/MetalSyntax/Crash-Nitro-Kart-iOS-vita) |
 | Crash WOC | sebaz07 | v.0.1.0-beta | 4.2 MB | [download](https://github.com/sebaz07/crashwoc-vita/releases/download/v0.1.0-beta/crashwoc.vpk) | [github](https://github.com/sebaz07/crashwoc-vita) |
@@ -306,6 +307,7 @@ what it was on the day the service went down.
 | Hungry Shark Evolution Vita | VegettoSan | v.1.0 | 39.8 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/vitadb1927-HSEVita_Stub.vpk) | [github](https://github.com/VegettoSan/Hungry-Shark-Evolution-Ps-Vita) |
 | I am not a murderer | Bunkai9448 | v.1.0 | 3.7 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/Iamnotamurderer.vpk) | [github](https://github.com/Bunkai9448/vita_gamemaker) [itch.io](https://bunkai.itch.io/) |
 | I Misteri di Capri 2 | Rinnegatamante | v.1.0 | 1.5 MB | [download](https://github.com/Rinnegatamante/capri2-vita/releases/download/v.1.0/capri.vpk) | [github](https://github.com/Rinnegatamante/capri2-vita) |
+| I-Ninja | robin994 | v.0.1.0-beta.1 | 2.4 MB | [download](https://github.com/robin994/PSVita-Releases/releases/download/ports/i-ninja/v0.1.0-beta.1/i-ninja-v0.1.0-beta.1.vpk) | [github](https://github.com/robin994/PSVita-Releases) |
 | ICO | Rinnegatamante | v.1.1 | 5.6 MB | [download](https://github.com/Rinnegatamante/ICO-Vita/releases/download/v.1.1/ICO-Vita.vpk) | [github](https://github.com/Rinnegatamante/ICO-Vita) |
 | Icy Tower | ibrahim-dogan | v.1.0.1 | 1.2 MB | [download](https://github.com/ibrahim-dogan/vita-icy-tower/releases/download/v1.0.1/icytower.vpk) | [github](https://github.com/ibrahim-dogan/vita-icy-tower) |
 | IGI | HenryKun55 | v.0.5.0 | 6.5 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/igi-0.5.0.vpk) | [github](https://github.com/HenryKun55/igi-recomp) [github](https://github.com/HenryKun55/igi-vita) |
@@ -321,7 +323,6 @@ what it was on the day the service went down.
 | In The Hunt | Tobic-99 | v.1.0 | 1.0 MB | [download](https://github.com/Tobic-99/inthunt-vita/releases/download/1.0/inthunt.vpk) | [github](https://github.com/Tobic-99/inthunt-vita) |
 | Infection | Palidino | v.1.0 | 7.3 MB | [download](https://github.com/Palidino/vita-dot-hack-imoq/releases/download/vpk/Infection.vpk) | [github](https://github.com/Palidino/vita-dot-hack-imoq) |
 | Infinity Blade | samicocm12 | v.1.03 | 2.3 MB | [download](https://github.com/samicocm12/infinity-blade-vita/releases/download/v1.03/InfinityBlade.vpk) | [github](https://github.com/samicocm12/infinity-blade-vita) |
-| Infinity Blade Vita | rodingley | v.1.03 | 2.3 MB | [download](https://github.com/samicocm12/infinity-blade-vita/releases/download/v1.03/InfinityBlade.vpk) | [github](https://github.com/samicocm12/infinity-blade-vita) |
 | Inotia 2 | MetalSyntax | v.1.2.0 | 1.5 MB | [download](https://github.com/MetalSyntax/Inotia2-vita/releases/download/v1.2.0/inotia2.vpk) | [github](https://github.com/MetalSyntax/Inotia2-vita) |
 | Inotia 3 | MetalSyntax | v.1.0.4 | 1.6 MB | [download](https://github.com/MetalSyntax/Inotia3-vita/releases/download/1.0.4/inotia3.vpk) | [github](https://github.com/MetalSyntax/Inotia3-vita) |
 | Inotia 4 | MetalSyntax | v.0.2 | 2.7 MB | [download](https://github.com/MetalSyntax/Inotia4-iOS-vita/releases/download/v0.2/inotia4ios.vpk) | [github](https://github.com/MetalSyntax/Inotia4-iOS-vita) |
@@ -474,10 +475,7 @@ what it was on the day the service went down.
 | Ninja Baseball Bat Man | Tobic-99 | v.1.0 | 1.4 MB | [download](https://github.com/Tobic-99/nbbatman-vita/releases/download/1.0/nbbatman.vpk) | [github](https://github.com/Tobic-99/nbbatman-vita) |
 | Ninjago Tournament | reallootfury | v.1.00 | 0.8 MB | [download](https://github.com/reallootfury/ninjago-tournament-vita/releases/download/v1.00/ninjago-vita.vpk) | [github](https://github.com/reallootfury/ninjago-tournament-vita) |
 | Nitronic Rush | arielxflores | v.1.1 | 1.3 MB | [download](https://github.com/arielxflores/NitronicRush-Vita/releases/download/v1.1/NitronicRush-Vita.vpk) | [github](https://github.com/arielxflores/NitronicRush-Vita) |
-| No One Lives Forever 2 | robin994 | v.2/v0.1.0-beta.1 | 5.7 MB | [download](https://github.com/robin994/PSVita-Releases/releases/download/ports/no-one-lives-forever-2/v0.1.0-beta.1/no-one-lives-forever-2-v0.1.0-beta.1.vpk) | [github](https://github.com/robin994/PSVita-Releases) |
-| No One Lives Forever 2 | robin994 | v.2/v0.1.0-beta.1 | 5.7 MB | [download](https://github.com/robin994/PSVita-Releases/releases/download/ports/no-one-lives-forever-2/v0.1.0-beta.1/no-one-lives-forever-2-v0.1.0-beta.1.vpk) | [github](https://github.com/robin994/PSVita-Releases) |
-| No One Lives Forever 2 | robin994 | v.2/v0.1.0-beta.1 | 5.7 MB | [download](https://github.com/robin994/PSVita-Releases/releases/download/ports/no-one-lives-forever-2/v0.1.0-beta.1/no-one-lives-forever-2-v0.1.0-beta.1.vpk) | [github](https://github.com/robin994/PSVita-Releases) |
-| No One Lives Forever 2 | robin994 | v.2/v0.1.0-beta.1 | 5.7 MB | [download](https://github.com/robin994/PSVita-Releases/releases/download/ports/no-one-lives-forever-2/v0.1.0-beta.1/no-one-lives-forever-2-v0.1.0-beta.1.vpk) | [github](https://github.com/robin994/PSVita-Releases) |
+| No One Lives Forever 2 | robin994 | v.0.1.0-beta.1 | 5.7 MB | [download](https://github.com/robin994/PSVita-Releases/releases/download/ports/no-one-lives-forever-2/v0.1.0-beta.1/no-one-lives-forever-2-v0.1.0-beta.1.vpk) | [github](https://github.com/robin994/PSVita-Releases) |
 | Noctopage | stevenjc2009-byte | v.00.05 | 15.1 MB | [download](https://github.com/stevenjc2009-byte/noctopage/releases/download/v00.05/Noctopage.vpk) | [github](https://github.com/stevenjc2009-byte/noctopage) |
 | Noisy Mansion | Extintor Incendiandose | v.1.0 | 34.7 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/Noisy_Mansion.vpk) | [itch.io](https://jalm24.itch.io/noisy-mansion-ps-vita) |
 | Non-Competitive Singing Potatoes | dos \& Holy Pangolin | v.1.0 | 21.9 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/SingingPotatoes.vpk) | [itch.io](https://dos.itch.io/potatoes) |
@@ -488,8 +486,8 @@ what it was on the day the service went down.
 | NSMBU Deluxe | cy | v.1.0.1 | 26.7 MB | [download](https://github.com/PupueStudios/NSMBUD-Vita/releases/download/R1.0.1/NSMBUDX01.vpk) | [github](https://github.com/PupueStudios/NSMBUD-Vita) |
 | NXENGINE-EVO | nxengine | v.2.6.5 | 10.0 MB | [download](https://github.com/nxengine/nxengine-evo/releases/download/v2.6.5/NXEngine-Evo-v2.6.5-Vita.vpk) | [github](https://github.com/nxengine/nxengine-evo) |
 | Nyx | Faber Pixel | v.1.0 | 53.6 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/vitadb2066-Nyx.vpk) | [itch.io](https://faber-pixel.itch.io/nyx-is-an-original-2d-dark-noir-occult-action-platformer-built-natively-for-play) |
+| Obake (2004) | Zehetpower Studios | v.1.0 | 98.3 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/vitadb2192-Obakepsvitaport.vpk) | [itch.io](https://zehetpowerstudios.itch.io/obake-psvita) |
 | Oblivion – Ultimate Vita Edition | patrickrasmussen1996 | v.0.0.3 | 11.5 MB | [download](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition/releases/download/v0.0.3/Oblivion-Ultimate-Vita-Edition-v0.0.3.vpk) | [github](https://github.com/patrickrasmussen1996/Oblivion-Ultimate-Vita-Edition) |
-| Okabe 2004 Vita | ZehetpowerSutdios | v.1.0 | 98.3 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/vitadb2192-Obakepsvitaport.vpk) | [itch.io](https://zehetpowerstudios.itch.io/obake-psvita) |
 | OmniBook | ninuzzomagno | v.1.96 | 34.2 MB | [download](https://github.com/ninuzzomagno/OmniBook/releases/download/v1.96/OmniBook.vpk) | [github](https://github.com/ninuzzomagno/OmniBook) |
 | OneShot | Honigmann88 | v.0.9.0-beta | 19.4 MB | [download](https://github.com/Honigmann88/OneShot-PSVitaPort/releases/download/v0.9.0-beta/OneShot-PSVita.vpk) | [github](https://github.com/Honigmann88/OneShot-PSVitaPort) |
 | OnVita | Shujie-Xu | v.0.3 | 10.0 MB | [download](https://github.com/Shujie-Xu/OnVita/releases/download/v0.3/OnVita.vpk) | [github](https://github.com/Shujie-Xu/OnVita) |
@@ -664,18 +662,14 @@ what it was on the day the service went down.
 | ShotgunK2Vita | Botarguirix | v.1.0.2 | 0.9 MB | [download](https://github.com/Botarguirix/ShotgunK2Vita/releases/download/v1.0.2/ShotgunKing2Vita-steam.vpk) | [github](https://github.com/Botarguirix/ShotgunK2Vita) |
 | Silent Hill | khajit2412 | v.0.7 | 5.1 MB | [download](https://github.com/khajit2412/SilentVitaHill/releases/download/v0.7/SilentHillVita.vpk) | [github](https://github.com/khajit2412/SilentVitaHill) |
 | Silent Hill - Orphan | LokiDSx | v.1.1.1 | 0.8 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/5621-silent-hill-orphan-1.1.1.vpk) | [github](https://github.com/LokiDSx/SilentHill-Mobile-Vita) |
-| Silent Hill - The Escape | LokiDSx | v.1.1.1 | 0.8 MB | [download](https://github.com/LokiDSx/SilentHill-Mobile-Vita/releases/download/vita-1.1.1/silent_hill_escape.vpk) | [github](https://github.com/LokiDSx/SilentHill-Mobile-Vita) |
-| Silent Hill - The Escape | LokiDSx | v.1.1.1 | 0.8 MB | [download](https://github.com/LokiDSx/SilentHill-Mobile-Vita/releases/download/vita-1.1.1/silent_hill_escape.vpk) | [github](https://github.com/LokiDSx/SilentHill-Mobile-Vita) |
-| Silent Hill - The Escape | LokiDSx | v.1.1.1 | 0.8 MB | [download](https://github.com/LokiDSx/SilentHill-Mobile-Vita/releases/download/vita-1.1.1/silent_hill_escape.vpk) | [github](https://github.com/LokiDSx/SilentHill-Mobile-Vita) |
-| Silent Hill - The Escape | LokiDSx | v.1.1.1 | 0.8 MB | [download](https://github.com/LokiDSx/SilentHill-Mobile-Vita/releases/download/vita-1.1.1/silent_hill_escape.vpk) | [github](https://github.com/LokiDSx/SilentHill-Mobile-Vita) |
-| Silent Hill - The Escape | LokiDSx | v.1.1 | 0.8 MB | [download](https://github.com/LokiDSx/SilentHill-Mobile-Vita/releases/download/vita-1.1/silent_hill_escape.vpk) | [github](https://github.com/LokiDSx/SilentHill-Mobile-Vita) |
-| Silent Hill - The Escape | LokiDSx | v.1.1 | 0.8 MB | [download](https://github.com/LokiDSx/SilentHill-Mobile-Vita/releases/download/vita-1.1/silent_hill_escape.vpk) | [github](https://github.com/LokiDSx/SilentHill-Mobile-Vita) |
 | Silent Hill 2 | AngeloGalav | v.0.1.0-alpha.3 | 1.2 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/1770-silent-hill-2-0.1.0alpha.3.vpk) | [github](https://github.com/AngeloGalav/sh2-vita) |
 | Silent Hill 2 (sh23ds) | alejonaranjo94-dev | v.0.1.1 | 1.1 MB | [download](https://github.com/alejonaranjo94-dev/sh2-vita/releases/download/v0.1.1-vita/sh2vita.vpk) | [github](https://github.com/alejonaranjo94-dev/sh2-vita) |
 | Silent Hill 3 (AngeloGalav) | AngeloGalav | v.0.0.2 | 6.5 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/4814-silent-hill-3-angelogalav-0.0.2.vpk) | [github](https://github.com/AngeloGalav/sh3-vita) |
 | Silent Hill 3 (vallfrr) | vallfrr | v.1.0.3 | 6.4 MB | [download](https://github.com/vallfrr/sh3vita/releases/download/v1.0.3/sh3vita.vpk) | [github](https://github.com/vallfrr/sh3vita) |
 | Silent Hill 3 Enhanced Edition | matfsouza | v.1.2 | 24.3 MB | [download](https://github.com/matfsouza/sh3vita/releases/download/v1.2/sh3vita.vpk) | [github](https://github.com/matfsouza/sh3vita) |
 | Silent Hill 4: The Room | vallfrr | v.1.0.1 | 5.5 MB | [download](https://github.com/vallfrr/sh4vita/releases/download/v1.0.1/sh4vita.vpk) | [github](https://github.com/vallfrr/sh4vita) |
+| Silent Hill: The Escape (2D) | LokiDSx | v.1.1.1 | 0.8 MB | [download](https://github.com/LokiDSx/SilentHill-Mobile-Vita/releases/download/vita-1.1.1/silent_hill_escape.vpk) | [github](https://github.com/LokiDSx/SilentHill-Mobile-Vita) |
+| Silent Hill: The Escape (3D) | LokiDSx | v.1.1.1 | 2.4 MB | [download](https://github.com/LokiDSx/SilentHill-Mobile-Vita/releases/download/vita-1.1.1/silent_hill_escape3d.vpk) | [github](https://github.com/LokiDSx/SilentHill-Mobile-Vita) |
 | Simple Account Switcher | LiEnby | v.1.2 | 0.0 MB | [download](https://git.silica.codes/Li/simpleaccountswitcher/releases/download/v1.2/SimpleAccountSwitcher.vpk) | [git.silica.codes](https://git.silica.codes/Li/simpleaccountswitcher) |
 | SimpleVPK | NFSHubster | v.1.5 | 3.2 MB | [download](https://github.com/NFSHubster/SimpleVPK/releases/download/v1.5/simplevpk.vpk) | [github](https://github.com/NFSHubster/SimpleVPK) |
 | SKALD: Against the Black Priory | jannygat | v.0.5 | 3.0 MB | [download](https://github.com/jannygat/skald-vita/releases/download/v.0.5/skald.vpk) | [github](https://github.com/jannygat/skald-vita) |
@@ -777,6 +771,7 @@ what it was on the day the service went down.
 | The Legend of Zelda: Twilight Princess (Dusklight) | Yannis100 | v.0.1 | 15.9 MB | [download](https://github.com/Yannis100/tp-vita/releases/download/v0.1/tpv_vita-release.vpk) | [github](https://github.com/Yannis100/tp-vita) |
 | The Lord of the Rings: The Two Towers | maxxieheart | v.2.0 | 8.9 MB | [download](https://github.com/maxxieheart/towers-rebuilt-vita/releases/download/v2.0/LOTR.vpk) | [github](https://github.com/maxxieheart/towers-rebuilt-vita) |
 | The Need for Speed: Special Edition | Buyukcaglar | v.1.6.6 | 3.8 MB | [download](https://github.com/Buyukcaglar/NFSSE/releases/download/v1.6.6/NFSSE-v1.6.6-PSVita-nodata.vpk) | [github](https://github.com/Buyukcaglar/NFSSE) |
+| The Operative: No One Lives Forever | robin994 | v.0.1.0-beta.1 | 3.0 MB | [download](https://github.com/robin994/PSVita-Releases/releases/download/ports/no-one-lives-forever/v0.1.0-beta.1/no-one-lives-forever-v0.1.0-beta.1.vpk) | [github](https://github.com/robin994/PSVita-Releases) |
 | The Punisher | HenryKun55 | v.0.8.0 | 10.7 MB | [download](https://github.com/HenryKun55/punisher-vita/releases/download/v0.8.0/punisher.vpk) | [github](https://github.com/HenryKun55/punisher-vita) |
 | The Return of the King Vita Aeterna | maxxieheart | v.1.0 | 1.8 MB | [download](https://github.com/maxxieheart/rotk-vita-aeterna/releases/download/v1.0/ROTK.vpk) | [github](https://github.com/maxxieheart/rotk-vita-aeterna) |
 | THE RHYTHM OF FIGHTERS | MDashK | v.1.4.1 | 2.7 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/rof.vpk) | [github](https://github.com/MDashK/rof-vita) |
@@ -1951,7 +1946,7 @@ what it was on the day the service went down.
 | GooMap | Avovrepus | v.1.0 | 228.9 MB | [download](https://archive.org/download/goomap.7z/goomap.zip) | [archive.org](https://archive.org/details/goomap.7z) |
 | Got Bawls? | Bundy | v.1.0 | 0.8 MB | [download](https://archive.org/download/bawls.-7z/Bawls.zip) | [archive.org](https://archive.org/details/bawls.-7z) |
 | GOTO80 - Open Funk Sores | enrmp151 | v.1.0 | 44.1 MB | [download](https://archive.org/download/00-goto-80-open-funk-sores-psp-.-7z/00_goto80_-_open_funk_sores__psp_.zip) | [archive.org](https://archive.org/details/00-goto-80-open-funk-sores-psp-.-7z) |
-| GPSemu | RegularRabbit05 | v.50908228301 | 0.0 MB | [download](https://github.com/RegularRabbit05/GPSemu/releases/download/50908228301/GPSemu.prx) | [github](https://github.com/RegularRabbit05/GPSemu) |
+| GPSemu | RegularRabbit05 | v.1.0 | 0.0 MB | [download](https://github.com/RegularRabbit05/GPSemu/releases/download/50908228301/GPSemu.prx) | [github](https://github.com/RegularRabbit05/GPSemu) |
 | GPSP | Brek Martin (Art) | v.1.0 | 1.9 MB | [download](https://archive.org/download/gpsp.-7z/GPSP.zip) | [archive.org](https://archive.org/details/gpsp.-7z) |
 | gpSP kai (continuation) | pichayakorn | v.3.9.1 | 0.9 MB | [download](https://github.com/pichayakorn/gpsp-kai/releases/download/v3.9.1/gpSP-kai-3.9.1.zip) | [github](https://github.com/pichayakorn/gpsp-kai) |
 | gpSP – gameplaySP | Exophase | v.1.0 | 0.4 MB | [download](https://archive.org/download/gpsp09.7z/gpsp09.zip) | [archive.org](https://archive.org/details/gpsp09.7z) |
@@ -4265,4 +4260,4 @@ what it was on the day the service went down.
 | VitaTheme | jotadev27 | v.1.2.0 | 96.8 MB | [download](https://github.com/jotadev27/VitaTheme/releases/download/v1.2.0/VitaTheme-1.2.0-Windows-x64-Portable.exe) | [github](https://github.com/jotadev27/VitaTheme) |
 | VitaTheme Architect | Slyfalco | v.4.0 | 23.3 MB | [download](https://github.com/Slyfalco/Vita-Theme-Architect/releases/download/v4.0/vitaThemeArchitect-windows-x64-standard.zip) | [github](https://github.com/Slyfalco/Vita-Theme-Architect) |
 
-4241 entries, 33.0 GB in total.
+4236 entries, 33.0 GB in total.

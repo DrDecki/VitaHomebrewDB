@@ -34,6 +34,9 @@ def vernum(s):
 # Already in the catalog with their own nightly builds (tools/nightly.py keeps them current)
 NIGHTLY_ONLY = {'553', '815', '910', '1028', '1093', '1504'}
 
+# VitaDB entries that were taken over once are never added again (written by tools/vitadb_sync.py)
+SEEN = set(load('vitadb_seen.json'))
+
 AL = json.load(open(os.path.join(ROOT, 'author_aliases.json'), encoding='utf-8'))
 neu_alle, upd_alle = [], []
 for label, ep, datei in ENDPOINTS:
@@ -96,7 +99,7 @@ for label, ep, datei in ENDPOINTS:
             if treffer and tid and treffer.get('titleid') and treffer['titleid'].upper() != tid and norm(treffer.get('author'))[:4] != au:
                 treffer = None
         if not treffer:
-            if str(a.get('id')) in NIGHTLY_ONLY:
+            if str(a.get('id')) in NIGHTLY_ONLY or '%s:%s' % (label, a.get('id')) in SEEN:
                 continue
             neu_alle.append((label, a))
             continue

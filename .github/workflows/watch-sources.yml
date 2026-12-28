@@ -65,7 +65,7 @@ jobs:
           fi
           git add -A
           git commit -q -m "$msg"
-          git pull --rebase -q
+          git pull --rebase -X theirs -q
           before=$(git rev-parse HEAD~1)
           git push -q
           if [ "$msg" != 'Update the watch list' ]; then

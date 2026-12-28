@@ -158,17 +158,53 @@ def take_over(v, label, author):
     return e['id'], f
 
 
+def words(t):
+    return set(re.findall(r'[a-z]+|\d+', t.lower())) - {'vita', 'psvita', 'ps', 'psv', 'port', 'vpk', 'the', 'a', 'v'}
+
+
+def fit(name, other):
+    """How well two names match, from 0 to 1. Extra words count against it,
+    so "Game" does not pick "Game 2"."""
+    x, y = words(name), words(other)
+    return len(x & y) / len(x | y) if x | y else 0
+
+
+def strip_version(t):
+    return re.sub(r'[-_. ]?v?\d+(\.\d+)+.*$', '', re.sub(r'\.vpk$', '', t, flags=re.I), flags=re.I)
+
+
 def pick_asset(rel, name):
-    """The VPK of the newest release whose file name fits the entry name best
-    (one repository can ship several games, like HeartGold and SoulSilver)."""
-    words = lambda t: set(re.findall(r'[a-z0-9]+', t.lower())) - {'vita', 'psvita', 'ps', 'port', 'vpk'}
-    for r in rel:
-        if r.get('draft'):
-            continue
-        c = [a for a in r.get('assets', []) if a['name'].lower().endswith('.vpk') and not BAD.search(a['name'])]
-        if c:
-            return r, max(c, key=lambda a: len(words(name) & words(a['name'])))
-    return None
+    """The VPK that belongs to the entry. One repository can ship several games,
+    either as several VPKs in a release or with tags like ports/<game>/<version>."""
+    rel = [(r, [a for a in r.get('assets', []) if a['name'].lower().endswith('.vpk') and not BAD.search(a['name'])])
+           for r in rel if not r.get('draft')]
+    rel = [(r, c) for r, c in rel if c]
+    if not rel:
+        return None
+    if len({r['tag_name'].rsplit('/', 1)[0] for r, _ in rel if '/' in r['tag_name']}) > 1:
+        rel = [(r, c) for r, c in rel if '/' in r['tag_name']]
+        game = max((r['tag_name'].rsplit('/', 1)[0].rsplit('/', 1)[-1] for r, _ in rel), key=lambda g: fit(name, g))
+        if not fit(name, game):
+            return None
+        rel = [(r, c) for r, c in rel if r['tag_name'].rsplit('/', 1)[0].rsplit('/', 1)[-1] == game]
+    r, c = rel[0]
+    return r, max(c, key=lambda a: fit(name, strip_version(a['name'])))
+
+
+def in_catalog(url):
+    """The Vita entry that already uses this file, if any."""
+    file = lambda u: re.sub(r'/releases/download/.*/', '/', u or '').lower()
+    return next((x for x in load('apps.json') if file(x['url']) == file(url)), None)
+
+
+SEEN = 'vitadb_seen.json'
+
+
+def mark_seen(label, v):
+    d = load(SEEN)
+    k = '%s:%s' % (label, v.get('id'))
+    if k not in d:
+        json.dump(sorted(d + [k]), open(SEEN, 'w', encoding='utf-8'), indent=1)
 
 
 def from_release(v, name, author, repo, best):
@@ -176,7 +212,7 @@ def from_release(v, name, author, repo, best):
     info = gh('repos/' + repo) or {}
     org = (info.get('owner') or {}).get('type') == 'Organization'
     au = author if org or MULTI.search(author) else repo.split('/')[0]
-    ver = 'v.' + (re.sub(r'^[^\d]*', '', r['tag_name']) or '1.0')
+    ver = 'v.' + (re.sub(r'^[^\d]*', '', r['tag_name'].rsplit('/', 1)[-1]) or '1.0')
     desc = (v.get('description') or name + ' for PSVITA.').strip()
     args = ['python3', 'add_app.py', '--url', a['browser_download_url'], '--type', TYP.get(str(v.get('type')), 'original'),
             '--author', au, '--desc', desc, '--long-desc', (v.get('long_description') or desc).strip(),
@@ -235,7 +271,11 @@ for name, author, label, datum, src in neu:
     repo = re.sub(r'(\.git)?/*$', '', m.group(1)) if m else None
     best = None
     if label == 'Vita homebrews' and repo:
-        best = pick_asset(gh('repos/%s/releases?per_page=3' % repo) or [], name)
+        best = pick_asset(gh('repos/%s/releases?per_page=100' % repo) or [], name)
+    old = in_catalog(best[1]['browser_download_url']) if best else None
+    if old:
+        print('  HAND  %-34s same file as %s %s' % (name[:34], old['id'], old['name']))
+        continue
     if not WRITE:
         print('  OK    %-34s %s' % (name[:34], 'GitHub-Release' if best else 'von VitaDB (%s)' % label))
         continue
@@ -246,12 +286,14 @@ for name, author, label, datum, src in neu:
         good, ver, last = from_release(v, name, author, repo, best)
         if good:
             ok += 1
+            mark_seen(label, v)
             print('  OK    %-34s GitHub %s' % (name[:34], ver), flush=True)
             continue
         print('        add_app: %s, nehme VitaDB' % last[:70])
     try:
         nid, f = take_over(v, label, author)
         ok += 1
+        mark_seen(label, v)
         print('  OK    %-34s von VitaDB, id %s in %s' % (name[:34], nid, f), flush=True)
     except Exception as e:
         print('  FEHLER %-33s %s' % (name[:34], e), flush=True)
