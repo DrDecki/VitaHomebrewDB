@@ -4123,9 +4123,9 @@
         "source": "https://github.com/drugpilled/VitaWoW",
         "release_page": "https://github.com/drugpilled/VitaWoW/releases",
         "trailer": "",
-        "size": "26028859",
+        "size": "26040581",
         "data_size": "0",
-        "hash": "21bcef3adca315eae44ea1ea6f3f71ad",
+        "hash": "4ea79031b1a4e61fd88da3f089603682",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "- Game Data Files: PC",
@@ -4135,7 +4135,7 @@
         "url": "https://github.com/drugpilled/VitaWoW/releases/download/nightly/VitaWoW.vpk",
         "data": "",
         "added": "2026-12-23T14:33:07Z",
-        "updated": "2026-12-28T22:48:33Z"
+        "updated": "2026-12-29T07:29:51Z"
     },
     {
         "name": "Pizza Frenzy",
@@ -31317,9 +31317,9 @@
         "source": "https://github.com/isledecomp/isle-portable",
         "release_page": "https://github.com/isledecomp/isle-portable/releases",
         "trailer": "",
-        "size": "7256994",
+        "size": "7256874",
         "data_size": "0",
-        "hash": "77ff035fa35d254e6546361f383fd1d9",
+        "hash": "4c86f263ba1a34887f63d6361a5bba71",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "- Game Data Files: LEGO Island (1997) in ux0:data/isledecomp",
@@ -31330,7 +31330,7 @@
         "data": "",
         "requirements_checked": "1",
         "added": "2026-08-05T20:25:32Z",
-        "updated": "2026-12-28T22:50:34Z"
+        "updated": "2026-12-29T07:30:51Z"
     },
     {
         "name": "Minecraft: Story Mode",
