@@ -5777,9 +5777,9 @@
         "source": "https://github.com/HarommelRabbid/VegPlayer",
         "release_page": "https://github.com/HarommelRabbid/VegPlayer/releases",
         "trailer": "",
-        "size": "1453714",
+        "size": "1457534",
         "data_size": "0",
-        "hash": "4266254c8d4f4374a1f21f455ad95bb3",
+        "hash": "f0fa624516a5ef86d75f47b8b13d6c43",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "- libshacccg.suprx",
@@ -5789,7 +5789,7 @@
         "url": "https://github.com/HarommelRabbid/VegPlayer/releases/download/latest/VegPlayer.vpk",
         "data": "",
         "added": "2026-12-22T15:43:18Z",
-        "updated": "2026-12-29T17:28:17Z"
+        "updated": "2026-12-29T23:49:43Z"
     },
     {
         "name": "Eternal Siege",
