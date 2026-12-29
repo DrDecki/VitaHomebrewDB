@@ -1781,7 +1781,7 @@ Every entry, with the download it currently points at. The ones added since
 | VCMI | firmajp | v.1.1.0 | 16.7 MB | [download](https://github.com/firmajp/VCMI-Vita/releases/download/v1.1.0/vcmi_vita_1.1.0.vpk) | [github](https://github.com/firmajp/VCMI-Vita) |
 | Vector | franciscoclou | v.1.0 | 1.1 MB | [download](https://github.com/franciscoclou/vector-vita/releases/download/v1.0/Vector.vpk) | [github](https://github.com/franciscoclou/vector-vita) |
 | Vector | PKpro4 | v.1.0.0 | 0.7 MB | [download](https://github.com/PKpro4/VectorVita/releases/download/v1.0.0/VectorVita.vpk) | [github](https://github.com/PKpro4/VectorVita) |
-| VegPlayer | HarommelRabbid | Nightly 2026-12-28 | 1.3 MB | [download](https://github.com/HarommelRabbid/VegPlayer/releases/download/latest/VegPlayer.vpk) | [github](https://github.com/HarommelRabbid/VegPlayer) |
+| VegPlayer | HarommelRabbid | Nightly 2026-12-29 | 1.4 MB | [download](https://github.com/HarommelRabbid/VegPlayer/releases/download/latest/VegPlayer.vpk) | [github](https://github.com/HarommelRabbid/VegPlayer) |
 | Verdant Desktop | stevenjc2009-byte | v.0.4.0 | 55.8 MB | [download](https://github.com/stevenjc2009-byte/verdant-vita/releases/download/v0.4.0/verdant.vpk) | [github](https://github.com/stevenjc2009-byte/verdant-vita) |
 | Very Obscure Souls | asdronin | Demo | 51.1 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/759-VeryObscureSoulsD.vpk) | [patreon.com](https://www.patreon.com/asdronin) |
 | VI-NET RADIO | Kostick84 | v.1.0.0 | 1.2 MB | [download](https://github.com/Kostick84/VI-NET-RADIO/releases/download/v1.0.0/VI-NET-RADIO-1.0.0.vpk) | [github](https://github.com/Kostick84/VI-NET-RADIO) |
@@ -5647,7 +5647,7 @@ Every entry, with the download it currently points at. The ones added since
 | Vita Theme Builder | AntHJ | v.1 | 85.8 MB | [download](https://github.com/AntHJ/ThemeBUILDER/releases/download/v1/ThemeBUILDER.zip) | [github](https://github.com/AntHJ/ThemeBUILDER) |
 | vita-presence-the-server | TheMightyV | v.0.1 | 3.0 MB | [download](https://github.com/TheMightyV/vita-presence-the-server/releases/download/v.0.1/vita-presence-the-server-win32.exe) | [github](https://github.com/TheMightyV/vita-presence-the-server) |
 | vita2ctf | rodrigorod | v.0.2.1 | 2.0 MB | [download](https://github.com/rodrigorod/vita2ctf/releases/download/v0.2.1/vita2ctf-v0.2.1-windows-amd64.zip) | [github](https://github.com/rodrigorod/vita2ctf) |
-| Vita3K | Vita3K | Nightly 2026-12-28 | 36.7 MB | [download](https://github.com/Vita3K/Vita3K/releases/download/continuous/windows-latest.zip) | [github](https://github.com/Vita3K/Vita3K) |
+| Vita3K | Vita3K | Nightly 2026-12-29 | 36.7 MB | [download](https://github.com/Vita3K/Vita3K/releases/download/continuous/windows-latest.zip) | [github](https://github.com/Vita3K/Vita3K) |
 | VitaPresence | Electry | v.1.0.0 | 0.7 MB | [download](https://github.com/Electry/VitaPresence/releases/download/v1.0.0/VitaPresence-GUI_v1.0.0_x64.zip) | [github](https://github.com/Electry/VitaPresence) |
 | VitaSync | jotadev27 | v.3.0 | 17.4 MB | [download](https://github.com/jotadev27/VitaSync/releases/download/v3.0/VitaSync-Setup.exe) | [github](https://github.com/jotadev27/VitaSync) |
 | VitaTheme | jotadev27 | v.1.2.0 | 96.8 MB | [download](https://github.com/jotadev27/VitaTheme/releases/download/v1.2.0/VitaTheme-1.2.0-Windows-x64-Portable.exe) | [github](https://github.com/jotadev27/VitaTheme) |

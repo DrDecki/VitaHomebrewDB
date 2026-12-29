@@ -5293,9 +5293,9 @@
         "source": "https://github.com/drugpilled/VitaWoW",
         "release_page": "https://github.com/drugpilled/VitaWoW/releases",
         "trailer": "",
-        "size": "26040581",
+        "size": "26046792",
         "data_size": "0",
-        "hash": "4ea79031b1a4e61fd88da3f089603682",
+        "hash": "667e94cc03e8af32416e4914f44dc42d",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "- Game Data Files: PC",
@@ -5305,7 +5305,7 @@
         "url": "https://github.com/drugpilled/VitaWoW/releases/download/nightly/VitaWoW.vpk",
         "data": "",
         "added": "2026-12-23T14:33:07Z",
-        "updated": "2026-12-29T07:29:51Z"
+        "updated": "2026-12-29T17:27:16Z"
     },
     {
         "name": "Pizza Frenzy",
@@ -5763,7 +5763,7 @@
     {
         "name": "VegPlayer",
         "icon": "dfa46e5dc65c7393c6c96da122997fc7fe8eaee3d941a10f5e9622b37b39c962.png",
-        "version": "Nightly 2026-12-28",
+        "version": "Nightly 2026-12-29",
         "author": "HarommelRabbid",
         "type": "4",
         "description": "Plays VEGAS Pro project files in real time.",
@@ -5777,9 +5777,9 @@
         "source": "https://github.com/HarommelRabbid/VegPlayer",
         "release_page": "https://github.com/HarommelRabbid/VegPlayer/releases",
         "trailer": "",
-        "size": "1331486",
+        "size": "1453714",
         "data_size": "0",
-        "hash": "65a30e5038e8afdb3c556639cceeddc1",
+        "hash": "4266254c8d4f4374a1f21f455ad95bb3",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "- libshacccg.suprx",
@@ -5789,7 +5789,7 @@
         "url": "https://github.com/HarommelRabbid/VegPlayer/releases/download/latest/VegPlayer.vpk",
         "data": "",
         "added": "2026-12-22T15:43:18Z",
-        "updated": "2026-12-28T22:49:34Z"
+        "updated": "2026-12-29T17:28:17Z"
     },
     {
         "name": "Eternal Siege",
