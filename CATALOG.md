@@ -770,7 +770,7 @@ Every entry, with the download it currently points at. The ones added since
 | Jailbreaker Vita | VSM GAMMER | v.1.0 | 25.7 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/1075-Jailbreaker.vpk) | — |
 | JAVITA: Jedi Academy | NDRWhun | v.1.1.0 | 3.7 MB | [download](https://github.com/NDRWhun/JAVITA/releases/download/release-1.1.0/JAVITA.vpk) | [github](https://github.com/NDRWhun/JAVITA) |
 | JaVitaScript Snake | largepelotas | v.1.2.0 | 1.6 MB | [download](https://github.com/largepelotas/JaVitaScript-Snake/releases/download/v1.2.0/snake.vpk) | [github](https://github.com/largepelotas/JaVitaScript-Snake) |
-| Jazz² Resurrection | deathkiller | Nightly 2026-12-28 (1544138) | 9.9 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/jazz2-resurrection.vpk) | [github](https://github.com/deathkiller/jazz2-native) |
+| Jazz² Resurrection | deathkiller | Nightly 2026-12-30 (9e9bb55) | 10.0 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/jazz2-resurrection.vpk) | [github](https://github.com/deathkiller/jazz2-native) |
 | JellyCar | DrakonPL | v.1.1 | 32.9 MB | [download](https://github.com/DrakonPL/JellyCar/releases/download/1.1/JellyCarVita.vpk) | [github](https://github.com/DrakonPL/JellyCar) |
 | Jet Car Stunts 2 Vita | Rinnegatamante | v.1.0 | 1.2 MB | [download](https://github.com/Rinnegatamante/jetcarstunts_vita/releases/download/v.1.0/jetcarstunts.vpk) | [github](https://github.com/Rinnegatamante/jetcarstunts_vita) |
 | Jet Set Radio Future | SonicMastr | v.1.01 | 4.8 MB | [download](https://github.com/SonicMastr/JSRF-Vita/releases/download/v1.01/JSRF-Vita.vpk) | [github](https://github.com/SonicMastr/JSRF-Vita) |
@@ -3637,7 +3637,7 @@ Every entry, with the download it currently points at. The ones added since
 | Magic: The Life Counter | Dragula96, stifpsp | v.1.0 | 1.6 MB | [download](https://archive.org/download/magic-lc.-7z/MagicLC.zip) | [archive.org](https://archive.org/details/magic-lc.-7z) |
 | MagicGate Patch | thesymbol | v.0.0.1 | 0.0 MB | [download](https://github.com/thesymbol/magicgate-patch/releases/download/0.0.1/magicgate-patch.prx) | [github](https://github.com/thesymbol/magicgate-patch) |
 | Magnifier | Jeremy Fitzhardinge | v.1.0 | 0.1 MB | [download](https://archive.org/download/copytex.7z/copytex.zip) | [archive.org](https://archive.org/details/copytex.7z) |
-| Majora's Mask PSP | z2442 | Nightly 2026-11-24 | 3.2 MB | [download](https://github.com/z2442/mm-PSP/releases/download/latest/mm-psp-n64-us.zip) | [github](https://github.com/z2442/mm-PSP) |
+| Majora's Mask PSP | z2442 | Nightly 2026-12-30 | 3.2 MB | [download](https://github.com/z2442/mm-PSP/releases/download/latest/mm-psp-n64-us.zip) | [github](https://github.com/z2442/mm-PSP) |
 | Making a Legend | andyauff | v.1.0 | 1.6 MB | [download](https://archive.org/download/making-a-legend-alpha.-7z/Making_a_Legend_Alpha.zip) | [archive.org](https://archive.org/details/making-a-legend-alpha.-7z) |
 | MAME4ALL for PSP [Japanese] | mameforpsp (681氏) | v.1.0 | 2.7 MB | [download](https://archive.org/download/mame-4-all-v-4.9r-2-jp.-7z/mameforpsp_jp.zip) | [archive.org](https://archive.org/details/mame-4-all-v-4.9r-2-jp.-7z) |
 | MAME4ALL-PSP | Kech | v.1.0 | 2.7 MB | [download](https://archive.org/download/mame-4-allpsp.-7z/MAME4ALLPSP.zip) | [archive.org](https://archive.org/details/mame-4-allpsp.-7z) |

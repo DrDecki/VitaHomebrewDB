@@ -3122,7 +3122,7 @@
     {
         "name": "Majora's Mask PSP",
         "icon": "69c8d9a67034bd7c494bf68a82d26dfe065782e0ec9b12dced99e314cd62d851.png",
-        "version": "Nightly 2026-11-24",
+        "version": "Nightly 2026-12-30",
         "author": "z2442",
         "type": "2",
         "description": "Port of the Majora's Mask decompilation for PSP.",
@@ -3136,9 +3136,9 @@
         "source": "https://github.com/z2442/mm-PSP",
         "release_page": "https://github.com/z2442/mm-PSP/releases",
         "trailer": "",
-        "size": "3322159",
+        "size": "3350232",
         "data_size": "0",
-        "hash": "249dc32254107ac10366a3f505324126",
+        "hash": "4ec6d3e0f00848af6dc6f1a12178f2ae",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "- Game Data Files: your own Majora's Mask US ROM",
@@ -3147,7 +3147,7 @@
         "url": "https://github.com/z2442/mm-PSP/releases/download/latest/mm-psp-n64-us.zip",
         "data": "",
         "added": "2026-11-24T20:25:28Z",
-        "updated": "2026-11-24T20:25:28Z"
+        "updated": "2026-12-30T06:56:42Z"
     },
     {
         "name": "BloodPSP",
