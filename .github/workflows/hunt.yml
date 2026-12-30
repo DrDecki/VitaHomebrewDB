@@ -24,6 +24,7 @@ jobs:
             releases) python3 hunt/hunt_releases.py hunt/releases.json | tee hunt/log.txt ;;
             shots_find) python3 hunt/shots_find.py | tee hunt/log.txt ;;
             shots_upload) python3 hunt/shots_upload.py | tee hunt/log.txt ;;
+            changelogs) python3 hunt/changelogs.py | tee hunt/log.txt ;;
             *) echo "unknown job"; exit 1 ;;
           esac
           git config user.name DrDecki
