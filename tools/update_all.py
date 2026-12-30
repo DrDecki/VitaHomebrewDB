@@ -1,5 +1,6 @@
 import datetime, difflib, hashlib, io, json, os, re, subprocess, sys, time, urllib.parse, urllib.request, zipfile
 from media import mirror_upload, MIRROR_RE
+import changelog
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FILES = ('apps.json', 'psp_apps.json', 'preserved/plugins.json', 'preserved/tools.json')
 WRITE = '--write' in sys.argv
@@ -26,7 +27,7 @@ def prefetch(keys):
         for n, k in enumerate(part):
             o, r = k.split('/', 1)
             q.append('r%d: repository(owner: %s, name: %s) { releases(first: 4, orderBy: {field: CREATED_AT, direction: DESC}) '
-                     '{ nodes { tagName isPrerelease isDraft releaseAssets(first: 40) { nodes { name downloadUrl size } } } } }'
+                     '{ nodes { tagName isPrerelease isDraft description releaseAssets(first: 40) { nodes { name downloadUrl size } } } } }'
                      % (n, json.dumps(o), json.dumps(r)))
         res = subprocess.run(['gh', 'api', 'graphql', '-f', 'query={' + ' '.join(q) + '}'], capture_output=True, text=True, timeout=180)
         try: data = json.loads(res.stdout).get('data') or {}
@@ -34,7 +35,7 @@ def prefetch(keys):
         for n, k in enumerate(part):
             repo = data.get('r%d' % n)
             if not repo: continue
-            GHCACHE[k] = [{'tag_name': x['tagName'], 'prerelease': x['isPrerelease'], 'draft': x['isDraft'],
+            GHCACHE[k] = [{'tag_name': x['tagName'], 'prerelease': x['isPrerelease'], 'draft': x['isDraft'], 'body': x.get('description') or '',
                            'assets': [{'name': y['name'], 'browser_download_url': urllib.parse.quote(y['downloadUrl'], safe=':/%?=&'), 'size': y['size']}
                                       for y in x['releaseAssets']['nodes']]} for x in repo['releases']['nodes']]
         print('  vorab geladen: %d / %d Repos' % (min(i + 50, len(keys)), len(keys)), flush=True)
@@ -42,7 +43,7 @@ def releases(host, key):
     if host == 'github': return GHCACHE.get(key)
     if host == 'gitea': return get('https://git.silica.codes/api/v1/repos/%s/releases?limit=4' % key)
     raw = get('https://gitlab.com/api/v4/projects/%s/releases?per_page=4' % urllib.parse.quote(key, safe='')) or []
-    return [{'tag_name': r.get('tag_name'), 'prerelease': False, 'draft': False,
+    return [{'tag_name': r.get('tag_name'), 'prerelease': False, 'draft': False, 'body': r.get('description') or '',
              'assets': [{'name': l.get('name'), 'browser_download_url': l.get('url'), 'size': 0}
                         for l in (r.get('assets') or {}).get('links') or []]} for r in raw]
 def repo_of(a):
@@ -100,11 +101,11 @@ for f in FILES:
             dn = d0.rsplit('/', 1)[-1]
             data = next(((y['browser_download_url'], y.get('size', 0)) for y in r['assets'] if y['name'] == dn), None)
         print('  %-28s %-14s -> %-12s %s%s%s' % (a['name'][:28], (a.get('version') or '')[:14], nv, x['name'][:26], '  +data' if data else '', '  (aus ZIP)' if z else ''), flush=True)
-        todo.append((f, a['id'], a['name'], a.get('version'), nv, kern, oname, x['browser_download_url'], x['name'], data, z))
+        todo.append((f, a['id'], a['name'], a.get('version'), nv, kern, oname, x['browser_download_url'], x['name'], data, z, r.get('body') or ''))
 print('\n%d Aktualisierungen%s' % (len(todo), '' if WRITE else ' (Probelauf)'))
 if not WRITE: sys.exit()
 done = []
-for k, (f, i, name, ov, nv, kern, ofile, url, nfile, data, z) in enumerate(todo):
+for k, (f, i, name, ov, nv, kern, ofile, url, nfile, data, z, notes) in enumerate(todo):
     if k and len(todo) < 50: time.sleep(60)
     try: b = urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'v'}), timeout=900).read()
     except Exception as e: print('  %s: Download fehlgeschlagen, %s' % (name, type(e).__name__)); continue
@@ -115,14 +116,15 @@ for k, (f, i, name, ov, nv, kern, ofile, url, nfile, data, z) in enumerate(todo)
         tmp = os.path.join('/tmp', nfile); open(tmp, 'wb').write(b)
         url = mirror_upload(tmp)
         if not url: print('  %s: Upload fehlgeschlagen' % name); continue
+    short = changelog.shorten(notes); why = changelog.check(notes, short)
     p = os.path.join(ROOT, f); d = json.load(open(p, encoding='utf-8'))
     for a in d:
         if a['id'] == i:
-            a.update(version=nv, url=url, size=str(len(b)), hash=hashlib.md5(b).hexdigest(),
+            a.update(changelog=short, version=nv, url=url, size=str(len(b)), hash=hashlib.md5(b).hexdigest(),
                      updated=datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'))
             if data: a.update(data=data[0], data_size=str(data[1] or a.get('data_size') or '0'))
     json.dump(d, open(p, 'w', encoding='utf-8'), indent=4, ensure_ascii=False)
-    done.append('- **%s** %s -> %s  \n  `%s` -> `%s` (%.1f MB)%s' % (name, ov, nv, ofile, nfile, len(b) / 1048576.0, ', data file updated too' if data else ''))
+    done.append('- **%s** %s -> %s  \n  `%s` -> `%s` (%.1f MB)%s' % (name, ov, nv, ofile, nfile, len(b) / 1048576.0, (', data file updated too' if data else '') + ('  \n  changelog: ' + why if why else '')))
     print('  geschrieben: %s %s' % (i, nv), flush=True)
 open(os.path.join(ROOT, 'update_report.md'), 'w', encoding='utf-8').write('## Updates found\n\n' + ('\n'.join(done) if done else 'None.') + '\n')
 if os.environ.get('GITHUB_OUTPUT'):

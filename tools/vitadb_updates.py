@@ -1,5 +1,6 @@
 import datetime, hashlib, io, zipfile, json, os, re, subprocess, sys, time, urllib.parse, urllib.request
 from media import mirror_upload
+import changelog
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); WRITE = '--write' in sys.argv
 FILES = ('apps.json', 'psp_apps.json', 'preserved/plugins.json', 'preserved/tools.json')
 MIRROR = 'https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/'
@@ -48,12 +49,12 @@ for ep in ('list_hbs_by_titleid', 'list_plugins_json', 'list_psp_hbs_json', 'lis
         if not url: continue
         if not url.startswith('http'): url = 'https://www.rinnegatamante.eu/vitadb/' + url.lstrip('/')
         if a['id'] not in best or nv > vn(best[a['id']][4]):
-            best[a['id']] = (f, a['id'], a['name'], a.get('version'), 'v.' + re.sub(r'^[vV.]+', '', ver), url)
-for f, i, n, ov, nv, url in best.values(): print('  %-5s %-28s %-12s -> %s' % (i, n[:28], (ov or '')[:12], nv), flush=True)
+            best[a['id']] = (f, a['id'], a['name'], a.get('version'), 'v.' + re.sub(r'^[vV.]+', '', ver), url, v.get('changelog') or '')
+for f, i, n, ov, nv, url, notes in best.values(): print('  %-5s %-28s %-12s -> %s' % (i, n[:28], (ov or '')[:12], nv), flush=True)
 print('\n%d Updates von VitaDB%s' % (len(best), '' if WRITE else ' (Probelauf)'))
 if not WRITE: sys.exit()
 done = []
-for k, (f, i, n, ov, nv, url) in enumerate(best.values()):
+for k, (f, i, n, ov, nv, url, notes) in enumerate(best.values()):
     if k and len(best) < 50: time.sleep(60)
     try: b = urllib.request.urlopen(urllib.request.Request(urllib.parse.quote(url, safe=':/%?=&'), headers={'User-Agent': 'VitaHomebrewDB'}), timeout=900).read()
     except Exception as e: print('  %s: Download fehlgeschlagen %s' % (n, type(e).__name__)); continue
@@ -62,12 +63,13 @@ for k, (f, i, n, ov, nv, url) in enumerate(best.values()):
     murl = mirror_upload('/tmp/' + fn)
     if not murl:
         print('  %s: Upload fehlgeschlagen' % n); continue
+    short = changelog.shorten(notes); why = changelog.check(notes, short)
     p = os.path.join(ROOT, f); data = json.load(open(p, encoding='utf-8'))
     for a in data:
         if a['id'] == i:
-            a.update(version=nv, url=murl, size=str(len(b)), hash=hashlib.md5(b).hexdigest(), updated=datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'))
+            a.update(changelog=short, version=nv, url=murl, size=str(len(b)), hash=hashlib.md5(b).hexdigest(), updated=datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'))
     json.dump(data, open(p, 'w', encoding='utf-8'), indent=4, ensure_ascii=False)
-    done.append('- **%s** %s -> %s  \n  from VitaDB, mirrored as `%s` (%.1f MB)' % (n, ov, nv, fn, len(b) / 1048576.0))
+    done.append('- **%s** %s -> %s  \n  from VitaDB, mirrored as `%s` (%.1f MB)%s' % (n, ov, nv, fn, len(b) / 1048576.0, '  \n  changelog: ' + why if why else ''))
     print('  geschrieben: %s %s' % (i, nv), flush=True)
 rp = os.path.join(ROOT, 'update_report.md')
 old = open(rp, encoding='utf-8').read() if os.path.exists(rp) else '## Updates found\n\nNone.\n'
