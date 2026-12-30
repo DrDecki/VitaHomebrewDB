@@ -1,46 +1,34 @@
 [
  {
   "db": "apps.json",
-  "id": "5634",
-  "name": "Super Mario 63 Vita",
+  "id": "5818",
+  "name": "Animal Crossing: New Leaf Vita",
   "shots": [
    {
-    "url": "https://raw.githubusercontent.com/DrDecki/VitaHomebrewDB/hunt/hunt/local/sm63_1.png",
-    "sha": "faa19bf8901c4cff61c438119ad30e3ef21f1bddc99145bae5a4431e6fb7470d",
-    "size": [
-     960,
-     544
-    ],
+    "url": "https://raw.githubusercontent.com/DrDecki/VitaHomebrewDB/hunt/hunt/local/acnl1.png",
+    "sha": "99371d66ebba52d5070e6bfb28579588306d5096664e9d83477024b38d15b11d",
+    "size": 664271,
     "fmt": "PNG",
     "exact": true
    },
    {
-    "url": "https://raw.githubusercontent.com/DrDecki/VitaHomebrewDB/hunt/hunt/local/sm63_2.png",
-    "sha": "128a090726eed2c832d352727bb3a2bce61908d2055f076cfc5d8d7b5c7e55ec",
-    "size": [
-     960,
-     544
-    ],
+    "url": "https://raw.githubusercontent.com/DrDecki/VitaHomebrewDB/hunt/hunt/local/acnl2.png",
+    "sha": "fb79975b6b1d3dbd68997f44bfdd70262806f40c6bea222f128d7cc9584a00eb",
+    "size": 825651,
     "fmt": "PNG",
     "exact": true
    },
    {
-    "url": "https://raw.githubusercontent.com/DrDecki/VitaHomebrewDB/hunt/hunt/local/sm63_3.png",
-    "sha": "189c8e82fe01a34cca318dc22da4e6a110192162108df19c730899fcefa62055",
-    "size": [
-     960,
-     544
-    ],
+    "url": "https://raw.githubusercontent.com/DrDecki/VitaHomebrewDB/hunt/hunt/local/acnl3.png",
+    "sha": "213ce2ec776bcc9af96841f66e13e022af33d01c427752ce66dfe09deed8f97d",
+    "size": 690726,
     "fmt": "PNG",
     "exact": true
    },
    {
-    "url": "https://raw.githubusercontent.com/DrDecki/VitaHomebrewDB/hunt/hunt/local/sm63_4.png",
-    "sha": "1e2af37e947c64e6eabc14380179ec3743fca6c12a645c87d6cff63bbab8dd38",
-    "size": [
-     960,
-     544
-    ],
+    "url": "https://raw.githubusercontent.com/DrDecki/VitaHomebrewDB/hunt/hunt/local/acnl4.png",
+    "sha": "59a469af4280c7ef869c959f141ddf8cc595b6408ccd4c4a771fa09a67b748e8",
+    "size": 693484,
     "fmt": "PNG",
     "exact": true
    }
