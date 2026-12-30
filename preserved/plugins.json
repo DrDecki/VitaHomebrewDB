@@ -4664,7 +4664,7 @@
     },
     {
         "name": "CapUnlocker",
-        "version": "v.1.4",
+        "version": "v.1.5",
         "author": "GrapheneCt",
         "description": "Removes capture restrictions for screenshots and video.",
         "id": "5011",
@@ -4676,17 +4676,17 @@
         "source": "https://github.com/GrapheneCt/CapUnlocker",
         "release_page": "https://github.com/GrapheneCt/CapUnlocker/releases",
         "trailer": "",
-        "size": "5256",
+        "size": "7370",
         "data_size": "0",
-        "hash": "52e3437b196b28b069eacea9df4357c3",
+        "hash": "4e096cfd6883d370fe2fb7ed573718b7",
         "hash2": "",
-        "changelog": "- Fixed threading hooks issues",
+        "changelog": "- Added DMR and GPU limit removal",
         "requirements": "",
         "trophies": "0",
         "tags": "",
-        "url": "https://github.com/GrapheneCt/CapUnlocker/releases/download/v1.4/CapUnlocker.skprx",
+        "url": "https://github.com/GrapheneCt/CapUnlocker/releases/download/v1.5/CapUnlocker.skprx",
         "added": "2026-11-24T00:06:44Z",
-        "updated": "2026-11-24T00:06:44Z"
+        "updated": "2026-12-30T12:22:59Z"
     },
     {
         "name": "BetterTrackPlug",
@@ -4975,7 +4975,7 @@
     },
     {
         "name": "VVNZRunner",
-        "version": "v.3",
+        "version": "v.3.1",
         "author": "GrapheneCt",
         "description": "Kernel plugin with an API to run Toshiba MeP code on Venezia. For developers.",
         "id": "5179",
@@ -4987,17 +4987,17 @@
         "source": "https://github.com/GrapheneCt/VVNZRunner",
         "release_page": "https://github.com/GrapheneCt/VVNZRunner/releases",
         "trailer": "",
-        "size": "13838",
+        "size": "13865",
         "data_size": "0",
-        "hash": "7f9a786062506585830f4215fe1b661e",
+        "hash": "14d795c0d60f6d8f17080dbfab48f8d7",
         "hash2": "",
-        "changelog": "- V3 is a major rework of the whole plugin",
+        "changelog": "- Fixed potential stack overflow\n- Added additional memory mapping checks",
         "requirements": "",
         "trophies": "0",
         "tags": "",
-        "url": "https://github.com/GrapheneCt/VVNZRunner/releases/download/v3/VVNZRunner.skprx",
+        "url": "https://github.com/GrapheneCt/VVNZRunner/releases/download/v3.1/VVNZRunner.skprx",
         "added": "2026-12-10T23:13:09Z",
-        "updated": "2026-12-10T23:13:09Z"
+        "updated": "2026-12-30T12:23:59Z"
     },
     {
         "name": "VitaWarm",

@@ -1588,7 +1588,7 @@
     },
     {
         "name": "EBOOT Studio",
-        "version": "v.1.2",
+        "version": "v.1.3",
         "author": "beckerd",
         "description": "Edits PSP game artwork and converts PS1 discs on macOS.",
         "id": "5585",
@@ -1600,17 +1600,17 @@
         "source": "https://github.com/beckerd/EBOOT-Studio",
         "release_page": "https://github.com/beckerd/EBOOT-Studio/releases",
         "trailer": "",
-        "size": "2771424",
+        "size": "2778402",
         "data_size": "",
-        "hash": "24cd42f31b3fff3482a0139d4e4026c5",
+        "hash": "00e5d9a03152c691b753df4266edcbbd",
         "hash2": "",
-        "changelog": "- New timeline for animated icons and menu music\n- Clips can be trimmed to up to 15 seconds\n- Black bars can be cropped out\n- Imported clips can be edited again",
+        "changelog": "- Windows support. Edit game titles, artwork, animated icons, and menu music, or convert up to five PS1 discs into one EBOOT.PBP\n- One portable Windows EXE. The runtime and media tools are included\n- File checks on both platforms",
         "requirements": "",
         "trophies": "",
         "tags": "",
-        "url": "https://github.com/beckerd/EBOOT-Studio/releases/download/v1.2/EBOOT-Studio-1.2.zip",
+        "url": "https://github.com/beckerd/EBOOT-Studio/releases/download/v1.3/EBOOT-Studio-1.3-macOS.zip",
         "added": "2026-12-22T14:43:30Z",
-        "updated": "2026-12-22T14:43:30Z"
+        "updated": "2026-12-30T12:25:00Z"
     },
     {
         "name": "PSP Video Prep",
