@@ -9,7 +9,11 @@ AWAY = re.compile(r"install|require|credit|thank|known|download|usage|how to|con
 SURE = re.compile(r"what'?s new|change|fix", re.I)
 KNOWN = re.compile(r'known|conocid|conhecid', re.I)
 SKIP = re.compile(r"full changelog|sha-?256|\bmd5\b|\b[0-9a-f]{32,}\b|^https?://\S+$|^discord\b|install (the|this|with)|installed? .{0,30}vitashell|copy .{0,60}ux0|\.vpk`?$|generated with|co-authored|made their first contribution|^download|you (must|need) (own|provide|to own)|no (rom|game (data|files|assets))|bring your own|\bdonat|ko-fi|patreon|ShaRKF00D|title id|powershell|open in terminal|^unofficial|version code|^(bump(ed)?|release|merge|chore|ci|docs|test)\b", re.I)
-OTHER = re.compile(r'[^\x00-\u024f\u2010-\u2027\u20ac\u2190-\u21ff\u2122\u25a0-\u25ff]|[ñãõ¿¡]|\b(los|las|para|del|uma|não|foi|une|les|dans|wurde|della|sono)\b', re.I)
+WORDS = set('el la los las en con por para del de se y un una al su tu ya como que cada más está son sin uma não foi dos das em com os ao seu você il lo gli nel nell di per ora sono della alla come era sotto le les des du et est pour avec dans une sur der das und ist mit für wurde nicht je jsou se na pro ve si'.split())
+def foreign(s):
+    ws = re.findall(r"[^\W\d_]+", s.lower())
+    letters = [c for c in s if c.isalpha()]; odd = sum(ord(c) > 127 for c in letters)
+    return odd > max(2, len(letters) * 0.04) or sum(w in WORDS for w in ws) >= max(2, len(ws) * 0.18)
 
 def clean(s):
     s = html.unescape(s)
@@ -64,11 +68,13 @@ def shorten(text):
             s = line(s)
             if SURE.search(head) and re.search(r'\bfix', head, re.I) and not re.search(r"\b(fix|new|add|now|no|correct|improv|again|chang|remov|faster|less|better|as soon)", head.replace('fix', '').replace('Fix', '') + ' ' + s, re.I) and not s.startswith('Fixed'): s = 'Fixed: ' + s
             if len(s) > 3 and s not in out: out.append(s)
+    english = [s for s in out if not foreign(s)]     # notes in two languages: keep the English half
+    if len(english) * 3 >= len(out): out = english
     return '\n'.join('- ' + s for s in out[:MAX])
 
 def check(text, short):
     """Why somebody should read this one again, or an empty string."""
     if not short: return 'no usable release notes'
-    if OTHER.search(short): return 'not in English'
+    if any(foreign(l) for l in short.split('\n')): return 'not in English'
     if len(text) > 1500: return 'shortened from a long text'
     return ''
