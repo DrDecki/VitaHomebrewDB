@@ -78,3 +78,8 @@ def check(text, short):
     if any(foreign(l) for l in short.split('\n')): return 'not in English'
     if len(text) > 1500: return 'shortened from a long text'
     return ''
+
+def original(text):
+    """The notes word for word, only without the Markdown for links and code."""
+    text = re.sub(r'\[([^\]]+)\]\([^)]*\)', r'\1', text.replace('\r', ''))
+    return text.replace('`', '').strip()

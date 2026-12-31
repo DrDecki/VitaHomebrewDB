@@ -117,6 +117,7 @@ for k, (f, i, name, ov, nv, kern, ofile, url, nfile, data, z, notes) in enumerat
         url = mirror_upload(tmp)
         if not url: print('  %s: Upload fehlgeschlagen' % name); continue
     short = changelog.shorten(notes); why = changelog.check(notes, short)
+    if '/drdecki/' in url.lower() and '/vitahomebrewdb/' not in url.lower(): short = changelog.original(notes); why = '' if short else 'no usable release notes'
     p = os.path.join(ROOT, f); d = json.load(open(p, encoding='utf-8'))
     for a in d:
         if a['id'] == i:

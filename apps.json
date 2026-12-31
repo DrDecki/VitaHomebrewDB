@@ -500,7 +500,7 @@
         "data_size": "0",
         "hash": "53fad43b80e91dcf67358ddb304a5aea",
         "hash2": "",
-        "changelog": "- Fixed the money display showing a wrong negative amount\n- Fixed long waits in a few places\n- Less stutter outdoors\n- No info text at startup any more",
+        "changelog": "- Fixed the Bell counter showing a wrong negative amount.\n- Fixed the regular stutters outdoors. A very short hitch can still happen now and then.\n- The game now starts without showing startup text.",
         "requirements": "- kubridge.skprx v0.3+ in ur0:tai\n- Game Data Files: Nintendo 3DS (European version), converted with the PC tool, in ux0:data/acnl",
         "trophies": "0",
         "tags": "",
