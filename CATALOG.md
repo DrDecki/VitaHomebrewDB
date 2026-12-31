@@ -79,7 +79,7 @@ Every entry, with the download it currently points at. The ones added since
 | Angry Birds Space | LeZergan | v.1.0.0 | 2.3 MB | [download](https://github.com/LeZergan/abspace-vita/releases/download/v1.0.0/angry_birds_space_vita.vpk) | [github](https://github.com/LeZergan/abspace-vita) |
 | Anikio | basitalitech | v.1.0.0 | 12.8 MB | [download](https://github.com/basitalitech/anikio/releases/download/v1.0.0/Anikio-1.0.0.vpk) | [github](https://github.com/basitalitech/anikio) |
 | Animal Crossing Vita | Brendonm17 | v.0.5.0 | 6.7 MB | [download](https://github.com/Brendonm17/ACGC-Vita-Port/releases/download/v0.5.0/ac_vita_mp.vpk) | [github](https://github.com/Brendonm17/ACGC-Vita-Port) |
-| Animal Crossing: New Leaf Vita | DrDecki | v.1.0 | 3.9 MB | [download](https://github.com/DrDecki/acnl-vita/releases/download/1.0/acnl.vpk) | [github](https://github.com/DrDecki/acnl-vita) |
+| Animal Crossing: New Leaf Vita | DrDecki | v.1.0.1 | 4.0 MB | [download](https://github.com/DrDecki/acnl-vita/releases/download/1.0.1/acnl.vpk) | [github](https://github.com/DrDecki/acnl-vita) |
 | Animal Crossing: Wild World | ayarmz | v.0.91 | 3.9 MB | [download](https://github.com/ayarmz/acww-Vita/releases/download/v0.91/acww_vita.vpk) | [github](https://github.com/ayarmz/acww-Vita) |
 | Animal Vitas | Spartanfox | v.2.0 | 53.6 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/1130-AnimalVitas.vpk) | [archive.org](https://web.archive.org/web/20251115030734/https://fuhen.homebrew-contest.com/submissions/40/) |
 | ANIMANCER | VSM GAMMER | v.1.0 | 38.5 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/1081-ANIMANCER.vpk) | — |

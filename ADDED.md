@@ -46,7 +46,7 @@ what it was on the day the service went down.
 | Angry Birds Go! | Masturbeto | v.1.2 | 3.3 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/5415-angry-birds-go-1.2.vpk) | [github](https://github.com/Masturbeto/Angry-Birds-Go-Psvita) |
 | Angry Birds Space | LeZergan | v.1.0.0 | 2.3 MB | [download](https://github.com/LeZergan/abspace-vita/releases/download/v1.0.0/angry_birds_space_vita.vpk) | [github](https://github.com/LeZergan/abspace-vita) |
 | Anikio | basitalitech | v.1.0.0 | 12.8 MB | [download](https://github.com/basitalitech/anikio/releases/download/v1.0.0/Anikio-1.0.0.vpk) | [github](https://github.com/basitalitech/anikio) |
-| Animal Crossing: New Leaf Vita | DrDecki | v.1.0 | 3.9 MB | [download](https://github.com/DrDecki/acnl-vita/releases/download/1.0/acnl.vpk) | [github](https://github.com/DrDecki/acnl-vita) |
+| Animal Crossing: New Leaf Vita | DrDecki | v.1.0.1 | 4.0 MB | [download](https://github.com/DrDecki/acnl-vita/releases/download/1.0.1/acnl.vpk) | [github](https://github.com/DrDecki/acnl-vita) |
 | Animal Crossing: Wild World | ayarmz | v.0.91 | 3.9 MB | [download](https://github.com/ayarmz/acww-Vita/releases/download/v0.91/acww_vita.vpk) | [github](https://github.com/ayarmz/acww-Vita) |
 | Aniread | sadports102 | v.0.1.0 | 3.4 MB | [download](https://github.com/sadports102/anirread-vita/releases/download/V0.1.0/aniread.vpk) | [github](https://github.com/sadports102/anirread-vita) |
 | Aniwatch | sadports102 | v.0.2.0 | 20.6 MB | [download](https://github.com/sadports102/aniwatch-vita/releases/download/V0.2.0/Aniwatch-0.2.0.vpk) | [github](https://github.com/sadports102/aniwatch-vita) |
