@@ -6240,9 +6240,9 @@
         "source": "https://github.com/drugpilled/VitaWoW",
         "release_page": "https://github.com/drugpilled/VitaWoW/releases",
         "trailer": "",
-        "size": "26086113",
+        "size": "25935582",
         "data_size": "0",
-        "hash": "e2abd9b7521a56b569e904daad008c37",
+        "hash": "ca806bd2f297a402cce2aa1b1d10ef5b",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "- Game Data Files: PC",
@@ -6252,7 +6252,7 @@
         "url": "https://github.com/drugpilled/VitaWoW/releases/download/nightly/VitaWoW.vpk",
         "data": "",
         "added": "2026-12-23T14:33:07Z",
-        "updated": "2026-12-31T06:58:14Z"
+        "updated": "2026-12-31T17:24:55Z"
     },
     {
         "name": "Pizza Frenzy",
@@ -6710,7 +6710,7 @@
     {
         "name": "VegPlayer",
         "icon": "dfa46e5dc65c7393c6c96da122997fc7fe8eaee3d941a10f5e9622b37b39c962.png",
-        "version": "Nightly 2026-12-29",
+        "version": "Nightly 2026-12-31",
         "author": "HarommelRabbid",
         "type": "4",
         "description": "Plays VEGAS Pro project files in real time.",
@@ -6724,9 +6724,9 @@
         "source": "https://github.com/HarommelRabbid/VegPlayer",
         "release_page": "https://github.com/HarommelRabbid/VegPlayer/releases",
         "trailer": "",
-        "size": "1457534",
+        "size": "1587314",
         "data_size": "0",
-        "hash": "f0fa624516a5ef86d75f47b8b13d6c43",
+        "hash": "8e3c7d1d7bd0874a133715d765bd0111",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "- libshacccg.suprx",
@@ -6736,7 +6736,7 @@
         "url": "https://github.com/HarommelRabbid/VegPlayer/releases/download/latest/VegPlayer.vpk",
         "data": "",
         "added": "2026-12-22T15:43:18Z",
-        "updated": "2026-12-29T23:49:43Z"
+        "updated": "2026-12-31T17:25:55Z"
     },
     {
         "name": "Eternal Siege",
@@ -20646,7 +20646,7 @@
     {
         "name": "Jazz² Resurrection",
         "icon": "16ecdd2ef720a20c311dc809707dc1e7a655015fbb825e9c283ba514c3ddcc56.png",
-        "version": "Nightly 2026-12-30 (9e9bb55)",
+        "version": "Nightly 2026-12-31 (3b7b450)",
         "author": "deathkiller",
         "type": "2",
         "description": "Open-source reimplementation of Jazz Jackrabbit 2 for PSVITA.",
@@ -20660,9 +20660,9 @@
         "source": "https://github.com/deathkiller/jazz2-native",
         "release_page": "https://github.com/deathkiller/jazz2-native/actions",
         "trailer": "",
-        "size": "10435892",
+        "size": "10883540",
         "data_size": "0",
-        "hash": "c1c853b8b74847603b1a92757fb2b5c8",
+        "hash": "edcfac177290ebb50b67346a4503a950",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "- Game Data Files: your own copy of Jazz Jackrabbit 2",
@@ -20672,7 +20672,7 @@
         "url": "https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/jazz2-resurrection.vpk",
         "data": "",
         "added": "2026-11-21T23:01:09Z",
-        "updated": "2026-12-30T06:58:02Z"
+        "updated": "2026-12-31T17:27:01Z"
     },
     {
         "name": "Engram Installer",
