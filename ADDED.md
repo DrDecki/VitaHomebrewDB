@@ -1366,7 +1366,7 @@ what it was on the day the service went down.
 | Area 32 | Green Fort | v.1.0 | 1.0 MB | [download](https://archive.org/download/area-32/Area32.zip) | [archive.org](https://archive.org/details/area-32) |
 | Arithmétik | JiiCeii | v.1.0 | 0.9 MB | [download](https://archive.org/download/arithmetique-jii-ceii.-7z/Arithm%C3%A9tique_JiiCeii.zip) | [archive.org](https://archive.org/details/arithmetique-jii-ceii.-7z) |
 | ARK-4 | PSP-Archive | v.42069r206 | 38.3 MB | [download](https://github.com/PSP-Archive/ARK-4/releases/download/v42069r206/ARK4.zip) | [github](https://github.com/PSP-Archive/ARK-4) |
-| ARK-5 | PSP-Arkfive | Nightly 2026-12-25 | 0.3 MB | [download](https://github.com/PSP-Arkfive/ARK-5/releases/download/latest/ARK-5.zip) | [github](https://github.com/PSP-Arkfive/ARK-5) |
+| ARK-5 | PSP-Arkfive | Nightly 2026-12-31 | 0.3 MB | [download](https://github.com/PSP-Arkfive/ARK-5/releases/download/latest/ARK-5.zip) | [github](https://github.com/PSP-Arkfive/ARK-5) |
 | Arkanoid | Qubitz | v.1.0 | 3.4 MB | [download](https://archive.org/download/arkanoid.-7z/Arkanoid.zip) | [archive.org](https://archive.org/details/arkanoid.-7z) |
 | ArkanoidUJI | saulotmalo | v.1.0 | 2.1 MB | [download](https://archive.org/download/arkanoid-uji.-7z/ArkanoidUJI.zip) | [archive.org](https://archive.org/details/arkanoid-uji.-7z) |
 | Arrow | Alexandre Rimbot (Kinow) | v.1.0 | 1.5 MB | [download](https://archive.org/download/arrow.-7z/Arrow.zip) | [archive.org](https://archive.org/details/arrow.-7z) |
@@ -2473,7 +2473,7 @@ what it was on the day the service went down.
 | Magic: The Life Counter | Dragula96, stifpsp | v.1.0 | 1.6 MB | [download](https://archive.org/download/magic-lc.-7z/MagicLC.zip) | [archive.org](https://archive.org/details/magic-lc.-7z) |
 | MagicGate Patch | thesymbol | v.0.0.1 | 0.0 MB | [download](https://github.com/thesymbol/magicgate-patch/releases/download/0.0.1/magicgate-patch.prx) | [github](https://github.com/thesymbol/magicgate-patch) |
 | Magnifier | Jeremy Fitzhardinge | v.1.0 | 0.1 MB | [download](https://archive.org/download/copytex.7z/copytex.zip) | [archive.org](https://archive.org/details/copytex.7z) |
-| Majora's Mask PSP | z2442 | Nightly 2026-12-30 | 3.2 MB | [download](https://github.com/z2442/mm-PSP/releases/download/latest/mm-psp-n64-us.zip) | [github](https://github.com/z2442/mm-PSP) |
+| Majora's Mask PSP | z2442 | Nightly 2026-12-31 | 3.2 MB | [download](https://github.com/z2442/mm-PSP/releases/download/latest/mm-psp-n64-us.zip) | [github](https://github.com/z2442/mm-PSP) |
 | Making a Legend | andyauff | v.1.0 | 1.6 MB | [download](https://archive.org/download/making-a-legend-alpha.-7z/Making_a_Legend_Alpha.zip) | [archive.org](https://archive.org/details/making-a-legend-alpha.-7z) |
 | MAME4ALL for PSP [Japanese] | mameforpsp (681氏) | v.1.0 | 2.7 MB | [download](https://archive.org/download/mame-4-all-v-4.9r-2-jp.-7z/mameforpsp_jp.zip) | [archive.org](https://archive.org/details/mame-4-all-v-4.9r-2-jp.-7z) |
 | MAME4ALL-PSP | Kech | v.1.0 | 2.7 MB | [download](https://archive.org/download/mame-4-allpsp.-7z/MAME4ALLPSP.zip) | [archive.org](https://archive.org/details/mame-4-allpsp.-7z) |
@@ -4379,7 +4379,7 @@ what it was on the day the service went down.
 | Vita Save Decryptor | Johnzx07 | v.0.3.1 | 52.1 MB | [download](https://github.com/Johnzx07/vita-save-decryptor/releases/download/v0.3.1-native/VitaSaveDecryptor.exe) | [github](https://github.com/Johnzx07/vita-save-decryptor) |
 | Vita Screen | marcellomassardo-collab | v.2.0 | 1.7 MB | [download](https://github.com/marcellomassardo-collab/vita-pc/releases/download/v2.0/vita-pc-windows.zip) | [github](https://github.com/marcellomassardo-collab/vita-pc) |
 | vita2ctf | rodrigorod | v.0.2.1 | 2.0 MB | [download](https://github.com/rodrigorod/vita2ctf/releases/download/v0.2.1/vita2ctf-v0.2.1-windows-amd64.zip) | [github](https://github.com/rodrigorod/vita2ctf) |
-| Vita3K | Vita3K | Nightly 2026-12-30 | 36.7 MB | [download](https://github.com/Vita3K/Vita3K/releases/download/continuous/windows-latest.zip) | [github](https://github.com/Vita3K/Vita3K) |
+| Vita3K | Vita3K | Nightly 2026-12-31 | 36.7 MB | [download](https://github.com/Vita3K/Vita3K/releases/download/continuous/windows-latest.zip) | [github](https://github.com/Vita3K/Vita3K) |
 | VitaSync | jotadev27 | v.3.0 | 17.4 MB | [download](https://github.com/jotadev27/VitaSync/releases/download/v3.0/VitaSync-Setup.exe) | [github](https://github.com/jotadev27/VitaSync) |
 | VitaTheme | jotadev27 | v.1.2.0 | 96.8 MB | [download](https://github.com/jotadev27/VitaTheme/releases/download/v1.2.0/VitaTheme-1.2.0-Windows-x64-Portable.exe) | [github](https://github.com/jotadev27/VitaTheme) |
 | VitaTheme Architect | Slyfalco | v.4.1 | 23.3 MB | [download](https://github.com/Slyfalco/Vita-Theme-Architect/releases/download/v4.1/vitaThemeArchitect-windows-x64-standard.zip) | [github](https://github.com/Slyfalco/Vita-Theme-Architect) |

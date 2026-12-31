@@ -2312,7 +2312,7 @@
     {
         "name": "ARK-5",
         "icon": "69c8d9a67034bd7c494bf68a82d26dfe065782e0ec9b12dced99e314cd62d851.png",
-        "version": "Nightly 2026-12-25",
+        "version": "Nightly 2026-12-31",
         "author": "PSP-Arkfive",
         "type": "4",
         "description": "Custom firmware for PSP and the PSVita ePSP.",
@@ -2326,9 +2326,9 @@
         "source": "https://github.com/PSP-Arkfive/ARK-5",
         "release_page": "https://github.com/PSP-Arkfive/ARK-5/releases",
         "trailer": "",
-        "size": "355609",
+        "size": "354206",
         "data_size": "0",
-        "hash": "0c46a0aeab8c016201f6e51c36c44143",
+        "hash": "3699292c9cdcad61a59e2037ede122dd",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "",
@@ -2337,7 +2337,7 @@
         "url": "https://github.com/PSP-Arkfive/ARK-5/releases/download/latest/ARK-5.zip",
         "data": "",
         "added": "2026-11-24T20:26:11Z",
-        "updated": "2026-12-25T18:54:25Z"
+        "updated": "2026-12-31T06:59:14Z"
     },
     {
         "name": "BetterBright",
@@ -3122,7 +3122,7 @@
     {
         "name": "Majora's Mask PSP",
         "icon": "69c8d9a67034bd7c494bf68a82d26dfe065782e0ec9b12dced99e314cd62d851.png",
-        "version": "Nightly 2026-12-30",
+        "version": "Nightly 2026-12-31",
         "author": "z2442",
         "type": "2",
         "description": "Port of the Majora's Mask decompilation for PSP.",
@@ -3136,9 +3136,9 @@
         "source": "https://github.com/z2442/mm-PSP",
         "release_page": "https://github.com/z2442/mm-PSP/releases",
         "trailer": "",
-        "size": "3350232",
+        "size": "3342470",
         "data_size": "0",
-        "hash": "4ec6d3e0f00848af6dc6f1a12178f2ae",
+        "hash": "496188ec9b2fc47cb1ea16e456b82b36",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "- Game Data Files: your own Majora's Mask US ROM",
@@ -3147,7 +3147,7 @@
         "url": "https://github.com/z2442/mm-PSP/releases/download/latest/mm-psp-n64-us.zip",
         "data": "",
         "added": "2026-11-24T20:25:28Z",
-        "updated": "2026-12-30T06:56:42Z"
+        "updated": "2026-12-31T07:00:14Z"
     },
     {
         "name": "BloodPSP",
