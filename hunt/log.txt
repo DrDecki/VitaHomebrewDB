@@ -1,5 +1,7 @@
-2073 repositories
+2091 repositories
 missing CoolPain6315/SA2BDE
+missing ArchUserDesu/vita-stream-browser
+missing ArchUserDesu/ZeroVita
 missing proper-ports/morrowind-vita
 missing KP77C/StarCraft-Vita
 missing irxd/guitar-hero-vita
@@ -33,4 +35,4 @@ missing 00KAM1/psp-ark-plugins
 missing Voxel9/Vita-SysDualTouch
 missing Princess-of-Sleeping/sceShutterSoundPlayDisable
 missing Princess-of-Sleeping/SceKernelModuleDumper
-2039 done
+2055 done
