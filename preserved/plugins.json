@@ -5518,5 +5518,31 @@
         "url": "https://github.com/FlyingFoxEnt/retail_razorconnect/releases/download/release/retail_razorconnect.zip",
         "added": "2026-12-22T15:43:20Z",
         "updated": "2026-12-22T15:43:20Z"
+    },
+    {
+        "name": "MagentaCharge",
+        "version": "v.1.0",
+        "author": "DrDecki",
+        "description": "Turns the PS button magenta while a PS Vita 1000 is charging.",
+        "id": "5836",
+        "date": "2026-12-31",
+        "screenshots": "",
+        "long_description": "A kernel plugin that turns the PS button magenta while your PS Vita 1000 is on and charging. It turns on the orange LED next to the blue one, and the two mix to magenta. Unplugged, the button stays blue. Copy it to ur0:tai and add it under *KERNEL in config.txt. It does nothing on the PS Vita 2000 and PS TV. Don't use it together with noled.",
+        "downloads": "0",
+        "status": "0",
+        "source": "https://github.com/DrDecki/MagentaCharge",
+        "release_page": "https://github.com/DrDecki/MagentaCharge/releases",
+        "trailer": "",
+        "size": "4920",
+        "data_size": "0",
+        "hash": "9600f9480e7e8f008d41c8490163fc9f",
+        "hash2": "",
+        "changelog": "- First Release",
+        "requirements": "",
+        "trophies": "0",
+        "tags": "",
+        "url": "https://github.com/DrDecki/MagentaCharge/releases/download/1.0/magentacharge.skprx",
+        "requirements_checked": "1",
+        "added": "2026-12-31T01:12:33Z"
     }
 ]

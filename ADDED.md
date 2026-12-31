@@ -1110,7 +1110,7 @@ what it was on the day the service went down.
 | 云音 | ATSPwang618 & Sprite Lisen | v.1.10 | 19.1 MB | [download](https://github.com/ATSPwang618/YUNYIN/releases/download/v1.10/yunyin-main.vpk) | [github](https://github.com/ATSPwang618/YUNYIN) |
 | TrophyDumper | LiEnby | v.1.1 | 0.1 MB | [download](https://git.silica.codes/Li/trophydumper/releases/download/v1.1/TrophyDumper.vpk) | [git.silica.codes](https://git.silica.codes/Li/trophydumper) |
 
-## Plugins (94)
+## Plugins (95)
 
 | Name | Author | Version | Size | Download | Links |
 | --- | --- | --- | ---: | --- | --- |
@@ -1145,6 +1145,7 @@ what it was on the day the service went down.
 | LiveArea Search | devnoname120 | v.1.0.4 | 0.0 MB | [download](https://github.com/devnoname120/livearea-search/releases/download/v1.0.4/livearea-search-v1.0.4.zip) | [github](https://github.com/devnoname120/livearea-search) |
 | LOLIcon | dots-tb | v.1.0.1.1 | 0.0 MB | [download](https://github.com/dots-tb/LOLIcon/releases/download/1.0.1.1/LOLIcon.skprx) | [github](https://github.com/dots-tb/LOLIcon) |
 | LowMemMode | GrapheneCt | v.1.2 | 0.0 MB | [download](https://github.com/GrapheneCt/LowMemMode/releases/download/v1.2/LowMemMode.suprx) | [github](https://github.com/GrapheneCt/LowMemMode) |
+| MagentaCharge | DrDecki | v.1.0 | 0.0 MB | [download](https://github.com/DrDecki/MagentaCharge/releases/download/1.0/magentacharge.skprx) | [github](https://github.com/DrDecki/MagentaCharge) |
 | noavls | LiEnby | v.0.1 | 0.0 MB | [download](https://git.silica.codes/Li/noavls/releases/download/v0.1/noavls.skprx) | [git.silica.codes](https://git.silica.codes/Li/noavls) |
 | NoPspEmuDrm | LiEnby | v.1.06 | 0.0 MB | [download](https://github.com/LiEnby/NoPspEmuDrm/releases/download/v1.06/NoPspEmuDrm_kern.skprx) | [github](https://github.com/LiEnby/NoPspEmuDrm) |
 | novsync | junminlee2004 | v.1.0 | 0.0 MB | [download](https://github.com/junminlee2004/novsync/releases/download/v1.0/novsync.suprx) | [github](https://github.com/junminlee2004/novsync) |
@@ -4383,4 +4384,4 @@ what it was on the day the service went down.
 | VitaTheme | jotadev27 | v.1.2.0 | 96.8 MB | [download](https://github.com/jotadev27/VitaTheme/releases/download/v1.2.0/VitaTheme-1.2.0-Windows-x64-Portable.exe) | [github](https://github.com/jotadev27/VitaTheme) |
 | VitaTheme Architect | Slyfalco | v.4.1 | 23.3 MB | [download](https://github.com/Slyfalco/Vita-Theme-Architect/releases/download/v4.1/vitaThemeArchitect-windows-x64-standard.zip) | [github](https://github.com/Slyfalco/Vita-Theme-Architect) |
 
-4359 entries, 34.0 GB in total.
+4360 entries, 34.0 GB in total.

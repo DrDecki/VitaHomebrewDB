@@ -2122,7 +2122,7 @@ Every entry, with the download it currently points at. The ones added since
 | 云音 | ATSPwang618 & Sprite Lisen | v.1.10 | 19.1 MB | [download](https://github.com/ATSPwang618/YUNYIN/releases/download/v1.10/yunyin-main.vpk) | [github](https://github.com/ATSPwang618/YUNYIN) |
 | TrophyDumper | LiEnby | v.1.1 | 0.1 MB | [download](https://git.silica.codes/Li/trophydumper/releases/download/v1.1/TrophyDumper.vpk) | [git.silica.codes](https://git.silica.codes/Li/trophydumper) |
 
-## Plugins (217)
+## Plugins (218)
 
 | Name | Author | Version | Size | Download | Links |
 | --- | --- | --- | ---: | --- | --- |
@@ -2197,6 +2197,7 @@ Every entry, with the download it currently points at. The ones added since
 | LOLIcon | dots-tb | v.1.0.1.1 | 0.0 MB | [download](https://github.com/dots-tb/LOLIcon/releases/download/1.0.1.1/LOLIcon.skprx) | [github](https://github.com/dots-tb/LOLIcon) |
 | LowMemMode | GrapheneCt | v.1.2 | 0.0 MB | [download](https://github.com/GrapheneCt/LowMemMode/releases/download/v1.2/LowMemMode.suprx) | [github](https://github.com/GrapheneCt/LowMemMode) |
 | Mac Address Spoofer | Princess-of-Sleeping | v.1.0 | 0.0 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/656-macaddressspoofervita.7z) | [kyuhen.customprotocol.com](https://kyuhen.customprotocol.com/en/submissions/mac_address_spoofer/) |
+| MagentaCharge | DrDecki | v.1.0 | 0.0 MB | [download](https://github.com/DrDecki/MagentaCharge/releases/download/1.0/magentacharge.skprx) | [github](https://github.com/DrDecki/MagentaCharge) |
 | mikuar | Avellea | v.1.1 | 0.0 MB | [download](https://github.com/Avellea/mikuar/releases/download/1.1/mikuar.suprx) | [github](https://github.com/Avellea/mikuar) |
 | MiniVitaTV | TheOfficialFloW | beta 4 | 0.0 MB | [download](https://github.com/TheOfficialFloW/MiniVitaTV/releases/download/v0.5/ds3.skprx) | [github](https://github.com/TheOfficialFloW/MiniVitaTV) |
 | MK9HookVita | ermaccer | v.0.1 | 0.0 MB | [download](https://github.com/ermaccer/MK9HookVita/releases/download/0.1/mk9hook_vita.suprx) | [github](https://github.com/ermaccer/MK9HookVita) |
@@ -5671,4 +5672,4 @@ Every entry, with the download it currently points at. The ones added since
 | VitaTheme | jotadev27 | v.1.2.0 | 96.8 MB | [download](https://github.com/jotadev27/VitaTheme/releases/download/v1.2.0/VitaTheme-1.2.0-Windows-x64-Portable.exe) | [github](https://github.com/jotadev27/VitaTheme) |
 | VitaTheme Architect | Slyfalco | v.4.1 | 23.3 MB | [download](https://github.com/Slyfalco/Vita-Theme-Architect/releases/download/v4.1/vitaThemeArchitect-windows-x64-standard.zip) | [github](https://github.com/Slyfalco/Vita-Theme-Architect) |
 
-5648 entries, 63.7 GB in total.
+5649 entries, 63.7 GB in total.
