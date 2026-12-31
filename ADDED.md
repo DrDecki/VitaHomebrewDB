@@ -40,7 +40,7 @@ what it was on the day the service went down.
 | Ambidextro (Rocroverss) | Rocroverss | v.1.0 | 23.3 MB | [download](https://github.com/Rocroverss/ambidextro-psvita/releases/download/v1.0/ambidextro.vpk) | [github](https://github.com/Rocroverss/ambidextro-psvita) |
 | Ambidextro (WolffsRoom) | WolffsRoom | v.0.1.0-beta.1 | 21.9 MB | [download](https://github.com/WolffsRoom/ambidextro-vita/releases/download/v0.1.0-beta.1/AmbidextroVita-v0.1.0-beta.1.vpk) | [github](https://github.com/WolffsRoom/ambidextro-vita) |
 | American McGee's Alice Vita | Anezium | v.2.0.6 | 4.6 MB | [download](https://github.com/Anezium/American-McGees-Alice-PSVita-Port/releases/download/v2.0.6/AmericanMcGeesAlice.vpk) | [github](https://github.com/Anezium/LookingGlass-PSVita) [github](https://github.com/Anezium/Alice-American-McGees-PSVita-Port) |
-| AmigaNexus | theheroGAC | v.1.05 | 7.2 MB | [download](https://github.com/theheroGAC/AmigaNexus/releases/download/1.05/AmigaNexus.vpk) | [github](https://github.com/theheroGAC/AmigaNexus) |
+| AmigaNexus | theheroGAC | v.1.06 | 7.2 MB | [download](https://github.com/theheroGAC/AmigaNexus/releases/download/1.06/AmigaNexus.vpk) | [github](https://github.com/theheroGAC/AmigaNexus) |
 | Amnesia: The Dark Descent | FridiNaTor1 | v.1.5 | 5.7 MB | [download](https://github.com/FridiNaTor1/HPL2-handyman/releases/download/1.5/Amnesia-Vita-01.50.vpk) | [github](https://github.com/FridiNaTor1/HPL2-handyman) |
 | Angry Birds Epic | DDGLyt | v.1.0 | 1.6 MB | [download](https://github.com/DDGLyt/angry-birds-epic-vita/releases/download/v1.0/epic.vpk) | [github](https://github.com/DDGLyt/angry-birds-epic-vita) |
 | Angry Birds Go! | Masturbeto | v.1.2 | 3.3 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/5415-angry-birds-go-1.2.vpk) | [github](https://github.com/Masturbeto/Angry-Birds-Go-Psvita) |
@@ -138,7 +138,7 @@ what it was on the day the service went down.
 | Chex Quest Collection | SancioPanza88 | v.2.0 | 2.2 MB | [download](https://github.com/SancioPanza88/chex-quest-collection/releases/download/v2.0/ChexQuestCollection.vpk) | [github](https://github.com/SancioPanza88/chex-quest-collection) |
 | Chronicle | sycorange | v.173 | 4.7 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/5218-chronicle-173.vpk) | [github](https://github.com/sycorange/Chronicle) |
 | Chuzzle Deluxe | creeperhat4-del | v.1.0.1 | 9.0 MB | [download](https://github.com/creeperhat4-del/chuzzledeluxe-popcaps-vita-port/releases/download/v1.0.1/chuzzle.vpk) | [github](https://github.com/creeperhat4-del/chuzzledeluxe-popcaps-vita-port) |
-| Citizen Burger Disorder | dotGSC | v.0.79 | 13.3 MB | [download](https://github.com/dotGSC/cbd-vita/releases/download/0.79/cbd-vita.vpk) | [github](https://github.com/dotGSC/cbd-vita) |
+| Citizen Burger Disorder | dotGSC | v.0.80 | 13.6 MB | [download](https://github.com/dotGSC/cbd-vita/releases/download/0.80/cbd-vita.vpk) | [github](https://github.com/dotGSC/cbd-vita) |
 | Clash of Heroes | Cardas26 | v.1.1.0 | 2.3 MB | [download](https://github.com/Cardas26/psp2-mmcoh/releases/download/v1.1.0/mmcoh-diagnostics.vpk) | [github](https://github.com/Cardas26/psp2-mmcoh) |
 | Class of '09 Native | TheSpasticGamer | v.0.28 | 3.0 MB | [download](https://github.com/TheSpasticGamer/Class-Of-09-Vita-Port/releases/download/Release/ClassOf09-Native-0.28-Installer.vpk) | [github](https://github.com/TheSpasticGamer/Class-Of-09-Vita-Port) |
 | Cobaltium | WolffsRoom | v.0.18 | 43.1 MB | [download](https://github.com/WolffsRoom/Cobaltium/releases/download/v0.18/Cobaltium.vpk) | [github](https://github.com/WolffsRoom/Cobaltium) |
@@ -151,7 +151,7 @@ what it was on the day the service went down.
 | Cosmo Enhanced | GITitdoneboi | v.0.5.3 | 46.9 MB | [download](https://github.com/GITitdoneboi/enhanced-cosmo/releases/download/v0.5.3/cosmo-v0.5.3-vita.vpk) | [github](https://github.com/GITitdoneboi/enhanced-cosmo) |
 | Costume Quest | ggdrn | v.1.0.1 | 1.0 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/CostumeQuestVita.vpk) | [github](https://github.com/ggdrn/CostumeQuestVita) |
 | Couch Commander | flloyd401-jpg | v.01.78 | 0.8 MB | [download](https://github.com/flloyd401-jpg/couch-commander-vita/releases/download/v01.78/CouchCommander-Vita.vpk) | [github](https://github.com/flloyd401-jpg/couch-commander-vita) |
-| CoverFlow Vita | Swaggheavyy | v.1.28 | 96.4 MB | [download](https://github.com/Swaggheavyy/CoverFlowVita/releases/download/v1.28/CoverFlowVita.vpk) | [github](https://github.com/Swaggheavyy/CoverFlowVita) |
+| CoverFlow Vita | Swaggheavyy | v.1.29 | 96.6 MB | [download](https://github.com/Swaggheavyy/CoverFlowVita/releases/download/v1.29/CoverFlowVita.vpk) | [github](https://github.com/Swaggheavyy/CoverFlowVita) |
 | Crash Bandicoot: The Wrath of Cortex | greencalxtal | v.0.4.0-beta | 4.3 MB | [download](https://github.com/greencalxtal/crashwoc-vita/releases/download/v0.4.0-beta/crashwoc.vpk) | [github](https://github.com/greencalxtal/crashwoc-vita) |
 | Crash Nitro Kart | robin994 | v.0.1.0-beta.1 | 9.7 MB | [download](https://github.com/robin994/PSVita-Releases/releases/download/ports/crash-nitro-kart/v0.1.0-beta.1/crash-nitro-kart-v0.1.0-beta.1.vpk) | [github](https://github.com/robin994/PSVita-Releases) |
 | Crash Nitro Kart 2 | MetalSyntax | v.0.1 | 1.4 MB | [download](https://github.com/MetalSyntax/Crash-Nitro-Kart-2-iOS-vita/releases/download/v0.1/crashnitro2.vpk) | [github](https://github.com/MetalSyntax/Crash-Nitro-Kart-2-iOS-vita) |
@@ -175,7 +175,7 @@ what it was on the day the service went down.
 | Daytona USA PC Vita | MDashK | v.1.0 | 5.4 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/vitadb2266-daytonausapc.vpk) | [github](https://github.com/MDashK/Daytona-USA-PC-Recomp) |
 | DDNet | ilopiko | v.1.0 | 51.6 MB | [download](https://github.com/ilopiko/ddnet-psvita/releases/download/v1.0/DDNet-PSVita-ilopiko.vpk) | [github](https://github.com/ilopiko/ddnet-psvita) |
 | de Blob | DR34M1FY | v.0.1.15 | 3.7 MB | [download](https://github.com/DR34M1FY/deblob-vita/releases/download/v0.1.15/de_blob_vita_v0.1.15.vpk) | [github](https://github.com/DR34M1FY/deblob-vita) |
-| Dead Estate | Botarguirix | v.0.9.1 | 1.7 MB | [download](https://github.com/Botarguirix/DeadEstateVita/releases/download/v0.9.1/devita.vpk) | [github](https://github.com/Botarguirix/DeadEstateVita) |
+| Dead Estate | Botarguirix | v.0.9.2 | 1.7 MB | [download](https://github.com/Botarguirix/DeadEstateVita/releases/download/v0.9.2/devita.vpk) | [github](https://github.com/Botarguirix/DeadEstateVita) |
 | Dead or Alive | RetroValou | v.1.0.1 | 4.3 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/dead-or-alive-1.0.1.vpk) | [github](https://github.com/RetroValou/daytona-arcade-recomp) [archive.org](https://archive.org/details/SegaModel2_PSVITA) |
 | Dead Trigger | AJ170 & Mr. Kane | v.1.0 | 14.5 MB | [download](https://github.com/AJ170/DeadTrigger-PSVita_Port/releases/download/v1.0/DeadTrigger-v1.0-stub.vpk) | [github](https://github.com/AJ170/DeadTrigger-PSVita_Port) |
 | Deathsmiles | nahucirujano | v.1.0 | 9.9 MB | [download](https://github.com/nahucirujano/deathsmiles-vita/releases/download/v1.0/Deathsmiles_1.0.vpk) | [github](https://github.com/nahucirujano/deathsmiles-vita) |
@@ -215,7 +215,7 @@ what it was on the day the service went down.
 | Dragon Ball Z: BT3 | arielxflores | v.1.3 | 5.8 MB | [download](https://github.com/arielxflores/Tenkaichi3Decomp-Vita/releases/download/v1.3/Tenkaichi3Decomp-Vita.vpk) | [github](https://github.com/arielxflores/Tenkaichi3Decomp-Vita) |
 | Dragon Ball Z: BT4 | manumastro & arielxflores | v.1.5.1 | 12.0 MB | [download](https://github.com/manumastro/DBZ-BT4-Tag-Team-Decomp-Vita/releases/download/v1.5.1/BT4-Vita.vpk) | [github](https://github.com/manumastro/DBZ-BT4-Tag-Team-Decomp-Vita) |
 | Dragon Ball Z: Infinite World | arielxflores | v.1.1 | 13.8 MB | [download](https://github.com/arielxflores/DBZ-Infinite-World-Vita/releases/download/v1.1/DBZ_Infinite_World_Vita.vpk) | [github](https://github.com/arielxflores/DBZ-Infinite-World-Vita) |
-| Dragon Quest | frangarcj | v.1.0.0-beta1 | 1.4 MB | [download](https://github.com/frangarcj/dq1_vita/releases/download/v1.0.0-beta1/DragonQuest.vpk) | [github](https://github.com/frangarcj/dq1_vita) |
+| Dragon Quest | frangarcj | v.1.0.0-beta2 | 1.4 MB | [download](https://github.com/frangarcj/dq1_vita/releases/download/v1.0.0-beta2/DragonQuest.vpk) | [github](https://github.com/frangarcj/dq1_vita) |
 | Dragon Quest IV | frangarcj | v.1.0.0 | 1.5 MB | [download](https://github.com/frangarcj/dqiv_vita/releases/download/v1.0.0/dqivn.vpk) | [github](https://github.com/frangarcj/dqiv_vita) |
 | Dragon Quest V | frangarcj | v.1.0.0 | 1.5 MB | [download](https://github.com/frangarcj/dqv_vita/releases/download/v1.0.0/dqvn.vpk) | [github](https://github.com/frangarcj/dqv_vita) |
 | Dragon Quest VI | frangarcj | v.1.0.0 | 1.6 MB | [download](https://github.com/frangarcj/dqvi_vita/releases/download/v1.0.0/dqvin.vpk) | [github](https://github.com/frangarcj/dqvi_vita) |
@@ -332,7 +332,7 @@ what it was on the day the service went down.
 | He-Man | gmejia11 | v.1.0 | 2.1 MB | [download](https://github.com/gmejia11/he-man_vita/releases/download/v1.0/heman.vpk) | [github](https://github.com/gmejia11/he-man_vita) |
 | Heavy Weapon Deluxe | Chillaxhson | v.1.1.0 | 3.0 MB | [download](https://github.com/Chillaxhson/heavy-weapon-deluxe-vita/releases/download/v1.1.0/HeavyWeaponDeluxe-v1.1.0.vpk) | [github](https://github.com/Chillaxhson/heavy-weapon-deluxe-vita) |
 | Hebdomad: Seven Vigils | 0x4d696e68 | v.1.1.0 | 2.1 MB | [download](https://github.com/0x4d696e68/Hebdomad/releases/download/v1.1.0/hebdomad.vpk) | [github](https://github.com/0x4d696e68/Hebdomad) |
-| Hemaris | kandake.africa | v.0.4.0 | 4.9 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/5683-hemaris-0.4.0.vpk) | [tangled.org](https://tangled.org/kandake.africa/Hemaris) |
+| Hemaris | kandake.africa | v.0.4.1 | 4.9 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/5683-hemaris-0.4.1.vpk) | [tangled.org](https://tangled.org/kandake.africa/Hemaris) |
 | HermesVita | forgoneops | v.1.0.0 | 1.4 MB | [download](https://github.com/forgoneops/hermes-vita/releases/download/v1.0.0/HermesVita.vpk) | [github](https://github.com/forgoneops/hermes-vita) |
 | HEXFlow Launcher | VitaHEX-Games | v.0.5 | 5.0 MB | [download](https://github.com/VitaHEX-Games/HexFlow-Launcher/releases/download/v0.5/HEXFlow.Launcher_0.5.VitaHEX.Games.vpk) | [github](https://github.com/VitaHEX-Games/HexFlow-Launcher) |
 | Hollowdeep | SancioPanza88 | v.1.0 | 0.9 MB | [download](https://github.com/SancioPanza88/Hollowdeep-Vita/releases/download/v1.0/Hollowdeep.vpk) | [github](https://github.com/SancioPanza88/Hollowdeep-Vita) |
@@ -449,7 +449,7 @@ what it was on the day the service went down.
 | McDonalds eCDP KeyGen | LiEnby | v.1.0 | 1.2 MB | [download](https://github.com/LiEnby/eCDP-Serial-Code/releases/download/v1.0-vita/eCDPKeyGen.vpk) | [github](https://github.com/lienby/ecdp-serial-code) |
 | MDK Vita | SuperVitaKDM | v.2.0.22 | 2.5 MB | [download](https://github.com/SuperVitaKDM/mdk-vita/releases/download/v2.0.22/MDK_Vita.vpk) | [github](https://github.com/SuperVitaKDM/mdk-vita) |
 | Mediocre Launcher | Swisha33 | v.19 | 2.2 MB | [download](https://github.com/Swisha33/MediocreLauncherVita/releases/download/build-19/MediocreLauncher.vpk) | [github](https://github.com/Swisha33/MediocreLauncherVita) |
-| Melee HD | CBOC-Vita | v.1.1 | 6.6 MB | [download](https://github.com/CBOC-Vita-Lab/melee-hd/releases/download/v1.1/Melee-HD-Vita.vpk) | [github](https://github.com/CBOC-Vita-Lab/melee-hd) |
+| Melee HD | CBOC-Vita | v.1.3 | 6.0 MB | [download](https://github.com/CBOC-Vita-Lab/melee-hd/releases/download/v1.3/Melee-HD-Vita.vpk) | [github](https://github.com/CBOC-Vita-Lab/melee-hd) |
 | Metal Cleats | Freshfrenz | v.0.91 | 16.3 MB | [download](https://github.com/Freshfrenz/metal-cleats-vita/releases/download/v0.91/metalcleats.vpk) | [github](https://github.com/Freshfrenz/metal-cleats-vita) |
 | Metal Gear Solid RE:INTEGRAL | NeoLTK | v.0.8.0 | 2.7 MB | [download](https://github.com/NeoLTK/mgs-reintegral-vita/releases/download/vita-0.8.0/mgs-integral-vita-0.8.0.vpk) | [github](https://github.com/NeoLTK/mgs-reintegral-vita) |
 | MeteorLLM | daivarsi | v.0.3.0 | 0.6 MB | [download](https://github.com/daivarsi/MeteorLLM/releases/download/v0.3.0/MeteorLLM-v0.3.0.vpk) | [github](https://github.com/daivarsi/MeteorLLM) |
@@ -468,7 +468,7 @@ what it was on the day the service went down.
 | Mixtape | dadcapgamer | v.0.9.2 | 14.9 MB | [download](https://github.com/dadcapgamer/Mixtape/releases/download/v0.9.2/Mixtape.vpk) | [github](https://github.com/dadcapgamer/Mixtape) |
 | MKW Retro Rewind | boomannotjeff | v.1.4.2 | 2.4 MB | [download](https://github.com/boomannotjeff/mkwiita/releases/download/1.4.2/mkw-retro-rewind.vpk) | [github](https://github.com/boomannotjeff/mkwiita) |
 | MMMerge Vita | sapouni | v.01.56 | 46.1 MB | [download](https://github.com/sapouni/MMMerge-Vita/releases/download/v01.56/MMMerge-Vita-01.56.vpk) | [github](https://github.com/sapouni/MMMerge-Vita) |
-| MODERNFLOW | Eurycake | v.0.6.6 | 14.1 MB | [download](https://github.com/Eurycake/Modernflow/releases/download/v0.6.6/modernflow_v0.6.6.vpk) | [github](https://github.com/Eurycake/Modernflow) |
+| MODERNFLOW | Eurycake | v.0.6.7 | 14.1 MB | [download](https://github.com/Eurycake/Modernflow/releases/download/v0.6.7/modernflow_v0.6.7.vpk) | [github](https://github.com/Eurycake/Modernflow) |
 | mofa-vita | ATSPwang618 & DeQxJ00 & SpriteLisen | v.1.23 | 6.4 MB | [download](https://github.com/ATSPwang618/mofa-vita/releases/download/1.23/mofa-vita-1.23.fixed.vpk) | [github](https://github.com/ATSPwang618/mofa-vita) |
 | Momodora Vita | Botarguirix | v.1.2.0 | 12.1 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/5216-momodora-vita-1.2.0.vpk) | [github](https://github.com/Botarguirix/MomodoraRUTMVita) |
 | Monster Hunter 4 Ultimate | SaNch0sE | v.0.4.14-beta | 8.1 MB | [download](https://github.com/SaNch0sE/azahar-vita-mh4u/releases/download/0.4.14-beta/Azahar-MH4U-0.4.14-beta.vpk) | [github](https://github.com/SaNch0sE/azahar-vita-mh4u) |
@@ -479,8 +479,8 @@ what it was on the day the service went down.
 | Moonlight Relay | dubleyu | v.0.15.20-beta | 3.0 MB | [download](https://github.com/dubleyu/vita-moonlight-relay/releases/download/v0.15.20-beta/Moonlight-Relay-v0.15.20.vpk) | [github](https://github.com/dubleyu/vita-moonlight-relay) |
 | Moonlight Tailscale | polarco | v.0.1.8 | 3.0 MB | [download](https://github.com/polarco/moonlight-tailscale-vita/releases/download/v0.1.8/Moonlight-Tailscale-Vita-v0.1.8.vpk) | [github](https://github.com/polarco/moonlight-tailscale-vita) |
 | Mother 3 | BabaHalwa | v.2.3 | 25.4 MB | [download](https://github.com/BabaHalwa/Mother3-Vita/releases/download/v2.3/Mother-3-v2.3.vpk) | [github](https://github.com/BabaHalwa/Mother3-Vita) |
-| MotoRCR97 | PerfectDarkDD | v.0.26 | 3.1 MB | [download](https://github.com/PerfectDarkDD/MotoRCR97/releases/download/v0.26/MotoRCR97v0.26.vpk) | [github](https://github.com/PerfectDarkDD/MotoRCR97) |
-| Mount & Blade: Warband | ShadowKingPSV | v.2.0.1 | 8.0 MB | [download](https://github.com/ShadowKingPSV/warband-vita/releases/download/v2.0.1/warband.vpk) | [github](https://github.com/ShadowKingPSV/warband-vita) |
+| MotoRCR97 | PerfectDarkDD | v.0.33 | 3.1 MB | [download](https://github.com/PerfectDarkDD/MotoRCR97/releases/download/v0.33/MotoRCR97v0.33.vpk) | [github](https://github.com/PerfectDarkDD/MotoRCR97) |
+| Mount & Blade: Warband | ShadowKingPSV | v.2.0.2 | 8.0 MB | [download](https://github.com/ShadowKingPSV/warband-vita/releases/download/v2.0.2/warband.vpk) | [github](https://github.com/ShadowKingPSV/warband-vita) |
 | Muck | GooTube100 | v.0.1-beta | 163.7 MB | [download](https://github.com/GooTube100/Muck-Vita/releases/download/v0.1-beta/muck-2018.2.19f1-vita.vpk) | [github](https://github.com/GooTube100/Muck-Vita) |
 | Mugen Makai Disgaea Vita | yizhigai & SpriteLisen & KAAAsS | v.1.2 | 1.1 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/vitadb1821-MugenmakaiDisgaea.vpk) | [gitee.com](https://gitee.com/Moqi01/acrodea_runtime) |
 | Mushihimesama | nahucirujano | v.1.12 | 12.6 MB | [download](https://github.com/nahucirujano/mushihimesama-vita/releases/download/v1.12/Mushihimesama_1.12.vpk) | [github](https://github.com/nahucirujano/mushihimesama-vita) |
@@ -564,7 +564,7 @@ what it was on the day the service went down.
 | OpenMTV FR | Mackss27 | v.0.1.0 | 3.0 MB | [download](https://github.com/Mackss27/madtv-vita/releases/download/v0.1.0/OpenMTV-FR.vpk) | [github](https://github.com/Mackss27/madtv-vita) |
 | OpenRCT2 | nas-t | v.0.5.8-vita.1 | 73.8 MB | [download](https://github.com/nas-t/OpenRCT2-Vita/releases/download/v0.5.8-vita.1/OpenRCT2.vpk) | [github](https://github.com/nas-t/OpenRCT2-Vita) |
 | OpenRCT2Vita | Paxrisen | v.1.1.0 | 7.9 MB | [download](https://github.com/Paxrisen/OpenRCT2Vita/releases/download/1.1.0/OpenRCT2Vita_v1.1.0.vpk) | [github](https://github.com/Paxrisen/OpenRCT2Vita) |
-| OpenSK Vita | j-w-i | v.1.3.0 | 3.3 MB | [download](https://github.com/j-w-i/OpenSK-Vita/releases/download/v1.3.0/OpenSKVita-1.3.0.vpk) | [github](https://github.com/j-w-i/OpenSK-Vita) |
+| OpenSK Vita | j-w-i | v.1.4.0 | 3.4 MB | [download](https://github.com/j-w-i/OpenSK-Vita/releases/download/v1.4.0/OpenSKVita-1.4.0.vpk) | [github](https://github.com/j-w-i/OpenSK-Vita) |
 | OpenSKY | danderson57702-collab | v.beta 3 | 0.9 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/4856-opensky-beta3.vpk) | [github](https://github.com/danderson57702-collab/opensky) |
 | OpenStallone | johnkeel105 | v.1.25 | 2.2 MB | [download](https://github.com/johnkeel105/OpenStallone/releases/download/v1.25/OpenStallone-1.25-vita.vpk) | [github](https://github.com/johnkeel105/OpenStallone) |
 | OpenSWOS | JuanVCS | v.1.0.0 | 8.4 MB | [download](https://github.com/JuanVCS/OpenSWOS/releases/download/vita-v1.0.0/SWOS.vpk) | [github](https://github.com/JuanVCS/OpenSWOS) |
@@ -576,7 +576,7 @@ what it was on the day the service went down.
 | Otakio | Garryth69 & Creckeryop | v.1.1.7 | 11.9 MB | [download](https://github.com/Garryth69/otakio/releases/download/v1.1.7/Otakio-1.1.7.vpk) | [github](https://github.com/Garryth69/otakio) |
 | OutRun 2006: Coast 2 Coast | ianpc1 | v.1.1 | 6.1 MB | [download](https://github.com/ianpc1/outrun2006-vita/releases/download/v1.1/OutRun2006.vpk) | [github](https://github.com/ianpc1/outrun2006-vita) |
 | Pac'N-Jump | heyjonanderson | v.0.9.4 | 1.1 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/4848-pac-n-jump-0.9.4.vpk) | [github](https://github.com/heyjonanderson/pacnjumpnative) |
-| PAC-GAL 1982 | figarocool | v.1.0.1 | 0.7 MB | [download](https://github.com/figarocool/Pac-Gal-Dos-PC-game-produced-by-J.-Jimenez-in-1982/releases/download/v1.0.1/PAC-GAL-PSVita.vpk) | [github](https://github.com/figarocool/Pac-Gal-Dos-PC-game-produced-by-J.-Jimenez-in-1982) |
+| PAC-GAL 1982 | figarocool | v.1.0.2 | 0.7 MB | [download](https://github.com/figarocool/Pac-Gal-Dos-PC-game-produced-by-J.-Jimenez-in-1982/releases/download/v1.0.2/PAC-GAL-PSVita.vpk) | [github](https://github.com/figarocool/Pac-Gal-Dos-PC-game-produced-by-J.-Jimenez-in-1982) |
 | Pac-man: Deadline | MRKane | v.1.0 | 67.9 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/PacManDeadline.vpk) | [itch.io](https://mrkane.itch.io/pac-man-deadline) |
 | Palm Heroes | Cardas26 | v.1.1.0 | 7.4 MB | [download](https://github.com/Cardas26/psp2-pheroes/releases/download/v1.1.0/palmheroes-diagnostics.vpk) | [github](https://github.com/Cardas26/psp2-pheroes) |
 | Paper Mario | kaziema | v.0.6.1 | 7.6 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/PaperMarioVita.vpk) | — |
@@ -631,7 +631,7 @@ what it was on the day the service went down.
 | Prince of Persia Classic | MetalSyntax | v.01.60 | 3.1 MB | [download](https://github.com/MetalSyntax/prince-of-persia-classic-psvita-port/releases/download/v01.60/popclassic.vpk) | [github](https://github.com/MetalSyntax/prince-of-persia-classic-psvita-port) |
 | Princesse Lila | Hoopshaker | v.02.10 | 30.3 MB | [download](https://github.com/Hoopshaker/princesse-lila/releases/download/v02.10/princesse-02.10.vpk) | [github](https://github.com/Hoopshaker/princesse-lila) |
 | ProCameraVitaEX | Zushikina-kun | v.2.7 | 0.2 MB | [download](https://github.com/Zushikina-kun/ProCameraVitaEX/releases/download/v2.7/ProCameraVitaEX.vpk) | [github](https://github.com/Zushikina-kun/ProCameraVitaEX) |
-| Project Zero | Anezium | v.2.1.0 | 11.1 MB | [download](https://github.com/Anezium/MikuPan-PSVita/releases/download/v2.1.0/Project-Zero-EU-25th.vpk) | [github](https://github.com/Anezium/MikuPan-PSVita) |
+| Project Zero | Anezium | v.2.2.0 | 11.1 MB | [download](https://github.com/Anezium/MikuPan-PSVita/releases/download/v2.2.0/Project-Zero-EU-25th.vpk) | [github](https://github.com/Anezium/MikuPan-PSVita) |
 | Project Zomboid | soymarc351-wq | v.1.0 | 0.7 MB | [download](https://github.com/soymarc351-wq/Project-Zomboid-Vita/releases/download/proyect_zomboitvita/zomboidvita.vpk) | [github](https://github.com/soymarc351-wq/Project-Zomboid-Vita) |
 | PS Vita Recovery | DrinkingSubset | v.1.2.6 | 0.7 MB | [download](https://github.com/DrinkingSubset/PS-Vita-Recovery-Menu-Project/releases/download/v1.2.6/VitaRecovery_v1.2.6.vpk) | [github](https://github.com/DrinkingSubset/PS-Vita-Recovery-Menu-Project) |
 | PS Vita UA Hub | BolgarMaxym97 | v.1.0.1 | 2.9 MB | [download](https://github.com/BolgarMaxym97/ps-vita-ua-hub/releases/download/v1.0.1/UAHub.vpk) | [github](https://github.com/BolgarMaxym97/ps-vita-ua-hub) |
@@ -694,7 +694,7 @@ what it was on the day the service went down.
 | Retsend | mxmgorin | Nightly 2026-12-23 | 5.4 MB | [download](https://github.com/mxmgorin/retsend/releases/download/nightly/retsend-vita.vpk) | [github](https://github.com/mxmgorin/retsend) |
 | Return to Launcher | jimbob4000 | v.1.3.1 | 0.6 MB | [download](https://github.com/jimbob4000/Vita-Return-to-Launcher/releases/download/v1.3.1/ReturnToLauncher-1.3.1.vpk) | [github](https://github.com/jimbob4000/Vita-Return-to-Launcher) |
 | Return To The Roots | NathanKewley | v.0.1 | 6.0 MB | [download](https://github.com/NathanKewley/s25client-vita/releases/download/0.1/s25rttr.vpk) | [github](https://github.com/NathanKewley/s25client-vita) |
-| Ridge Racer Slipstream | gmejia11 | v.1.0 | 2.2 MB | [download](https://github.com/gmejia11/ridgeracer_slipstream_vita/releases/download/v.1.0/ridgeracer_slipstream.vpk) | [github](https://github.com/gmejia11/ridgeracer_slipstream_vita) |
+| Ridge Racer Slipstream | gmejia11 | v.1.1 | 2.2 MB | [download](https://github.com/gmejia11/ridgeracer_slipstream_vita/releases/download/v.1.1/ridgeracer_slipstream.vpk) | [github](https://github.com/gmejia11/ridgeracer_slipstream_vita) |
 | Ridge Racer V Revival | kanikama0601 | v.1.00 | 1.4 MB | [download](https://github.com/kanikama0601/RidgeRacerV-Revival/releases/download/v1.00/RidgeRacerV-Revival-v1.00.vpk) | [github](https://github.com/kanikama0601/RidgeRacerV-Revival) |
 | Riptide GP | MetalSyntax | v.1.0.3 | 1.1 MB | [download](https://github.com/MetalSyntax/Riptide-GP-vita/releases/download/v1.0.3/riptidegp.vpk) | [github](https://github.com/MetalSyntax/Riptide-GP-vita) |
 | Rise of the Half Moon | MDashK | v.1.10 | 3.1 MB | [download](https://github.com/MDashK/Rise-of-the-half-moon-vita/releases/download/v1.10/RiseHalfMoon-PSVita-v1.10.vpk) | [github](https://github.com/MDashK/Rise-of-the-half-moon-vita) |
@@ -706,7 +706,7 @@ what it was on the day the service went down.
 | Rubido | joyrider3774 | v.1.1 | 0.1 MB | [download](https://github.com/joyrider3774/rubido_embedded/releases/download/v1.1/Vita_Rubido.vpk) | [github](https://github.com/joyrider3774/rubido_embedded) |
 | Ruby Interpreter | LiEnby | v.0.1 | 2.2 MB | [download](https://github.com/LiEnby/ruby-vita/releases/download/0.1/ruby.vpk) | [github](https://github.com/LiEnby/ruby-vita) |
 | RuffleLoader | KiddRwxSsj | v.1.0 | 2.5 MB | [download](https://github.com/KiddRwxSsj/ruffleloader/releases/download/1.0/RuffleLoader.vpk) | [github](https://github.com/KiddRwxSsj/ruffleloader) |
-| RuffleVita | ibrahim-dogan & Fancy2209 | v.1.4.0 | 9.3 MB | [download](https://github.com/ibrahim-dogan/vita-flash-emulator/releases/download/v1.4.0/rufflevita.vpk) | [github](https://github.com/ibrahim-dogan/vita-flash-emulator) |
+| RuffleVita | ibrahim-dogan & Fancy2209 | v.1.5.0 | 9.9 MB | [download](https://github.com/ibrahim-dogan/vita-flash-emulator/releases/download/v1.5.0/rufflevita.vpk) | [github](https://github.com/ibrahim-dogan/vita-flash-emulator) |
 | RuneScape | Brendonm17 | v.1.1.1 | 13.6 MB | [download](https://github.com/Brendonm17/rsc-c-vita/releases/download/v1.1.1/rsc-c-vita.vpk) | [github](https://github.com/Brendonm17/rsc-c-vita) |
 | Runescape 2 | me11yb3an | v.ita-v0.92a-test | 22.4 MB | [download](https://github.com/me11yb3an/Client3/releases/download/vita-v0.92a-test/rs244_v0.92a.vpk) | [github](https://github.com/me11yb3an/Client3) |
 | RuneScape 2 | Brendonm17 | v.1.0.0 | 58.9 MB | [download](https://github.com/Brendonm17/Client3-Vita/releases/download/v1.0.0/RS2-Vita-v1.0.0.vpk) | [github](https://github.com/Brendonm17/Client3-Vita) |
@@ -741,7 +741,7 @@ what it was on the day the service went down.
 | Sheep, Dog 'n' Wolf reVITAlized | maxxieheart | v.1.3 | 2.4 MB | [download](https://github.com/maxxieheart/Sheep-Dog-n-Wolf-reVITAlized/releases/download/v1.3/SheepD3D.vpk) | [github](https://github.com/maxxieheart/Sheep-Dog-n-Wolf-reVITAlized) |
 | Shin Megami Tensei III: Nocturne | zilla416 | v.51 | 8.2 MB | [download](https://github.com/zilla416/SMT3-port-releases/releases/download/rp51/smt3_rp51.vpk) | [github](https://github.com/zilla416/SMT3-port-releases) |
 | Shinobi | GalvarinoDev | v.0.0.2 | 19.7 MB | [download](https://github.com/GalvarinoDev/shinobi-hotsuma-vita/releases/download/v0.0.2/hotsuma.vpk) | [github](https://github.com/GalvarinoDev/shinobi-hotsuma-vita) |
-| Shogun Showdown | Botarguirix | v.1.0.2 | 2.0 MB | [download](https://github.com/Botarguirix/ShogunShowdownVita/releases/download/v1.0.2/ShogunShowdownVita-1.0.2.vpk) | [github](https://github.com/Botarguirix/ShogunShowdownVita) |
+| Shogun Showdown | Botarguirix | v.1.0.3 | 2.1 MB | [download](https://github.com/Botarguirix/ShogunShowdownVita/releases/download/v1.0.3/ShogunShowdownVita-1.0.3.vpk) | [github](https://github.com/Botarguirix/ShogunShowdownVita) |
 | Shooter Space | MetalSyntax | v.1.1.0 | 1.4 MB | [download](https://github.com/MetalSyntax/Space-Shooter-Vita/releases/download/v1.1.0/ShooterSpace.vpk) | [github](https://github.com/MetalSyntax/Space-Shooter-Vita) |
 | ShotgunK2Vita | Botarguirix | v.1.0.2 | 0.9 MB | [download](https://github.com/Botarguirix/ShotgunK2Vita/releases/download/v1.0.2/ShotgunKing2Vita-steam.vpk) | [github](https://github.com/Botarguirix/ShotgunK2Vita) |
 | Silent Hill | khajit2412 | v.0.7 | 5.1 MB | [download](https://github.com/khajit2412/SilentVitaHill/releases/download/v0.7/SilentHillVita.vpk) | [github](https://github.com/khajit2412/SilentVitaHill) |
@@ -774,8 +774,8 @@ what it was on the day the service went down.
 | Sonic 1 Forever | MDashK | v.1.5.1 | 1.8 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/1681-sonic-1-forever-1.5.1.vpk) | [github](https://github.com/MDashK/TeamForever-v4-1.3-vita) |
 | Sonic 2 Absolute | MDashK | v.1.2 | 1.8 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/Sonic2Absolute.vpk) | [github](https://github.com/MDashK/TeamForever-v4-1.3-vita) |
 | Sonic Advance 2 Redux Vita | MDashK | v.1.1.0 | 2.9 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/vitadb2263-sa2_redux_vita.vpk) | [github](https://github.com/MDashK/Sonic-Advance-2-Redux) |
-| Sonic Adventure | SaNch0sE | v.0.2.1 | 38.5 MB | [download](https://github.com/SaNch0sE/sonic-adventure/releases/download/v0.2.1/sonic-adventure-021.vpk) | [github](https://github.com/SaNch0sE/sonic-adventure) |
-| Sonic Adventure 2: Battle Definitive Edition Vita | Cool_Pain_6315 | v.0.9 | 31.0 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/vitadb2155-SA2BDE.vpk) | [github](https://github.com/CoolPain6315/SA2BDE) |
+| Sonic Adventure | SaNch0sE | v.0.4.0 | 39.6 MB | [download](https://github.com/SaNch0sE/sonic-adventure/releases/download/v0.4.0/sonic-adventure-040.vpk) | [github](https://github.com/SaNch0sE/sonic-adventure) |
+| Sonic Adventure 2: Battle Definitive Edition Vita | Cool_Pain_6315 | v.1.0.1 | 30.2 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/5643-sonic-adventure-2-battle-definitive-edit-1.0.1.vpk) | [github](https://github.com/CoolPain6315/SA2BDE) |
 | Sonic Adventure DX | Acer-2006 | v.0.02 | 3.5 MB | [download](https://github.com/Acer-2006/Sonic-Adventure-DX-PSVita-port/releases/download/pre_alpha/sadx_vita.vpk) | [github](https://github.com/Acer-2006/Sonic-Adventure-DX-PSVita-port) |
 | Sonic CD Redux | PupueStudios | v.1.0 | 2.1 MB | [download](https://github.com/PupueStudios/SCD-Vita-Redux/releases/download/v1.0/SonicCDRedux.vpk) | [github](https://github.com/PupueStudios/SCD-Vita-Redux) |
 | Sonic Mania | tinaut1986 | v.0.5.19 | 4.9 MB | [download](https://github.com/tinaut1986/RSDKv5-Decompilation/releases/download/v0.5.19/sonic-mania-vita-v0.5.19.vpk) | [github](https://github.com/tinaut1986/RSDKv5-Decompilation) |
@@ -794,7 +794,7 @@ what it was on the day the service went down.
 | Splashdown | Tobic-99 | v.1 | 3.0 MB | [download](https://github.com/Tobic-99/splashdown/releases/download/v1/splashdown.vpk) | [github](https://github.com/Tobic-99/splashdown) |
 | Spotivita | klNuno | v.0.1.1 | 3.4 MB | [download](https://github.com/klNuno/spotivita/releases/download/v0.1.1/spotivita.vpk) | [github](https://github.com/klNuno/spotivita) |
 | Spy Mouse HD | myname24 | v.1.1 | 0.7 MB | [download](https://github.com/myname24/spymouse-vita/releases/download/V1.1/spymouse.vpk) | [github](https://github.com/myname24/spymouse-vita) |
-| Spyro Vita | ShayVD | v.1.2.2 | 4.0 MB | [download](https://github.com/ShayVD/spyro-vita/releases/download/v1.2.2/spyro-vita.vpk) | [github](https://github.com/ShayVD/spyro-vita) |
+| Spyro Vita | ShayVD | v.1.3.0 | 4.2 MB | [download](https://github.com/ShayVD/spyro-vita/releases/download/v1.3.0/spyro-vita.vpk) | [github](https://github.com/ShayVD/spyro-vita) |
 | Spyro: A Hero's Tail | positiveoctopus | v.1.0 | 6.2 MB | [download](https://github.com/positiveoctopus/Spyro-A-Hero-s-Tail---Vita/releases/download/v1.0/spyroaht.vpk) | [github](https://github.com/positiveoctopus/Spyro-A-Hero-s-Tail---Vita) |
 | SRB2Kart | Esodland | v.2.1 | 5.3 MB | [download](https://github.com/Esodland/SRB2Kart-PSVita-PSTV/releases/download/v2.1/srb2kart-2019-vitagl.vpk) | [github](https://github.com/Esodland/SRB2Kart-PSVita-PSTV) |
 | ssh-vita | ToastedFrog2 | v.1.4.2 | 0.3 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/ssh-vita-1.4.2.vpk) | [github](https://github.com/ToastedFrog2/ssh-vita) |
@@ -905,7 +905,7 @@ what it was on the day the service went down.
 | TriGL | GrapheneCt | v.1.0 | 7.3 MB | [download](https://github.com/GrapheneCt/TriGL/releases/download/v1.0/TriGL.vpk) | [github](https://github.com/GrapheneCt/TriGL) |
 | TrophaxSE | LiEnby | v.1.5 | 0.2 MB | [download](https://git.silica.codes/Li/trophaxse/releases/download/v1.5/TrophaxSE.vpk) | [git.silica.codes](https://git.silica.codes/Li/trophaxse) |
 | Trophies Fixer | Yoti | v.1.1 | 0.3 MB | [download](https://github.com/Yoti/psv_trophfix/releases/download/v1.1/trophies_fixer.vpk) | [github](https://github.com/Yoti/psv_trophfix) |
-| TSTO Vita (test build) | Thousandsum4452 | v.0.5.3-alpha | 1.7 MB | [download](https://github.com/Thousandsum4452/tsto-vita/releases/download/v0.5.3-alpha/tsto-vita.vpk) | [github](https://github.com/Thousandsum4452/tsto-vita) |
+| TSTO Vita (test build) | Thousandsum4452 | v.0.5.4-alpha | 1.9 MB | [download](https://github.com/Thousandsum4452/tsto-vita/releases/download/v0.5.4-alpha/tsto-vita.vpk) | [github](https://github.com/Thousandsum4452/tsto-vita) |
 | Tsukihime | OZZ0AB | v.1.07 | 3.0 MB | [download](https://github.com/OZZ0AB/tsukihime-vita/releases/download/v1.07/TsukihimeVita-01.07.vpk) | [github](https://github.com/OZZ0AB/tsukihime-vita) |
 | TSUKIHIME A piece of blue glass moon 540p | ATSPwang618 & SpriteLisen | v.0.16 | 14.5 MB | [download](https://github.com/ATSPwang618/tsik-vita/releases/download/0.16/tsuk-vita-0.16.vpk) | [github](https://github.com/ATSPwang618/tsik-vita) |
 | Tsukihime Plus Disc | OZZ0AB | v.1.02 | 3.0 MB | [download](https://github.com/OZZ0AB/tsukihime-plus-disc-vita/releases/download/v1.02/TsukihimePlusDiscVita-Release.vpk) | [github](https://github.com/OZZ0AB/tsukihime-plus-disc-vita) |
@@ -993,7 +993,7 @@ what it was on the day the service went down.
 | VitaDay | s1zzle5486 | v.0.10.34 | 33.8 MB | [download](https://github.com/s1zzle5486/VitaDay/releases/download/v0.10.34/VitaDay-0.10.34.vpk) | [github](https://github.com/s1zzle5486/VitaDay) |
 | VitaDeck | josephinoo | v.0.0.1 | 7.3 MB | [download](https://github.com/josephinoo/vitaDeck/releases/download/v0.0.1/vita_deck.vpk) | [github](https://github.com/josephinoo/vitaDeck) |
 | VitaDeploy | SKGleba | v.1.2.3 | 2.0 MB | [download](https://github.com/SKGleba/VitaDeploy/releases/download/v1.2.3/VitaDeploy.vpk) | [github](https://github.com/SKGleba/VitaDeploy) |
-| VitAdhoc | CBOC-Vita | v.2.0.5 | 15.4 MB | [download](https://github.com/CBOC-Vita-Lab/vitadhoc/releases/download/v2.0.5/VitAdhoc.vpk) | [github](https://github.com/CBOC-Vita-Lab/vitadhoc) |
+| VitAdhoc | CBOC-Vita | v.2.0.6 | 15.4 MB | [download](https://github.com/CBOC-Vita-Lab/vitadhoc/releases/download/v2.0.6/VitAdhoc.vpk) | [github](https://github.com/CBOC-Vita-Lab/vitadhoc) |
 | VitaDoctor | theheroGAC | v.1.03 | 0.3 MB | [download](https://github.com/theheroGAC/VitaDoctor/releases/download/1.03/VitaDoctor.vpk) | [github](https://github.com/theheroGAC/VitaDoctor) |
 | VitaDrive | v-man92-commits | v.0.1 | 0.1 MB | [download](https://github.com/v-man92-commits/VitaDrive/releases/download/0.1/VitaDrive.vpk) | [github](https://github.com/v-man92-commits/VitaDrive) |
 | VitaFin | watchmakerers | v.1.0.0 | 2.2 MB | [download](https://github.com/watchmakerers/VitaFin/releases/download/v1.0.0/VitaFin.vpk) | [github](https://github.com/watchmakerers/VitaFin) |
@@ -1039,7 +1039,7 @@ what it was on the day the service went down.
 | VitaTransfer | vusalif | v.1 | 0.2 MB | [download](https://github.com/vusalif/VitaTransfer/releases/download/1/VitaTransfer.vpk) | [github](https://github.com/vusalif/VitaTransfer) |
 | VitaTrophy | Catchuru Preto | v.0.3.0 | 2.3 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/vitadb1936-VitaTrophy.vpk) | [git.confessoque.com](https://git.confessoque.com/Catchuru/VitaTrophy) |
 | VitaTTS | Senty3kat | v.2.40 | 17.4 MB | [download](https://github.com/Senty3kat/VitaTTS/releases/download/v2.40/VitaTTS-v2.40.vpk) | [github](https://github.com/Senty3kat/VitaTTS) |
-| VitaTube | DIGP1 | v.2.5.0 | 7.4 MB | [download](https://github.com/DIGP1/VitaTube/releases/download/v2.5.0/VitaTube.vpk) | [github](https://github.com/DIGP1/VitaTube) |
+| VitaTube | DIGP1 | v.2.5.1 | 7.8 MB | [download](https://github.com/DIGP1/VitaTube/releases/download/v2.5.1/VitaTube.vpk) | [github](https://github.com/DIGP1/VitaTube) |
 | VitaTweakBox | BMK-Studio | v.3.1 | 42.8 MB | [download](https://github.com/BMK-Studio/VitaTweakBox/releases/download/3.1/VTBX00001-03.10-VitaTweakBox.vpk) | [github](https://github.com/bmk-studio/vitatweakbox) |
 | VitaTwitch | Dexlei | v.1.41 | 2.7 MB | [download](https://github.com/Dexlei/VitaTwitch/releases/download/v1.41/VitaTwitch-1.41.vpk) | [github](https://github.com/Dexlei/VitaTwitch) |
 | VitaU2 | badgerfromhell | v.0.92.3 | 7.0 MB | [download](https://github.com/badgerfromhell/VitaU2/releases/download/v0.92.3/VitaU2-0.92.3.vpk) | [github](https://github.com/badgerfromhell/VitaU2) |
@@ -1068,7 +1068,7 @@ what it was on the day the service went down.
 | Wesnoth | NathanKewley | v.0.1 | 450.0 MB | [download](https://github.com/NathanKewley/wesnoth-vita/releases/download/v0.1/wesnoth-01.18.vpk) | [github](https://github.com/NathanKewley/wesnoth-vita) |
 | WhatsApp | figarocool | v.2.0.4 | 7.7 MB | [download](https://github.com/figarocool/whatsapp-vita/releases/download/v2.0.4/whatsapp-vita.vpk) | [github](https://github.com/figarocool/whatsapp-vita) |
 | Wheel Of The Year | LiEnby | v.1.1 | 4.8 MB | [download](https://github.com/LiEnby/WheelOfTheYearGM/releases/download/v1.1/WOTY.vpk) | [github](https://github.com/lienby/wheeloftheyeargm) |
-| Wolff's Store | WolffsRoom | v.1.3.36 | 11.6 MB | [download](https://github.com/WolffsRoom/WolffsStore/releases/download/v1.3.36/WolffsStore.vpk) | [github](https://github.com/WolffsRoom/WolffsStore) |
+| Wolff's Store | WolffsRoom | v.1.3.37 | 11.6 MB | [download](https://github.com/WolffsRoom/WolffsStore/releases/download/v1.3.37/WolffsStore.vpk) | [github](https://github.com/WolffsRoom/WolffsStore) |
 | Wonder Boy: The Dragon's Trap | Cynostial | v.0.35-rc1 | 9.5 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/wonder-boy-the-dragon-s-trap-0.35-rc1.vpk) | [github](https://github.com/cynostial/wonderboy-vita) |
 | WoozyLLM | LuckyI13I | v.0.1P-fix1 | 0.8 MB | [download](https://github.com/LuckyI13I/WoozyLLM/releases/download/v0.1P-fix1/WoozyLLM.vpk) | [github](https://github.com/LuckyI13I/WoozyLLM) |
 | WORLD OF HORROR | jrefill | v.1.0 | 2.5 MB | [download](https://github.com/jrefill/woh-vita/releases/download/v1.0/WOH-Butterscotch-0.9.84.vpk) | [github](https://github.com/jrefill/woh-vita) |
@@ -1105,7 +1105,7 @@ what it was on the day the service went down.
 | Zombieville USA 2 | AJ170 | v.1.01 | 158.2 MB | [download](https://github.com/AJ170/ZombievilleUSA2-PSVita-Port/releases/download/1.01/ZUSA2.vpk) | [github](https://github.com/aj170/zombievilleusa2-psvita-port) |
 | Zombiewood | krisskash | v.1.0.0 | 0.9 MB | [download](https://github.com/krisskash/zombiewood-vita/releases/download/v1.0.0/zombiewood-v1.0.0.vpk) | [github](https://github.com/krisskash/zombiewood-vita) |
 | Zone of the Enders | SaNch0sE | v.1.0.0 | 3.5 MB | [download](https://github.com/SaNch0sE/zote-vita-recomp/releases/download/v1.0.0/zone-of-the-enders-1.0.0.vpk) | [github](https://github.com/SaNch0sE/zote-vita-recomp) |
-| Čeština pro PS Vita | radimovotajemno | v.1.1 | 0.7 MB | [download](https://github.com/radimovotajemno/cestina-ps-vita/releases/download/v1.1/cestina-vita.vpk) | [github](https://github.com/radimovotajemno/cestina-ps-vita) |
+| Čeština pro PS Vita | radimovotajemno | v.1.2 | 0.8 MB | [download](https://github.com/radimovotajemno/cestina-ps-vita/releases/download/v1.2/cestina-vita.vpk) | [github](https://github.com/radimovotajemno/cestina-ps-vita) |
 | ★RealPackage Installer | LiEnby | v.1.4 | 2.5 MB | [download](https://github.com/LiEnby/real-package-installer/releases/download/1.4/real_package_installer.vpk) | [github](https://github.com/LiEnby/real-package-installer) |
 | 云音 | ATSPwang618 & Sprite Lisen | v.1.10 | 19.1 MB | [download](https://github.com/ATSPwang618/YUNYIN/releases/download/v1.10/yunyin-main.vpk) | [github](https://github.com/ATSPwang618/YUNYIN) |
 | TrophyDumper | LiEnby | v.1.1 | 0.1 MB | [download](https://git.silica.codes/Li/trophydumper/releases/download/v1.1/TrophyDumper.vpk) | [git.silica.codes](https://git.silica.codes/Li/trophydumper) |
@@ -1122,7 +1122,7 @@ what it was on the day the service went down.
 | BetterTrackPlug | FMudanyali | v.1.1 | 3.7 MB | [download](https://github.com/FMudanyali/BetterTrackPlug/releases/download/1.1/BetterTrackPlug.zip) | [github](https://github.com/FMudanyali/BetterTrackPlug) |
 | bl2perf | marksmytime | v.0.9.0 beta 1 | 0.1 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/vitadb2390-bl2perf.zip) | [github](https://github.com/marksmytime/bl2perf) |
 | Bluetooth Turbo | juanjsebgarcia | v.0.2.0 | 0.0 MB | [download](https://github.com/juanjsebgarcia/vita-turbo-bluetooth/releases/download/v0.2.0/bluetoothturbo.suprx) | [github](https://github.com/juanjsebgarcia/vita-turbo-bluetooth) |
-| CapUnlocker | GrapheneCt | v.1.4 | 0.0 MB | [download](https://github.com/GrapheneCt/CapUnlocker/releases/download/v1.4/CapUnlocker.skprx) | [github](https://github.com/GrapheneCt/CapUnlocker) |
+| CapUnlocker | GrapheneCt | v.1.5 | 0.0 MB | [download](https://github.com/GrapheneCt/CapUnlocker/releases/download/v1.5/CapUnlocker.skprx) | [github](https://github.com/GrapheneCt/CapUnlocker) |
 | Combo Peel | Retroaria | v.1.1 | 0.0 MB | [download](https://github.com/Retroaria/combo-peel-vita/releases/download/v1.1/combo_peel.skprx) | [github](https://github.com/Retroaria/combo-peel-vita) |
 | CPU Tweaks | devnoname120 | v.2.0.1 | 0.0 MB | [download](https://github.com/devnoname120/vita_cpu_tweaks/releases/download/v2.0.1/cpu_tweaks.skprx) | [github](https://github.com/devnoname120/vita_cpu_tweaks) |
 | DD TouchOnVita | WolffsRoom | v.0.59 | 0.4 MB | [download](https://github.com/WolffsRoom/DD-TouchOnVita/releases/download/v0.59/DDTouchUI-v0.59.zip) | [github](https://github.com/WolffsRoom/DD-TouchOnVita) |
@@ -1205,7 +1205,7 @@ what it was on the day the service went down.
 | ViXEn | isage | v.2.0 | 0.0 MB | [download](https://github.com/isage/vixen/releases/download/v2.0/vixen.skprx) | [github](https://github.com/isage/vixen) |
 | vshPatch | LiEnby | v.1.0 | 0.0 MB | [download](https://git.silica.codes/Li/vshPatch/releases/download/v1.0/vshPatch.skprx) | [github](https://github.com/LiEnby/vshPatch) |
 | vtatheme | Slyfalco | v.1.7.1 | 0.1 MB | [download](https://github.com/Slyfalco/vtatheme/releases/download/v1.7.1/vtatheme.suprx) | [github](https://github.com/Slyfalco/vtatheme) |
-| VVNZRunner | GrapheneCt | v.3 | 0.0 MB | [download](https://github.com/GrapheneCt/VVNZRunner/releases/download/v3/VVNZRunner.skprx) | [github](https://github.com/GrapheneCt/VVNZRunner) |
+| VVNZRunner | GrapheneCt | v.3.1 | 0.0 MB | [download](https://github.com/GrapheneCt/VVNZRunner/releases/download/v3.1/VVNZRunner.skprx) | [github](https://github.com/GrapheneCt/VVNZRunner) |
 | vwmkdir | Buyukcaglar | v.1.1 | 0.0 MB | [download](https://github.com/Buyukcaglar/vwmkdir/releases/download/v1.1/vwmkdir.skprx) | [github](https://github.com/Buyukcaglar/vwmkdir) |
 | Wi-Fi Turbo | juanjsebgarcia | v.0.7.2 | 0.1 MB | [download](https://github.com/juanjsebgarcia/vita-turbo-wifi/releases/download/v0.7.2/wifiturbo.suprx) | [github](https://github.com/juanjsebgarcia/vita-turbo-wifi) |
 | YTRevive | HarommelRabbid | v.26-11-30 | 0.1 MB | [download](https://github.com/HarommelRabbid/YTRevive/releases/download/26-11-30/ytrevive.suprx) | [github](https://github.com/HarommelRabbid/YTRevive) |
@@ -4332,7 +4332,7 @@ what it was on the day the service went down.
 | Crow Country Vita Builder | xob0t | v.1.2 | 0.8 MB | [download](https://github.com/xob0t/crow-country-vita/releases/download/v1.2/crow-country-vita.zip) | [github](https://github.com/xob0t/crow-country-vita) |
 | cso-to-iso | CydVilla | v.1.1.0 | 11.7 MB | [download](https://github.com/CydVilla/cso-to-iso/releases/download/v1.1.0/cso2iso-windows-x86_64.zip) | [github](https://github.com/CydVilla/cso-to-iso) |
 | CsoKit | HAKAMIQ | v.0.6.6 | 31.0 MB | [download](https://github.com/HAKAMIQ/CsoKit/releases/download/v0.6.6/csokit-0.6.6-win-x64.zip) | [github](https://github.com/HAKAMIQ/CsoKit) |
-| EBOOT Studio | beckerd | v.1.2 | 2.6 MB | [download](https://github.com/beckerd/EBOOT-Studio/releases/download/v1.2/EBOOT-Studio-1.2.zip) | [github](https://github.com/beckerd/EBOOT-Studio) |
+| EBOOT Studio | beckerd | v.1.3 | 2.6 MB | [download](https://github.com/beckerd/EBOOT-Studio/releases/download/v1.3/EBOOT-Studio-1.3-macOS.zip) | [github](https://github.com/beckerd/EBOOT-Studio) |
 | GayMaker | LiEnby | v.1.7.7 | 22.1 MB | [download](https://github.com/LiEnby/GayMaker/releases/download/v1.7.7/GayMaker.1.7.7.zip) | [github](https://github.com/LiEnby/GayMaker) |
 | gba2psp | sahlberg | v.1.0 | 59.7 MB | [download](https://github.com/sahlberg/gba2psp/releases/download/v1.0/gba2psp-ui.zip) | [github](https://github.com/sahlberg/gba2psp) |
 | GcNetworkBackup | oestriot | v.1.9 | 0.4 MB | [download](https://github.com/oestriot/GcToolKit/releases/download/v1.9/GcNetworkBackup.exe) | [github](https://github.com/oestriot/GcToolKit) |

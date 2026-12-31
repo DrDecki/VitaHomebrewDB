@@ -1604,7 +1604,7 @@
         "data_size": "",
         "hash": "00e5d9a03152c691b753df4266edcbbd",
         "hash2": "",
-        "changelog": "- Windows support. Edit game titles, artwork, animated icons, and menu music, or convert up to five PS1 discs into one EBOOT.PBP\n- One portable Windows EXE. The runtime and media tools are included\n- File checks on both platforms",
+        "changelog": "- Added Windows support with one portable EXE\n- Added file checks on both platforms",
         "requirements": "",
         "trophies": "",
         "tags": "",

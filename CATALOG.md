@@ -33,7 +33,7 @@ Every entry, with the download it currently points at. The ones added since
 | Absorb Vita | psychomantium | v.1.23 | 15.3 MB | [download](https://github.com/psychomantium/absorb-vita/releases/download/v1.23/absorb_vita.vpk) | [github](https://github.com/psychomantium/absorb-vita) |
 | ABSvita | DarthTigerson | v.0.1.2 | 1.9 MB | [download](https://github.com/DarthTigerson/ABSvita/releases/download/v0.1.2/ABSvita.vpk) | [github](https://github.com/DarthTigerson/ABSvita) |
 | Abuse Vita | Rinnegatamante | v.0.8 | 7.2 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/651-Abuse.vpk) | [github](https://github.com/Rinnegatamante/abuse-vita) [psx-place.com](https://www.psx-place.com/threads/release-abuse-vita-abuse-sdl-port-for-psvita-pstv.33594/) |
-| ABYSS | Balder | v.2.1 | 162.9 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/1336-ABYSS.2.vpk) | [itch.io](https://balderdragonslayer.itch.io/abyss) |
+| ABYSS | Balder | v.3.0 | 305.1 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/1336-abyss-3.0.vpk) | [itch.io](https://balderdragonslayer.itch.io/abyss) |
 | AC-130 Spectre | Rawr78910 | v.1.0 | 4.2 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/vitadb2042-AC130Spectre_5.vpk) | [mrmanheadquarters.github.io](https://mrmanheadquarters.github.io/Vita-Vibecoded-Games/games/ac130-spectre.html) |
 | Accessory Mount Plugin | RT-Online | v.0.1.6 | 0.2 MB | [download](https://github.com/RT-Online/PSVSD_Accessory-Port-Plugin/releases/download/0.1.6/Accessory_Mount_Plugin_0.1.6.vpk) | [github](https://github.com/RT-Online/PSVSD_Accessory-Port-Plugin) |
 | AccountSwitcher | pendor | v.2.4 | 0.4 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/28-AccountSwitcher.vpk) | [wololo.net](http://wololo.net/talk/viewtopic.php?p=408201) |
@@ -68,7 +68,7 @@ Every entry, with the download it currently points at. The ones added since
 | Ambidextro (Rocroverss) | Rocroverss | v.1.0 | 23.3 MB | [download](https://github.com/Rocroverss/ambidextro-psvita/releases/download/v1.0/ambidextro.vpk) | [github](https://github.com/Rocroverss/ambidextro-psvita) |
 | Ambidextro (WolffsRoom) | WolffsRoom | v.0.1.0-beta.1 | 21.9 MB | [download](https://github.com/WolffsRoom/ambidextro-vita/releases/download/v0.1.0-beta.1/AmbidextroVita-v0.1.0-beta.1.vpk) | [github](https://github.com/WolffsRoom/ambidextro-vita) |
 | American McGee's Alice Vita | Anezium | v.2.0.6 | 4.6 MB | [download](https://github.com/Anezium/American-McGees-Alice-PSVita-Port/releases/download/v2.0.6/AmericanMcGeesAlice.vpk) | [github](https://github.com/Anezium/LookingGlass-PSVita) [github](https://github.com/Anezium/Alice-American-McGees-PSVita-Port) |
-| AmigaNexus | theheroGAC | v.1.05 | 7.2 MB | [download](https://github.com/theheroGAC/AmigaNexus/releases/download/1.05/AmigaNexus.vpk) | [github](https://github.com/theheroGAC/AmigaNexus) |
+| AmigaNexus | theheroGAC | v.1.06 | 7.2 MB | [download](https://github.com/theheroGAC/AmigaNexus/releases/download/1.06/AmigaNexus.vpk) | [github](https://github.com/theheroGAC/AmigaNexus) |
 | Amnesia: The Dark Descent | FridiNaTor1 | v.1.5 | 5.7 MB | [download](https://github.com/FridiNaTor1/HPL2-handyman/releases/download/1.5/Amnesia-Vita-01.50.vpk) | [github](https://github.com/FridiNaTor1/HPL2-handyman) |
 | An Untitled Story | JeffRuLz | v.1.0 | 44.3 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/412-AnUntitledStory.vpk) | [drive](https://drive.google.com/open?id=1WnmCXBQxEASaanJ0jX8fJoeK6NWbxTV7) [reddit.com](https://www.reddit.com/r/vitahacks/comments/abzr7c/release_an_untitled_story_gms_port/) |
 | Anarch Vita | sugardrenaline | v.1.1 | 0.8 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/1125-anarch.vpk) | [gitlab](https://gitlab.com/sugardrenaline/anarch/) |
@@ -277,7 +277,7 @@ Every entry, with the download it currently points at. The ones added since
 | Chronicle | sycorange | v.173 | 4.7 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/5218-chronicle-173.vpk) | [github](https://github.com/sycorange/Chronicle) |
 | Chuzzle Deluxe | creeperhat4-del | v.1.0.1 | 9.0 MB | [download](https://github.com/creeperhat4-del/chuzzledeluxe-popcaps-vita-port/releases/download/v1.0.1/chuzzle.vpk) | [github](https://github.com/creeperhat4-del/chuzzledeluxe-popcaps-vita-port) |
 | Circuit Dude | crait | v.2.6.6 | 14.8 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/626-CircuitDude.vpk) | [crait.net](http://www.crait.net/) |
-| Citizen Burger Disorder | dotGSC | v.0.79 | 13.3 MB | [download](https://github.com/dotGSC/cbd-vita/releases/download/0.79/cbd-vita.vpk) | [github](https://github.com/dotGSC/cbd-vita) |
+| Citizen Burger Disorder | dotGSC | v.0.80 | 13.6 MB | [download](https://github.com/dotGSC/cbd-vita/releases/download/0.80/cbd-vita.vpk) | [github](https://github.com/dotGSC/cbd-vita) |
 | Clash of Heroes | Cardas26 | v.1.1.0 | 2.3 MB | [download](https://github.com/Cardas26/psp2-mmcoh/releases/download/v1.1.0/mmcoh-diagnostics.vpk) | [github](https://github.com/Cardas26/psp2-mmcoh) |
 | Clasherball | Sungrand Studios | Demo | 77.3 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/1214-clasherball.vpk) | [itch.io](https://sungrandstudios.itch.io/clasherball) |
 | Class of '09 Native | TheSpasticGamer | v.0.28 | 3.0 MB | [download](https://github.com/TheSpasticGamer/Class-Of-09-Vita-Port/releases/download/Release/ClassOf09-Native-0.28-Installer.vpk) | [github](https://github.com/TheSpasticGamer/Class-Of-09-Vita-Port) |
@@ -303,7 +303,7 @@ Every entry, with the download it currently points at. The ones added since
 | Cosmo Enhanced | GITitdoneboi | v.0.5.3 | 46.9 MB | [download](https://github.com/GITitdoneboi/enhanced-cosmo/releases/download/v0.5.3/cosmo-v0.5.3-vita.vpk) | [github](https://github.com/GITitdoneboi/enhanced-cosmo) |
 | Costume Quest | ggdrn | v.1.0.1 | 1.0 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/CostumeQuestVita.vpk) | [github](https://github.com/ggdrn/CostumeQuestVita) |
 | Couch Commander | flloyd401-jpg | v.01.78 | 0.8 MB | [download](https://github.com/flloyd401-jpg/couch-commander-vita/releases/download/v01.78/CouchCommander-Vita.vpk) | [github](https://github.com/flloyd401-jpg/couch-commander-vita) |
-| CoverFlow Vita | Swaggheavyy | v.1.28 | 96.4 MB | [download](https://github.com/Swaggheavyy/CoverFlowVita/releases/download/v1.28/CoverFlowVita.vpk) | [github](https://github.com/Swaggheavyy/CoverFlowVita) |
+| CoverFlow Vita | Swaggheavyy | v.1.29 | 96.6 MB | [download](https://github.com/Swaggheavyy/CoverFlowVita/releases/download/v1.29/CoverFlowVita.vpk) | [github](https://github.com/Swaggheavyy/CoverFlowVita) |
 | Covid 19 Apocalypse | softwaregremlin | v.1.0 | 1.7 MB | [download](https://github.com/softwaregremlin/Covid-19-Apocalypse/releases/download/v1%2C0/covid19Apocalypse.vpk) | [github](https://github.com/softwaregremlin/Covid-19-Apocalypse) |
 | Crab Island | Aramallo | v.1.0 | 5.8 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/695-crabisland.vpk) | [kyuhen.customprotocol.com](https://kyuhen.customprotocol.com/en/submissions/crabisland/) |
 | Cradle Song Vita | Grimiku | v.0.98 | 121.2 MB | [download](https://github.com/Grimiku/Cradle-Song-Vita/releases/download/Latest/Cradle.Song.Vita-00.98.vpk) | [github](https://github.com/Grimiku/Cradle-Song-Vita) |
@@ -360,7 +360,7 @@ Every entry, with the download it currently points at. The ones added since
 | DDNet | ilopiko | v.1.0 | 51.6 MB | [download](https://github.com/ilopiko/ddnet-psvita/releases/download/v1.0/DDNet-PSVita-ilopiko.vpk) | [github](https://github.com/ilopiko/ddnet-psvita) |
 | de Blob | DR34M1FY | v.0.1.15 | 3.7 MB | [download](https://github.com/DR34M1FY/deblob-vita/releases/download/v0.1.15/de_blob_vita_v0.1.15.vpk) | [github](https://github.com/DR34M1FY/deblob-vita) |
 | De, shinde | firstbober | v.1.00 | 15.9 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/1198-deshinde.vpk) | — |
-| Dead Estate | Botarguirix | v.0.9.1 | 1.7 MB | [download](https://github.com/Botarguirix/DeadEstateVita/releases/download/v0.9.1/devita.vpk) | [github](https://github.com/Botarguirix/DeadEstateVita) |
+| Dead Estate | Botarguirix | v.0.9.2 | 1.7 MB | [download](https://github.com/Botarguirix/DeadEstateVita/releases/download/v0.9.2/devita.vpk) | [github](https://github.com/Botarguirix/DeadEstateVita) |
 | Dead Knight | rodentcat | v.1.0 | 2.7 MB | [download](https://github.com/rodentcat/deadknight-vita-port/releases/download/1.0/DeadKnight.VPK) | [github](https://github.com/rodentcat/deadknight-vita-port) |
 | Dead or Alive | RetroValou | v.1.0.1 | 4.3 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/dead-or-alive-1.0.1.vpk) | [github](https://github.com/RetroValou/daytona-arcade-recomp) [archive.org](https://archive.org/details/SegaModel2_PSVITA) |
 | Dead Space Vita | v-atamanenko | v.1.3 | 1.4 MB | [download](https://github.com/v-atamanenko/deadspace-vita/releases/download/v1.3/Dead.Space.v1.3.vpk) | [github](https://github.com/v-atamanenko/deadspace-vita) |
@@ -429,7 +429,7 @@ Every entry, with the download it currently points at. The ones added since
 | Dragon Ball Z: BT3 | arielxflores | v.1.3 | 5.8 MB | [download](https://github.com/arielxflores/Tenkaichi3Decomp-Vita/releases/download/v1.3/Tenkaichi3Decomp-Vita.vpk) | [github](https://github.com/arielxflores/Tenkaichi3Decomp-Vita) |
 | Dragon Ball Z: BT4 | manumastro & arielxflores | v.1.5.1 | 12.0 MB | [download](https://github.com/manumastro/DBZ-BT4-Tag-Team-Decomp-Vita/releases/download/v1.5.1/BT4-Vita.vpk) | [github](https://github.com/manumastro/DBZ-BT4-Tag-Team-Decomp-Vita) |
 | Dragon Ball Z: Infinite World | arielxflores | v.1.1 | 13.8 MB | [download](https://github.com/arielxflores/DBZ-Infinite-World-Vita/releases/download/v1.1/DBZ_Infinite_World_Vita.vpk) | [github](https://github.com/arielxflores/DBZ-Infinite-World-Vita) |
-| Dragon Quest | frangarcj | v.1.0.0-beta1 | 1.4 MB | [download](https://github.com/frangarcj/dq1_vita/releases/download/v1.0.0-beta1/DragonQuest.vpk) | [github](https://github.com/frangarcj/dq1_vita) |
+| Dragon Quest | frangarcj | v.1.0.0-beta2 | 1.4 MB | [download](https://github.com/frangarcj/dq1_vita/releases/download/v1.0.0-beta2/DragonQuest.vpk) | [github](https://github.com/frangarcj/dq1_vita) |
 | Dragon Quest IV | frangarcj | v.1.0.0 | 1.5 MB | [download](https://github.com/frangarcj/dqiv_vita/releases/download/v1.0.0/dqivn.vpk) | [github](https://github.com/frangarcj/dqiv_vita) |
 | Dragon Quest V | frangarcj | v.1.0.0 | 1.5 MB | [download](https://github.com/frangarcj/dqv_vita/releases/download/v1.0.0/dqvn.vpk) | [github](https://github.com/frangarcj/dqv_vita) |
 | Dragon Quest VI | frangarcj | v.1.0.0 | 1.6 MB | [download](https://github.com/frangarcj/dqvi_vita/releases/download/v1.0.0/dqvin.vpk) | [github](https://github.com/frangarcj/dqvi_vita) |
@@ -693,7 +693,7 @@ Every entry, with the download it currently points at. The ones added since
 | Hebdomad: Seven Vigils | 0x4d696e68 | v.1.1.0 | 2.1 MB | [download](https://github.com/0x4d696e68/Hebdomad/releases/download/v1.1.0/hebdomad.vpk) | [github](https://github.com/0x4d696e68/Hebdomad) |
 | Heboris-Vita | l0wigh | v.1.0.0-Vita | 12.7 MB | [download](https://github.com/l0wigh/Heboris-Vita/releases/download/v1.0.0-Vita/Heboris-Vita.vpk) | [github](https://github.com/l0wigh/Heboris-Vita) |
 | Helltaker | D3fau4 | v.1.1.0 | 108.1 MB | [download](https://github.com/D3fau4/Helltaker-switch/releases/download/1.1.0/Helltaker.PS.Vita.vpk) | [github](https://github.com/D3fau4/Helltaker-switch/releases) |
-| Hemaris | kandake.africa | v.0.4.0 | 4.9 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/5683-hemaris-0.4.0.vpk) | [tangled.org](https://tangled.org/kandake.africa/Hemaris) |
+| Hemaris | kandake.africa | v.0.4.1 | 4.9 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/5683-hemaris-0.4.1.vpk) | [tangled.org](https://tangled.org/kandake.africa/Hemaris) |
 | Hendoku | Kuni59 | v.0.1 | 1.9 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/130-sudokucpp.vpk) | [mediafire.com](http://www.mediafire.com/file/wu7ptl6t57wo5tl/SudokuCPP.rar) [gbatemp.net](https://gbatemp.net/threads/release-hendoku-sudoku-for-vita.437511/) |
 | Henkaku Enso 3.60 Installer | Team Molecule | v.1.1 | 0.1 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/288-enso.vpk) | [github](https://github.com/henkaku/enso) [enso.henkaku.xyz](https://enso.henkaku.xyz/) |
 | Henkaku Enso 3.65 Installer | Team Molecule & TheOfficialFloW | v.1.1 | 0.1 MB | [download](https://github.com/TheOfficialFloW/enso/releases/download/v1.1/enso.vpk) | [github](https://github.com/TheOfficialFloW/enso) |
@@ -914,7 +914,7 @@ Every entry, with the download it currently points at. The ones added since
 | MDK Vita | SuperVitaKDM | v.2.0.22 | 2.5 MB | [download](https://github.com/SuperVitaKDM/mdk-vita/releases/download/v2.0.22/MDK_Vita.vpk) | [github](https://github.com/SuperVitaKDM/mdk-vita) |
 | Media Importer | cnsldv | v.0.91 | 0.4 MB | [download](https://github.com/cnsldv/MediaImporter/releases/download/v0.91/MediaImporter.vpk) | [github](https://github.com/cnsldv/MediaImporter) [wololo.net](http://wololo.net/talk/viewtopic.php?p=418293) |
 | Mediocre Launcher | Swisha33 | v.19 | 2.2 MB | [download](https://github.com/Swisha33/MediocreLauncherVita/releases/download/build-19/MediocreLauncher.vpk) | [github](https://github.com/Swisha33/MediocreLauncherVita) |
-| Melee HD | CBOC-Vita | v.1.1 | 6.6 MB | [download](https://github.com/CBOC-Vita-Lab/melee-hd/releases/download/v1.1/Melee-HD-Vita.vpk) | [github](https://github.com/CBOC-Vita-Lab/melee-hd) |
+| Melee HD | CBOC-Vita | v.1.3 | 6.0 MB | [download](https://github.com/CBOC-Vita-Lab/melee-hd/releases/download/v1.3/Melee-HD-Vita.vpk) | [github](https://github.com/CBOC-Vita-Lab/melee-hd) |
 | memcardswap | NamelessGhoul0 | v.1.2 | 0.1 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/175-memcardswap.vpk) | — |
 | MemoryGame | JJH47E | v.1.0 | 0.7 MB | [download](https://github.com/JJH47E/MemoryGame/releases/download/1.0/MemoryGame1.0.vpk) | [github](https://github.com/JJH47E/MemoryGame) |
 | meritous | Rinnegatamante | v.1.2 | 1.4 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/411-meritous.vpk) | [github](https://github.com/Rinnegatamante/meritous-vita/) [psx-place.com](https://www.psx-place.com/threads/meritous.31996/) |
@@ -956,7 +956,7 @@ Every entry, with the download it currently points at. The ones added since
 | MLTactivator | MiraLaTijera & Draqen | FIX2 | 0.4 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/301-MLTactivatorFIX2.vpk) | [wololo.net](http://wololo.net/2017/08/14/mltactivator-activate-ps-vita-offline/) |
 | MMMerge Vita | sapouni | v.01.56 | 46.1 MB | [download](https://github.com/sapouni/MMMerge-Vita/releases/download/v01.56/MMMerge-Vita-01.56.vpk) | [github](https://github.com/sapouni/MMMerge-Vita) |
 | Mobility | Markus95 | v.1.0 | 20.2 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/722-Mobility.vpk) | — |
-| MODERNFLOW | Eurycake | v.0.6.6 | 14.1 MB | [download](https://github.com/Eurycake/Modernflow/releases/download/v0.6.6/modernflow_v0.6.6.vpk) | [github](https://github.com/Eurycake/Modernflow) |
+| MODERNFLOW | Eurycake | v.0.6.7 | 14.1 MB | [download](https://github.com/Eurycake/Modernflow/releases/download/v0.6.7/modernflow_v0.6.7.vpk) | [github](https://github.com/Eurycake/Modernflow) |
 | modoru | TheOfficialFloW | v.2.3 | 0.1 MB | [download](https://github.com/TheOfficialFloW/modoru/releases/download/v2.3/modoru.vpk) | [github](https://github.com/TheOfficialFloW/modoru) |
 | mofa-vita | ATSPwang618 & DeQxJ00 & SpriteLisen | v.1.23 | 6.4 MB | [download](https://github.com/ATSPwang618/mofa-vita/releases/download/1.23/mofa-vita-1.23.fixed.vpk) | [github](https://github.com/ATSPwang618/mofa-vita) |
 | Mog Vita | withLogic | v.1.0 | 2.3 MB | [download](https://github.com/withLogic/mog-vita/releases/download/v1.0/mog.vpk) | [github](https://github.com/withLogic/mog-vita) |
@@ -973,8 +973,8 @@ Every entry, with the download it currently points at. The ones added since
 | Moonlight Tailscale | polarco | v.0.1.8 | 3.0 MB | [download](https://github.com/polarco/moonlight-tailscale-vita/releases/download/v0.1.8/Moonlight-Tailscale-Vita-v0.1.8.vpk) | [github](https://github.com/polarco/moonlight-tailscale-vita) |
 | Mother 3 | BabaHalwa | v.2.3 | 25.4 MB | [download](https://github.com/BabaHalwa/Mother3-Vita/releases/download/v2.3/Mother-3-v2.3.vpk) | [github](https://github.com/BabaHalwa/Mother3-Vita) |
 | MOTHER Encore Vita | WolffsRoom | v.0.2b | 17.7 MB | [download](https://github.com/WolffsRoom/MotherEncore-PSVita/releases/download/v0.2b/MotherEncore-Vita-v0.2b.vpk) | [github](https://github.com/WolffsRoom/MotherEncore-PSVita) |
-| MotoRCR97 | PerfectDarkDD | v.0.26 | 3.1 MB | [download](https://github.com/PerfectDarkDD/MotoRCR97/releases/download/v0.26/MotoRCR97v0.26.vpk) | [github](https://github.com/PerfectDarkDD/MotoRCR97) |
-| Mount & Blade: Warband | ShadowKingPSV | v.2.0.1 | 8.0 MB | [download](https://github.com/ShadowKingPSV/warband-vita/releases/download/v2.0.1/warband.vpk) | [github](https://github.com/ShadowKingPSV/warband-vita) |
+| MotoRCR97 | PerfectDarkDD | v.0.33 | 3.1 MB | [download](https://github.com/PerfectDarkDD/MotoRCR97/releases/download/v0.33/MotoRCR97v0.33.vpk) | [github](https://github.com/PerfectDarkDD/MotoRCR97) |
+| Mount & Blade: Warband | ShadowKingPSV | v.2.0.2 | 8.0 MB | [download](https://github.com/ShadowKingPSV/warband-vita/releases/download/v2.0.2/warband.vpk) | [github](https://github.com/ShadowKingPSV/warband-vita) |
 | MSweep | Creckeryop | v.1.2.1 | 0.7 MB | [download](https://github.com/Creckeryop/MSweep/releases/download/v1.2.1/MSweep.vpk) | [github](https://github.com/Creckeryop/MSweep) [gbatemp.net](https://gbatemp.net/threads/release-msweep-simple-minesweeper-game-for-psvita.533165/) |
 | Muck | GooTube100 | v.0.1-beta | 163.7 MB | [download](https://github.com/GooTube100/Muck-Vita/releases/download/v0.1-beta/muck-2018.2.19f1-vita.vpk) | [github](https://github.com/GooTube100/Muck-Vita) |
 | Mugen Makai Disgaea Vita | yizhigai & SpriteLisen & KAAAsS | v.1.2 | 1.1 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/vitadb1821-MugenmakaiDisgaea.vpk) | [gitee.com](https://gitee.com/Moqi01/acrodea_runtime) |
@@ -1102,7 +1102,7 @@ Every entry, with the download it currently points at. The ones added since
 | OpenRCT2-CE Vita | technicaljicama | v.1 | 4.5 MB | [download](https://github.com/technicaljicama/OpenRCT2-CE/releases/download/vita-1/openrct2.vpk) | [github](https://github.com/technicaljicama/OpenRCT2-CE) |
 | OpenRCT2Vita | Paxrisen | v.1.1.0 | 7.9 MB | [download](https://github.com/Paxrisen/OpenRCT2Vita/releases/download/1.1.0/OpenRCT2Vita_v1.1.0.vpk) | [github](https://github.com/Paxrisen/OpenRCT2Vita) |
 | OpenSeason | InquisitionImplied | v.1.0 | 30.0 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/466-OpenSeason.vpk) | [twitter.com](https://twitter.com/Yoyogames28/status/1120550464121122816) |
-| OpenSK Vita | j-w-i | v.1.3.0 | 3.3 MB | [download](https://github.com/j-w-i/OpenSK-Vita/releases/download/v1.3.0/OpenSKVita-1.3.0.vpk) | [github](https://github.com/j-w-i/OpenSK-Vita) |
+| OpenSK Vita | j-w-i | v.1.4.0 | 3.4 MB | [download](https://github.com/j-w-i/OpenSK-Vita/releases/download/v1.4.0/OpenSKVita-1.4.0.vpk) | [github](https://github.com/j-w-i/OpenSK-Vita) |
 | OpenSKY | danderson57702-collab | v.beta 3 | 0.9 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/4856-opensky-beta3.vpk) | [github](https://github.com/danderson57702-collab/opensky) |
 | OpenSonic Vita | KiddRwxSsj | v.1.0.7 | 10.4 MB | [download](https://github.com/KiddRwxSsj/opensonic-vita/releases/download/1.0.7/opensonic-vita.vpk) | [github](https://github.com/KiddRwxSsj/opensonic-vita) |
 | OpenStallone | johnkeel105 | v.1.25 | 2.2 MB | [download](https://github.com/johnkeel105/OpenStallone/releases/download/v1.25/OpenStallone-1.25-vita.vpk) | [github](https://github.com/johnkeel105/OpenStallone) |
@@ -1126,7 +1126,7 @@ Every entry, with the download it currently points at. The ones added since
 | OutRun 2006: Coast 2 Coast | ianpc1 | v.1.1 | 6.1 MB | [download](https://github.com/ianpc1/outrun2006-vita/releases/download/v1.1/OutRun2006.vpk) | [github](https://github.com/ianpc1/outrun2006-vita) |
 | Overcome | Lapy055 | v.1.01 | 38.2 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/458-Overcome.vpk) | — |
 | Pac'N-Jump | heyjonanderson | v.0.9.4 | 1.1 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/4848-pac-n-jump-0.9.4.vpk) | [github](https://github.com/heyjonanderson/pacnjumpnative) |
-| PAC-GAL 1982 | figarocool | v.1.0.1 | 0.7 MB | [download](https://github.com/figarocool/Pac-Gal-Dos-PC-game-produced-by-J.-Jimenez-in-1982/releases/download/v1.0.1/PAC-GAL-PSVita.vpk) | [github](https://github.com/figarocool/Pac-Gal-Dos-PC-game-produced-by-J.-Jimenez-in-1982) |
+| PAC-GAL 1982 | figarocool | v.1.0.2 | 0.7 MB | [download](https://github.com/figarocool/Pac-Gal-Dos-PC-game-produced-by-J.-Jimenez-in-1982/releases/download/v1.0.2/PAC-GAL-PSVita.vpk) | [github](https://github.com/figarocool/Pac-Gal-Dos-PC-game-produced-by-J.-Jimenez-in-1982) |
 | Pac-man: Deadline | MRKane | v.1.0 | 67.9 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/PacManDeadline.vpk) | [itch.io](https://mrkane.itch.io/pac-man-deadline) |
 | Pacman CE DX Vita | mcallbosco | v.3 | 1.9 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/1409-pacmancedx.vpk) | [github](https://github.com/mcallbosco/pacman-cedx-vita) |
 | Pako Forever | PatnosDD | v.1.0.8 | 36.4 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/844-pako.vpk) | — |
@@ -1230,7 +1230,7 @@ Every entry, with the download it currently points at. The ones added since
 | Professor Layton: Lost Future HD Vita | Rinnegatamante | v.1.0 | 1.6 MB | [download](https://github.com/Rinnegatamante/layton3-vita/releases/download/v.1.0/layton3.vpk) | [github](https://github.com/Rinnegatamante/layton3-vita) |
 | Professor Layton: Pandora's Box HD Vita | Rinnegatamante | v.1.0 | 1.5 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/1152-layton2.vpk) | [github](https://github.com/Rinnegatamante/layton2-vita) |
 | Project Void | Akabane87 | v.0.1.0 | 40.3 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/95-projectvoid.vpk) | [wololo.net](http://wololo.net/2017/09/11/ps-vita-homebrew-release-project-void-0-1-0/) |
-| Project Zero | Anezium | v.2.1.0 | 11.1 MB | [download](https://github.com/Anezium/MikuPan-PSVita/releases/download/v2.1.0/Project-Zero-EU-25th.vpk) | [github](https://github.com/Anezium/MikuPan-PSVita) |
+| Project Zero | Anezium | v.2.2.0 | 11.1 MB | [download](https://github.com/Anezium/MikuPan-PSVita/releases/download/v2.2.0/Project-Zero-EU-25th.vpk) | [github](https://github.com/Anezium/MikuPan-PSVita) |
 | Project Zomboid | soymarc351-wq | v.1.0 | 0.7 MB | [download](https://github.com/soymarc351-wq/Project-Zomboid-Vita/releases/download/proyect_zomboitvita/zomboidvita.vpk) | [github](https://github.com/soymarc351-wq/Project-Zomboid-Vita) |
 | Protect the Earth | GlitcherOG | v.1.0 | 24.9 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/781-EarthProtect.vpk) | [itch.io](https://glitcherog.itch.io/protect-the-earth) |
 | Prototype Vita | Rinnegatamante | v.1.0 | 1.9 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/1092-Prototype.vpk) | [github](https://github.com/Rinnegatamante/prototype-vita) |
@@ -1345,7 +1345,7 @@ Every entry, with the download it currently points at. The ones added since
 | Return to Launcher | jimbob4000 | v.1.3.1 | 0.6 MB | [download](https://github.com/jimbob4000/Vita-Return-to-Launcher/releases/download/v1.3.1/ReturnToLauncher-1.3.1.vpk) | [github](https://github.com/jimbob4000/Vita-Return-to-Launcher) |
 | Return To The Roots | NathanKewley | v.0.1 | 6.0 MB | [download](https://github.com/NathanKewley/s25client-vita/releases/download/0.1/s25rttr.vpk) | [github](https://github.com/NathanKewley/s25client-vita) |
 | ReversMe | TheOfficialFloW | v.1.1 | 1.6 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/181-ReversMe.vpk) | [drive](https://drive.google.com/file/d/0B8d0Wy4mDFrGM0k0YW9Xd01qS2M/view) [wololo.net](http://wololo.net/talk/viewtopic.php?f=114&t=44128) |
-| Ridge Racer Slipstream | gmejia11 | v.1.0 | 2.2 MB | [download](https://github.com/gmejia11/ridgeracer_slipstream_vita/releases/download/v.1.0/ridgeracer_slipstream.vpk) | [github](https://github.com/gmejia11/ridgeracer_slipstream_vita) |
+| Ridge Racer Slipstream | gmejia11 | v.1.1 | 2.2 MB | [download](https://github.com/gmejia11/ridgeracer_slipstream_vita/releases/download/v.1.1/ridgeracer_slipstream.vpk) | [github](https://github.com/gmejia11/ridgeracer_slipstream_vita) |
 | Ridge Racer V Revival | kanikama0601 | v.1.00 | 1.4 MB | [download](https://github.com/kanikama0601/RidgeRacerV-Revival/releases/download/v1.00/RidgeRacerV-Revival-v1.00.vpk) | [github](https://github.com/kanikama0601/RidgeRacerV-Revival) |
 | RigelEngine Vita | Rinnegatamante | v.1.0 | 3.3 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/988-duke2.vpk) | [github](https://github.com/Rinnegatamante/RigelEngine) [psx-place.com](https://www.psx-place.com/threads/release-rigelengine-vita-enhanced-port-of-duke-nukem-ii-with-mods-support.38444/) |
 | rinCheat SE | Rinnegatamante | v.1.1 | 2.5 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/46-rinCheatSE.vpk) | [github](https://github.com/Rinnegatamante/rinCheat/tree/master/SE_module) [wololo.net](http://wololo.net/talk/viewtopic.php?f=116&t=48602) |
@@ -1375,7 +1375,7 @@ Every entry, with the download it currently points at. The ones added since
 | Rubik's Cube Solver | Anchitpatra | v.1.0 | 35.1 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/539-Rubiks_20cube_20solver.vpk) | — |
 | Ruby Interpreter | LiEnby | v.0.1 | 2.2 MB | [download](https://github.com/LiEnby/ruby-vita/releases/download/0.1/ruby.vpk) | [github](https://github.com/LiEnby/ruby-vita) |
 | RuffleLoader | KiddRwxSsj | v.1.0 | 2.5 MB | [download](https://github.com/KiddRwxSsj/ruffleloader/releases/download/1.0/RuffleLoader.vpk) | [github](https://github.com/KiddRwxSsj/ruffleloader) |
-| RuffleVita | ibrahim-dogan & Fancy2209 | v.1.4.0 | 9.3 MB | [download](https://github.com/ibrahim-dogan/vita-flash-emulator/releases/download/v1.4.0/rufflevita.vpk) | [github](https://github.com/ibrahim-dogan/vita-flash-emulator) |
+| RuffleVita | ibrahim-dogan & Fancy2209 | v.1.5.0 | 9.9 MB | [download](https://github.com/ibrahim-dogan/vita-flash-emulator/releases/download/v1.5.0/rufflevita.vpk) | [github](https://github.com/ibrahim-dogan/vita-flash-emulator) |
 | Rukavychka | Holy Pangolin & dos | v.1.0 | 25.6 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/1447-rukavychka-vita.vpk) | [gitlab](https://gitlab.com/HolyPangolin/rukavychka) [itch.io](https://holypangolin.itch.io/rukavychka) |
 | RuneScape | Brendonm17 | v.1.1.1 | 13.6 MB | [download](https://github.com/Brendonm17/rsc-c-vita/releases/download/v1.1.1/rsc-c-vita.vpk) | [github](https://github.com/Brendonm17/rsc-c-vita) |
 | Runescape 2 | me11yb3an | v.ita-v0.92a-test | 22.4 MB | [download](https://github.com/me11yb3an/Client3/releases/download/vita-v0.92a-test/rs244_v0.92a.vpk) | [github](https://github.com/me11yb3an/Client3) |
@@ -1442,7 +1442,7 @@ Every entry, with the download it currently points at. The ones added since
 | Ship of Harkinian Vita | Rinnegatamante | v.1.2 | 12.1 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/1276-soh.vpk) | [github](https://github.com/Rinnegatamante/Shipwright) [psx-place.com](https://www.psx-place.com/threads/release-ship-of-harkinian-vita.47750/) |
 | Shiromino | Tearnote | pre-v2 | 20.0 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/406-shiromino.vpk) | [github](https://github.com/Tearff/shiromino) [tetrisconcept.net](https://tetrisconcept.net/threads/shiromino-on-psvita.3745/) |
 | Shockolate | Northfear | v.0.8.2-vita.1 | 2.3 MB | [download](https://github.com/Northfear/systemshock-vita/releases/download/v0.8.2-vita.1/systemshock.vpk) | [github](https://github.com/Northfear/systemshock-vita) |
-| Shogun Showdown | Botarguirix | v.1.0.2 | 2.0 MB | [download](https://github.com/Botarguirix/ShogunShowdownVita/releases/download/v1.0.2/ShogunShowdownVita-1.0.2.vpk) | [github](https://github.com/Botarguirix/ShogunShowdownVita) |
+| Shogun Showdown | Botarguirix | v.1.0.3 | 2.1 MB | [download](https://github.com/Botarguirix/ShogunShowdownVita/releases/download/v1.0.3/ShogunShowdownVita-1.0.3.vpk) | [github](https://github.com/Botarguirix/ShogunShowdownVita) |
 | Shooter Space | MetalSyntax | v.1.1.0 | 1.4 MB | [download](https://github.com/MetalSyntax/Space-Shooter-Vita/releases/download/v1.1.0/ShooterSpace.vpk) | [github](https://github.com/MetalSyntax/Space-Shooter-Vita) |
 | ShotgunK2Vita | Botarguirix | v.1.0.2 | 0.9 MB | [download](https://github.com/Botarguirix/ShotgunK2Vita/releases/download/v1.0.2/ShotgunKing2Vita-steam.vpk) | [github](https://github.com/Botarguirix/ShotgunK2Vita) |
 | Shutdown Shortcut | luck | v.1.0 | 0.0 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/69-Shutdown.vpk) | — |
@@ -1507,8 +1507,8 @@ Every entry, with the download it currently points at. The ones added since
 | Sonic 2 Vita | SonicMastr | v.1.1.0 | 0.9 MB | [download](https://github.com/SonicMastr/Sonic-1-2-Vita/releases/download/1.1.0/Sonic2.vpk) | [github](https://github.com/SonicMastr/Sonic-1-2-Vita) |
 | Sonic 3 A.I.R. | MDashK & v-atamanenko & Rinnegatamante | beta-2 | 3.8 MB | [download](https://github.com/v-atamanenko/sonic3air/releases/download/beta-2/sonic3air-beta2.vpk) | [github](https://github.com/v-atamanenko/sonic3air) |
 | Sonic Advance 2 Redux Vita | MDashK | v.1.1.0 | 2.9 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/vitadb2263-sa2_redux_vita.vpk) | [github](https://github.com/MDashK/Sonic-Advance-2-Redux) |
-| Sonic Adventure | SaNch0sE | v.0.2.1 | 38.5 MB | [download](https://github.com/SaNch0sE/sonic-adventure/releases/download/v0.2.1/sonic-adventure-021.vpk) | [github](https://github.com/SaNch0sE/sonic-adventure) |
-| Sonic Adventure 2: Battle Definitive Edition Vita | Cool_Pain_6315 | v.0.9 | 31.0 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/vitadb2155-SA2BDE.vpk) | [github](https://github.com/CoolPain6315/SA2BDE) |
+| Sonic Adventure | SaNch0sE | v.0.4.0 | 39.6 MB | [download](https://github.com/SaNch0sE/sonic-adventure/releases/download/v0.4.0/sonic-adventure-040.vpk) | [github](https://github.com/SaNch0sE/sonic-adventure) |
+| Sonic Adventure 2: Battle Definitive Edition Vita | Cool_Pain_6315 | v.1.0.1 | 30.2 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/5643-sonic-adventure-2-battle-definitive-edit-1.0.1.vpk) | [github](https://github.com/CoolPain6315/SA2BDE) |
 | Sonic Adventure DX | Acer-2006 | v.0.02 | 3.5 MB | [download](https://github.com/Acer-2006/Sonic-Adventure-DX-PSVita-port/releases/download/pre_alpha/sadx_vita.vpk) | [github](https://github.com/Acer-2006/Sonic-Adventure-DX-PSVita-port) |
 | Sonic CD | Xeeynamo | v.2 | 0.8 MB | [download](https://github.com/Xeeynamo/Sonic-CD-11-Decompilation/releases/download/v2/SonicCD-xeeynamo-unofficial-v2.vpk) | [github](https://github.com/Xeeynamo/Sonic-CD-11-Decompilation) |
 | Sonic CD Redux | PupueStudios | v.1.0 | 2.1 MB | [download](https://github.com/PupueStudios/SCD-Vita-Redux/releases/download/v1.0/SonicCDRedux.vpk) | [github](https://github.com/PupueStudios/SCD-Vita-Redux) |
@@ -1545,7 +1545,7 @@ Every entry, with the download it currently points at. The ones added since
 | Splashdown | Tobic-99 | v.1 | 3.0 MB | [download](https://github.com/Tobic-99/splashdown/releases/download/v1/splashdown.vpk) | [github](https://github.com/Tobic-99/splashdown) |
 | Spotivita | klNuno | v.0.1.1 | 3.4 MB | [download](https://github.com/klNuno/spotivita/releases/download/v0.1.1/spotivita.vpk) | [github](https://github.com/klNuno/spotivita) |
 | Spy Mouse HD | myname24 | v.1.1 | 0.7 MB | [download](https://github.com/myname24/spymouse-vita/releases/download/V1.1/spymouse.vpk) | [github](https://github.com/myname24/spymouse-vita) |
-| Spyro Vita | ShayVD | v.1.2.2 | 4.0 MB | [download](https://github.com/ShayVD/spyro-vita/releases/download/v1.2.2/spyro-vita.vpk) | [github](https://github.com/ShayVD/spyro-vita) |
+| Spyro Vita | ShayVD | v.1.3.0 | 4.2 MB | [download](https://github.com/ShayVD/spyro-vita/releases/download/v1.3.0/spyro-vita.vpk) | [github](https://github.com/ShayVD/spyro-vita) |
 | Spyro: A Hero's Tail | positiveoctopus | v.1.0 | 6.2 MB | [download](https://github.com/positiveoctopus/Spyro-A-Hero-s-Tail---Vita/releases/download/v1.0/spyroaht.vpk) | [github](https://github.com/positiveoctopus/Spyro-A-Hero-s-Tail---Vita) |
 | Sqrxz 3 | Retroguru Team | v.1.05r | 1.4 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/614-SQRXZ0003.vpk) | [sqrxz.de](https://www.sqrxz.de/sqrxz-3/) |
 | Sqrxz 4 | Retroguru Team | v.1.02 | 0.8 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/615-SQRXZ0004.vpk) | [sqrxz.de](https://www.sqrxz.de/sqrxz-4/) |
@@ -1742,7 +1742,7 @@ Every entry, with the download it currently points at. The ones added since
 | TrophaxSE | LiEnby | v.1.5 | 0.2 MB | [download](https://git.silica.codes/Li/trophaxse/releases/download/v1.5/TrophaxSE.vpk) | [git.silica.codes](https://git.silica.codes/Li/trophaxse) |
 | Trophies Fixer | Yoti | v.1.1 | 0.3 MB | [download](https://github.com/Yoti/psv_trophfix/releases/download/v1.1/trophies_fixer.vpk) | [github](https://github.com/Yoti/psv_trophfix) |
 | Tropical Zone | VitaHEX-Games | v.0.1 | 68.0 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/602-Tropical_Zone.vpk) | — |
-| TSTO Vita (test build) | Thousandsum4452 | v.0.5.3-alpha | 1.7 MB | [download](https://github.com/Thousandsum4452/tsto-vita/releases/download/v0.5.3-alpha/tsto-vita.vpk) | [github](https://github.com/Thousandsum4452/tsto-vita) |
+| TSTO Vita (test build) | Thousandsum4452 | v.0.5.4-alpha | 1.9 MB | [download](https://github.com/Thousandsum4452/tsto-vita/releases/download/v0.5.4-alpha/tsto-vita.vpk) | [github](https://github.com/Thousandsum4452/tsto-vita) |
 | Tsukihime | OZZ0AB | v.1.07 | 3.0 MB | [download](https://github.com/OZZ0AB/tsukihime-vita/releases/download/v1.07/TsukihimeVita-01.07.vpk) | [github](https://github.com/OZZ0AB/tsukihime-vita) |
 | TSUKIHIME A piece of blue glass moon 540p | ATSPwang618 & SpriteLisen | v.0.16 | 14.5 MB | [download](https://github.com/ATSPwang618/tsik-vita/releases/download/0.16/tsuk-vita-0.16.vpk) | [github](https://github.com/ATSPwang618/tsik-vita) |
 | Tsukihime Plus Disc | OZZ0AB | v.1.02 | 3.0 MB | [download](https://github.com/OZZ0AB/tsukihime-plus-disc-vita/releases/download/v1.02/TsukihimePlusDiscVita-Release.vpk) | [github](https://github.com/OZZ0AB/tsukihime-plus-disc-vita) |
@@ -1909,7 +1909,7 @@ Every entry, with the download it currently points at. The ones added since
 | VitaDB Downloader | Rinnegatamante | v.2.9 | 3.3 MB | [download](https://github.com/Rinnegatamante/VitaDB-Downloader/releases/download/v.2.9/VitaDB.vpk) | [github](https://github.com/Rinnegatamante/VitaDB-Downloader) |
 | VitaDeck | josephinoo | v.0.0.1 | 7.3 MB | [download](https://github.com/josephinoo/vitaDeck/releases/download/v0.0.1/vita_deck.vpk) | [github](https://github.com/josephinoo/vitaDeck) |
 | VitaDeploy | SKGleba | v.1.2.3 | 2.0 MB | [download](https://github.com/SKGleba/VitaDeploy/releases/download/v1.2.3/VitaDeploy.vpk) | [github](https://github.com/SKGleba/VitaDeploy) |
-| VitAdhoc | CBOC-Vita | v.2.0.5 | 15.4 MB | [download](https://github.com/CBOC-Vita-Lab/vitadhoc/releases/download/v2.0.5/VitAdhoc.vpk) | [github](https://github.com/CBOC-Vita-Lab/vitadhoc) |
+| VitAdhoc | CBOC-Vita | v.2.0.6 | 15.4 MB | [download](https://github.com/CBOC-Vita-Lab/vitadhoc/releases/download/v2.0.6/VitAdhoc.vpk) | [github](https://github.com/CBOC-Vita-Lab/vitadhoc) |
 | VitaDL | Voxel | v.0.1 | 0.1 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/180-VitaDL.vpk) | [github](https://github.com/Voxel9/VitaDL) |
 | VitaDoctor | theheroGAC | v.1.03 | 0.3 MB | [download](https://github.com/theheroGAC/VitaDoctor/releases/download/1.03/VitaDoctor.vpk) | [github](https://github.com/theheroGAC/VitaDoctor) |
 | VitaDrive | v-man92-commits | v.0.1 | 0.1 MB | [download](https://github.com/v-man92-commits/VitaDrive/releases/download/0.1/VitaDrive.vpk) | [github](https://github.com/v-man92-commits/VitaDrive) |
@@ -1995,7 +1995,7 @@ Every entry, with the download it currently points at. The ones added since
 | VitaTransfer | vusalif | v.1 | 0.2 MB | [download](https://github.com/vusalif/VitaTransfer/releases/download/1/VitaTransfer.vpk) | [github](https://github.com/vusalif/VitaTransfer) |
 | VitaTrophy | Catchuru Preto | v.0.3.0 | 2.3 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/vitadb1936-VitaTrophy.vpk) | [git.confessoque.com](https://git.confessoque.com/Catchuru/VitaTrophy) |
 | VitaTTS | Senty3kat | v.2.40 | 17.4 MB | [download](https://github.com/Senty3kat/VitaTTS/releases/download/v2.40/VitaTTS-v2.40.vpk) | [github](https://github.com/Senty3kat/VitaTTS) |
-| VitaTube | DIGP1 | v.2.5.0 | 7.4 MB | [download](https://github.com/DIGP1/VitaTube/releases/download/v2.5.0/VitaTube.vpk) | [github](https://github.com/DIGP1/VitaTube) |
+| VitaTube | DIGP1 | v.2.5.1 | 7.8 MB | [download](https://github.com/DIGP1/VitaTube/releases/download/v2.5.1/VitaTube.vpk) | [github](https://github.com/DIGP1/VitaTube) |
 | VitaTweakBox | BMK-Studio | v.3.1 | 42.8 MB | [download](https://github.com/BMK-Studio/VitaTweakBox/releases/download/3.1/VTBX00001-03.10-VitaTweakBox.vpk) | [github](https://github.com/bmk-studio/vitatweakbox) |
 | VitaTwitch | Dexlei | v.1.41 | 2.7 MB | [download](https://github.com/Dexlei/VitaTwitch/releases/download/v1.41/VitaTwitch-1.41.vpk) | [github](https://github.com/Dexlei/VitaTwitch) |
 | VitaU2 | badgerfromhell | v.0.92.3 | 7.0 MB | [download](https://github.com/badgerfromhell/VitaU2/releases/download/v0.92.3/VitaU2-0.92.3.vpk) | [github](https://github.com/badgerfromhell/VitaU2) |
@@ -2052,7 +2052,7 @@ Every entry, with the download it currently points at. The ones added since
 | Wipeout Rewrite Vita | Rinnegatamante | v.1.3 | 1.3 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/1116-Wipeout.vpk) | [github](https://github.com/Rinnegatamante/wipeout-rewrite) |
 | Wizard Wizard | Crateboy & JeffRuLz345 | v.1.0 | 10.5 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/408-WizardWizard.vpk) | — |
 | Wolfenstein RPG Vita | Rinnegatamante | v.1.0 | 2.1 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/1268-WOLFENRPG.vpk) | [github](https://github.com/Rinnegatamante/WolfensteinRPG-RE) [psx-place.com](https://www.psx-place.com/threads/release-wolfenstein-rpg-vita.47380/) |
-| Wolff's Store | WolffsRoom | v.1.3.36 | 11.6 MB | [download](https://github.com/WolffsRoom/WolffsStore/releases/download/v1.3.36/WolffsStore.vpk) | [github](https://github.com/WolffsRoom/WolffsStore) |
+| Wolff's Store | WolffsRoom | v.1.3.37 | 11.6 MB | [download](https://github.com/WolffsRoom/WolffsStore/releases/download/v1.3.37/WolffsStore.vpk) | [github](https://github.com/WolffsRoom/WolffsStore) |
 | Wonder Boy: The Dragon's Trap | Cynostial | v.0.35-rc1 | 9.5 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/wonder-boy-the-dragon-s-trap-0.35-rc1.vpk) | [github](https://github.com/cynostial/wonderboy-vita) |
 | Wonky Adventures | stacksta | v.1.0 | 7.9 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/691-wonkeyadventures.vpk) | [kyuhen.customprotocol.com](https://kyuhen.customprotocol.com/en/submissions/wonkyadventure) |
 | WoozyLLM | LuckyI13I | v.0.1P-fix1 | 0.8 MB | [download](https://github.com/LuckyI13I/WoozyLLM/releases/download/v0.1P-fix1/WoozyLLM.vpk) | [github](https://github.com/LuckyI13I/WoozyLLM) |
@@ -2117,7 +2117,7 @@ Every entry, with the download it currently points at. The ones added since
 | Zombiewood | krisskash | v.1.0.0 | 0.9 MB | [download](https://github.com/krisskash/zombiewood-vita/releases/download/v1.0.0/zombiewood-v1.0.0.vpk) | [github](https://github.com/krisskash/zombiewood-vita) |
 | Zone of the Enders | SaNch0sE | v.1.0.0 | 3.5 MB | [download](https://github.com/SaNch0sE/zote-vita-recomp/releases/download/v1.0.0/zone-of-the-enders-1.0.0.vpk) | [github](https://github.com/SaNch0sE/zote-vita-recomp) |
 | ZXVita | ammeir | v.1.2.0 | 1.3 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/478-zxvita.vpk) | — |
-| Čeština pro PS Vita | radimovotajemno | v.1.1 | 0.7 MB | [download](https://github.com/radimovotajemno/cestina-ps-vita/releases/download/v1.1/cestina-vita.vpk) | [github](https://github.com/radimovotajemno/cestina-ps-vita) |
+| Čeština pro PS Vita | radimovotajemno | v.1.2 | 0.8 MB | [download](https://github.com/radimovotajemno/cestina-ps-vita/releases/download/v1.2/cestina-vita.vpk) | [github](https://github.com/radimovotajemno/cestina-ps-vita) |
 | ★RealPackage Installer | LiEnby | v.1.4 | 2.5 MB | [download](https://github.com/LiEnby/real-package-installer/releases/download/1.4/real_package_installer.vpk) | [github](https://github.com/LiEnby/real-package-installer) |
 | 云音 | ATSPwang618 & Sprite Lisen | v.1.10 | 19.1 MB | [download](https://github.com/ATSPwang618/YUNYIN/releases/download/v1.10/yunyin-main.vpk) | [github](https://github.com/ATSPwang618/YUNYIN) |
 | TrophyDumper | LiEnby | v.1.1 | 0.1 MB | [download](https://git.silica.codes/Li/trophydumper/releases/download/v1.1/TrophyDumper.vpk) | [git.silica.codes](https://git.silica.codes/Li/trophydumper) |
@@ -2144,7 +2144,7 @@ Every entry, with the download it currently points at. The ones added since
 | BrownNoise | Rinnegatamante | v.1.0 | 0.0 MB | [download](https://drdecki.github.io/VitaHomebrewDB/mirror/BrownNoise.suprx) | [github](https://github.com/Rinnegatamante/BrownNoise/) [wololo.net](http://wololo.net/talk/viewtopic.php?f=116&t=48117) |
 | ButtonSwap | Scorpeg | v.0.2 | 0.0 MB | [download](https://github.com/Scorpeg/Button-Swap/releases/download/v0.02/buttonswap.suprx) | — |
 | c0ck blocker | qwikrazor87 | v.1.1 | 0.1 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/66-c0ckblockervita.7z) | — |
-| CapUnlocker | GrapheneCt | v.1.4 | 0.0 MB | [download](https://github.com/GrapheneCt/CapUnlocker/releases/download/v1.4/CapUnlocker.skprx) | [github](https://github.com/GrapheneCt/CapUnlocker) |
+| CapUnlocker | GrapheneCt | v.1.5 | 0.0 MB | [download](https://github.com/GrapheneCt/CapUnlocker/releases/download/v1.5/CapUnlocker.skprx) | [github](https://github.com/GrapheneCt/CapUnlocker) |
 | Combo Peel | Retroaria | v.1.1 | 0.0 MB | [download](https://github.com/Retroaria/combo-peel-vita/releases/download/v1.1/combo_peel.skprx) | [github](https://github.com/Retroaria/combo-peel-vita) |
 | CPU Tweaks | devnoname120 | v.2.0.1 | 0.0 MB | [download](https://github.com/devnoname120/vita_cpu_tweaks/releases/download/v2.0.1/cpu_tweaks.skprx) | [github](https://github.com/devnoname120/vita_cpu_tweaks) |
 | Custom Warning | TheOfficialFloW | v.3 | 0.0 MB | [download](https://github.com/TheOfficialFloW/VitaTweaks/releases/download/CustomWarning/custom_warning.suprx) | [github](https://github.com/TheOfficialFloW/VitaTweaks) |
@@ -2333,7 +2333,7 @@ Every entry, with the download it currently points at. The ones added since
 | VolLightbarCtrlWithDS4 | CallmeBK | v.1.3 | 0.0 MB | [download](https://github.com/CallmeBK/VolLightbarCtrlWithDS4/releases/download/v1.3/VolLightbarCtrlWithDS4.skprx) | [github](https://github.com/CallmeBK/VolLightbarCtrlWithDS4) |
 | vshPatch | LiEnby | v.1.0 | 0.0 MB | [download](https://git.silica.codes/Li/vshPatch/releases/download/v1.0/vshPatch.skprx) | [github](https://github.com/LiEnby/vshPatch) |
 | vtatheme | Slyfalco | v.1.7.1 | 0.1 MB | [download](https://github.com/Slyfalco/vtatheme/releases/download/v1.7.1/vtatheme.suprx) | [github](https://github.com/Slyfalco/vtatheme) |
-| VVNZRunner | GrapheneCt | v.3 | 0.0 MB | [download](https://github.com/GrapheneCt/VVNZRunner/releases/download/v3/VVNZRunner.skprx) | [github](https://github.com/GrapheneCt/VVNZRunner) |
+| VVNZRunner | GrapheneCt | v.3.1 | 0.0 MB | [download](https://github.com/GrapheneCt/VVNZRunner/releases/download/v3.1/VVNZRunner.skprx) | [github](https://github.com/GrapheneCt/VVNZRunner) |
 | vwmkdir | Buyukcaglar | v.1.1 | 0.0 MB | [download](https://github.com/Buyukcaglar/vwmkdir/releases/download/v1.1/vwmkdir.skprx) | [github](https://github.com/Buyukcaglar/vwmkdir) |
 | Walk | pathway27 | v.1.0 | 0.0 MB | [download](https://github.com/pathway27/walk/releases/download/v0.1/walk.suprx) | [kyuhen.customprotocol.com](https://kyuhen.customprotocol.com/en/submissions/walk) |
 | Watermark Disabler | rereprep | v.1.0 | 0.0 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror/225-watermarkdisablervita.7z) | — |
@@ -5596,7 +5596,7 @@ Every entry, with the download it currently points at. The ones added since
 | Crow Country Vita Builder | xob0t | v.1.2 | 0.8 MB | [download](https://github.com/xob0t/crow-country-vita/releases/download/v1.2/crow-country-vita.zip) | [github](https://github.com/xob0t/crow-country-vita) |
 | cso-to-iso | CydVilla | v.1.1.0 | 11.7 MB | [download](https://github.com/CydVilla/cso-to-iso/releases/download/v1.1.0/cso2iso-windows-x86_64.zip) | [github](https://github.com/CydVilla/cso-to-iso) |
 | CsoKit | HAKAMIQ | v.0.6.6 | 31.0 MB | [download](https://github.com/HAKAMIQ/CsoKit/releases/download/v0.6.6/csokit-0.6.6-win-x64.zip) | [github](https://github.com/HAKAMIQ/CsoKit) |
-| EBOOT Studio | beckerd | v.1.2 | 2.6 MB | [download](https://github.com/beckerd/EBOOT-Studio/releases/download/v1.2/EBOOT-Studio-1.2.zip) | [github](https://github.com/beckerd/EBOOT-Studio) |
+| EBOOT Studio | beckerd | v.1.3 | 2.6 MB | [download](https://github.com/beckerd/EBOOT-Studio/releases/download/v1.3/EBOOT-Studio-1.3-macOS.zip) | [github](https://github.com/beckerd/EBOOT-Studio) |
 | Fake-08-Builder | DRok17 | v.1.0 | 0.5 MB | [download](https://github.com/DRok17/Fake-08-Builder/releases/download/v1.0/Fake08-Builder-v.1.0.zip) | [github](https://github.com/DRok17/Fake-08-Builder) |
 | GayMaker | LiEnby | v.1.7.7 | 22.1 MB | [download](https://github.com/LiEnby/GayMaker/releases/download/v1.7.7/GayMaker.1.7.7.zip) | [github](https://github.com/LiEnby/GayMaker) |
 | gba2psp | sahlberg | v.1.0 | 59.7 MB | [download](https://github.com/sahlberg/gba2psp/releases/download/v1.0/gba2psp-ui.zip) | [github](https://github.com/sahlberg/gba2psp) |
@@ -5672,4 +5672,4 @@ Every entry, with the download it currently points at. The ones added since
 | VitaTheme | jotadev27 | v.1.2.0 | 96.8 MB | [download](https://github.com/jotadev27/VitaTheme/releases/download/v1.2.0/VitaTheme-1.2.0-Windows-x64-Portable.exe) | [github](https://github.com/jotadev27/VitaTheme) |
 | VitaTheme Architect | Slyfalco | v.4.1 | 23.3 MB | [download](https://github.com/Slyfalco/Vita-Theme-Architect/releases/download/v4.1/vitaThemeArchitect-windows-x64-standard.zip) | [github](https://github.com/Slyfalco/Vita-Theme-Architect) |
 
-5649 entries, 63.7 GB in total.
+5649 entries, 63.8 GB in total.
