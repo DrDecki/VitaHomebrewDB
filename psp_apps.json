@@ -2326,9 +2326,9 @@
         "source": "https://github.com/PSP-Arkfive/ARK-5",
         "release_page": "https://github.com/PSP-Arkfive/ARK-5/releases",
         "trailer": "",
-        "size": "354206",
+        "size": "354202",
         "data_size": "0",
-        "hash": "3699292c9cdcad61a59e2037ede122dd",
+        "hash": "7e9587cd365dd7e38ea05ca658874f9e",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "",
@@ -2337,7 +2337,7 @@
         "url": "https://github.com/PSP-Arkfive/ARK-5/releases/download/latest/ARK-5.zip",
         "data": "",
         "added": "2026-11-24T20:26:11Z",
-        "updated": "2026-12-31T06:59:14Z"
+        "updated": "2026-12-31T23:48:14Z"
     },
     {
         "name": "BetterBright",
