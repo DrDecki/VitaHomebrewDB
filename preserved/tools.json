@@ -2160,7 +2160,7 @@
     },
     {
         "name": "Vita3K",
-        "version": "Nightly 2026-12-31",
+        "version": "Nightly 2027-01-01",
         "author": "Vita3K",
         "description": "Experimental PS Vita emulator for Windows, Linux, macOS and Android.",
         "id": "5616",
@@ -2172,9 +2172,9 @@
         "source": "https://github.com/Vita3K/Vita3K",
         "release_page": "https://github.com/Vita3K/Vita3K/releases",
         "trailer": "",
-        "size": "38451993",
+        "size": "38452453",
         "data_size": "",
-        "hash": "c8e67ae3b6a1d31f68c24fb4f059bb33",
+        "hash": "6c728e8868387d941dbfa3b8876a436d",
         "hash2": "",
         "changelog": "- First Release",
         "requirements": "",
@@ -2182,6 +2182,6 @@
         "tags": "",
         "url": "https://github.com/Vita3K/Vita3K/releases/download/continuous/windows-latest.zip",
         "added": "2026-12-22T15:43:21Z",
-        "updated": "2026-12-31T23:49:14Z"
+        "updated": "2027-01-01T07:24:27Z"
     }
 ]

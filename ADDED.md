@@ -506,7 +506,7 @@ what it was on the day the service went down.
 | Naruto Shippuden: Ultimate Ninja Storm 2 | Kruvyy | v.1.1.0 | 14.8 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/mirror-2/1819-naruto-shippuden-ultimate-ninja-storm-2-1.1.0.vpk) | [github](https://github.com/Kruvyy/naruto-storm2-vita) |
 | Nasi Lemak Rivals | august-missile0 | v.0.2.0 | 5.5 MB | [download](https://github.com/august-missile0/nasi-lemak-rivals-psvita/releases/download/v0.2.0/NasiLemakRivals-v0.2.0.vpk) | [github](https://github.com/august-missile0/nasi-lemak-rivals-psvita) |
 | Nativ Sync | TheLostPantheon | v.0.1.0 | 0.4 MB | [download](https://github.com/TheLostPantheon/nativ-sync/releases/download/v0.1.0/nativ_sync.vpk) | [github](https://github.com/TheLostPantheon/nativ-sync) |
-| Nazi Zombies: Portable | NZP Team | Nightly 2026-12-24 | 2.8 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/nzportable-vita.vpk) | [github](https://github.com/nzp-team/nzportable) |
+| Nazi Zombies: Portable | NZP Team | Nightly 2027-01-01 | 2.8 MB | [download](https://github.com/DrDecki/VitaHomebrewDB/releases/download/nightly/nzportable-vita.vpk) | [github](https://github.com/nzp-team/nzportable) |
 | NBA JAM HD | gmejia11 | v.1.0 | 1.9 MB | [download](https://github.com/gmejia11/nba-jam-hd/releases/download/v1.0/NBA-JAM-HD-v1.0.vpk) | [github](https://github.com/gmejia11/nba-jam-hd) |
 | NBA Street Showdown | vitarchy | v.1.0 | 17.8 MB | [download](https://github.com/vitarchy/nba-street-showdown-vita/releases/download/v1.0/nba-street-showdown-vita-1.0.vpk) | [github](https://github.com/vitarchy/nba-street-showdown-vita) |
 | NBA Street Vol. 2 | vitarchy | v.1.0 | 5.5 MB | [download](https://github.com/vitarchy/nba-street-v2-xbox-vita/releases/download/v1.0/nba-street-v2-xbox-vita-1.0.vpk) | [github](https://github.com/vitarchy/nba-street-v2-xbox-vita) |
@@ -1057,7 +1057,7 @@ what it was on the day the service went down.
 | VitaUSBStream | BMK-Studio | v.1.4 | 0.7 MB | [download](https://github.com/BMK-Studio/VitaUSBStream/releases/download/1.4/VUSC00001-01.40-VitaUSBStream.vpk) | [github](https://github.com/bmk-studio/vitausbstream) |
 | vitaVoyagerSP | crylessengine | v.1.1 | 3.4 MB | [download](https://github.com/crylessengine/vitaVoyagerSP/releases/download/v1.1/vitaVoyagerSP.vpk) | [github](https://github.com/crylessengine/vitaVoyagerSP) |
 | VitaWave (SadXresto) | SadXresto | v.1.0.0 | 4.1 MB | [download](https://github.com/SadXresto/VitaWave/releases/download/v1.0.0/VitaWave.vpk) | [github](https://github.com/SadXresto/VitaWave) |
-| VitaWoW | drugpilled | v.1.0 | 24.8 MB | [download](https://github.com/drugpilled/VitaWoW/releases/download/nightly/VitaWoW.vpk) | [github](https://github.com/drugpilled/VitaWoW) |
+| VitaWoW | drugpilled | v.1.0 | 24.9 MB | [download](https://github.com/drugpilled/VitaWoW/releases/download/nightly/VitaWoW.vpk) | [github](https://github.com/drugpilled/VitaWoW) |
 | VitaXMB | dekiller82 | v.1.11.0 | 11.8 MB | [download](https://github.com/dekiller82/VitaXMB/releases/download/v1.11.0/VitaXMB-v1.11.0.vpk) | [github](https://github.com/dekiller82/VitaXMB) |
 | VitDirStat | liambsulliva | v.1.1.0 | 4.4 MB | [download](https://github.com/liambsulliva/vitdirstat/releases/download/v1.1.0/vitdirstat-v1.1.0.vpk) | [github](https://github.com/liambsulliva/vitdirstat) |
 | Vitesin | isage | v.1.1 | 0.6 MB | [download](https://github.com/isage/vitesin/releases/download/v1.1/vitesin.vpk) | [github](https://github.com/isage/vitesin) |
@@ -2677,7 +2677,7 @@ what it was on the day the service went down.
 | Native32PSP | wxwxwz | v.1.0 | 5.6 MB | [download](https://archive.org/download/native32psp/Native32PSP-20260920.zip) | [archive.org](https://archive.org/details/native32psp) |
 | Nav'Assault | Clode666 | v.1.0 | 2.8 MB | [download](https://archive.org/download/nav-assault.-7z/NavAssault.zip) | [archive.org](https://archive.org/details/nav-assault.-7z) |
 | Navesound | Kiketoreador | v.1.0 | 6.5 MB | [download](https://archive.org/download/navesound.-7z/Navesound.zip) | [archive.org](https://archive.org/details/navesound.-7z) |
-| Nazi Zombies Portable: Reboot | NZP Team | Nightly 2026-12-24 | 69.8 MB | [download](https://github.com/nzp-team/nzportable/releases/download/nightly/nzportable-psp.zip) | [github](https://github.com/nzp-team/nzportable) |
+| Nazi Zombies Portable: Reboot | NZP Team | Nightly 2027-01-01 | 69.8 MB | [download](https://github.com/nzp-team/nzportable/releases/download/nightly/nzportable-psp.zip) | [github](https://github.com/nzp-team/nzportable) |
 | NCDZPSP | theelf | v.1.0 | 2.2 MB | [download](https://archive.org/download/ngcdz-theelf.7z/ngcdz-theelf.zip) | [archive.org](https://archive.org/details/ngcdz-theelf.7z) |
 | NCDZPSP [Adhoc] | NJ, AhMan | v.2.2.1a | 0.3 MB | [download](https://archive.org/download/ncdzpsp_2.2.1a_adhoc_for_3x/ncdzpsp_2.2.1a_adhoc_for_slim.zip) | [archive.org](https://archive.org/details/ncdzpsp_2.2.1a_adhoc_for_3x) |
 | NCES | MotoLegacy | v.1.0 | 0.6 MB | [download](https://archive.org/download/nces.-7z/NCES.zip) | [archive.org](https://archive.org/details/nces.-7z) |
@@ -4393,7 +4393,7 @@ what it was on the day the service went down.
 | Vita Save Decryptor | Johnzx07 | v.0.3.1 | 52.1 MB | [download](https://github.com/Johnzx07/vita-save-decryptor/releases/download/v0.3.1-native/VitaSaveDecryptor.exe) | [github](https://github.com/Johnzx07/vita-save-decryptor) |
 | Vita Screen | marcellomassardo-collab | v.2.0 | 1.7 MB | [download](https://github.com/marcellomassardo-collab/vita-pc/releases/download/v2.0/vita-pc-windows.zip) | [github](https://github.com/marcellomassardo-collab/vita-pc) |
 | vita2ctf | rodrigorod | v.0.2.1 | 2.0 MB | [download](https://github.com/rodrigorod/vita2ctf/releases/download/v0.2.1/vita2ctf-v0.2.1-windows-amd64.zip) | [github](https://github.com/rodrigorod/vita2ctf) |
-| Vita3K | Vita3K | Nightly 2026-12-31 | 36.7 MB | [download](https://github.com/Vita3K/Vita3K/releases/download/continuous/windows-latest.zip) | [github](https://github.com/Vita3K/Vita3K) |
+| Vita3K | Vita3K | Nightly 2027-01-01 | 36.7 MB | [download](https://github.com/Vita3K/Vita3K/releases/download/continuous/windows-latest.zip) | [github](https://github.com/Vita3K/Vita3K) |
 | VitaSync | jotadev27 | v.3.0 | 17.4 MB | [download](https://github.com/jotadev27/VitaSync/releases/download/v3.0/VitaSync-Setup.exe) | [github](https://github.com/jotadev27/VitaSync) |
 | VitaTheme | jotadev27 | v.1.2.0 | 96.8 MB | [download](https://github.com/jotadev27/VitaTheme/releases/download/v1.2.0/VitaTheme-1.2.0-Windows-x64-Portable.exe) | [github](https://github.com/jotadev27/VitaTheme) |
 | VitaTheme Architect | Slyfalco | v.4.1 | 23.3 MB | [download](https://github.com/Slyfalco/Vita-Theme-Architect/releases/download/v4.1/vitaThemeArchitect-windows-x64-standard.zip) | [github](https://github.com/Slyfalco/Vita-Theme-Architect) |
