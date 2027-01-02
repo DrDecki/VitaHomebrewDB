@@ -1224,7 +1224,7 @@
     },
     {
         "name": "ATRACTool-Reloaded",
-        "version": "v.1.53.2620.913",
+        "version": "v.1.54.2720.101",
         "author": "XyLe-GBP",
         "description": "Converts ATRAC3, ATRAC3plus and ATRAC9 audio.",
         "id": "5571",
@@ -1236,17 +1236,17 @@
         "source": "https://github.com/XyLe-GBP/ATRACTool-Reloaded",
         "release_page": "https://github.com/XyLe-GBP/ATRACTool-Reloaded/releases",
         "trailer": "",
-        "size": "24753594",
+        "size": "12565904",
         "data_size": "",
-        "hash": "fb848c35bb29149ec01dfc5bc2febabf",
+        "hash": "4a7f55ea09c20f94595feaed739587bf",
         "hash2": "",
-        "changelog": "- Added MiniDisc support (SP, LP2, LP4)",
+        "changelog": "- Added a playlist feature. Now supports continuous playback of AEA, OMA, WAV, FLAC, DSF, and uncompressed DFF files\n- Added support for creating, editing, and saving playlists (.atplaylist), as well as batch exporting to WAV\n- Added support for album art display, seek operations, repeat playback, output device selection, and background image customization\n- Added dedicated conversion features from WAV, FLAC, and DSD to MiniDisc SP (ATRAC1) and Walkman ATRAC3plus (352 kbps)\n- You can now download and update FFmpeg directly from within the application",
         "requirements": "",
         "trophies": "",
         "tags": "",
-        "url": "https://github.com/XyLe-GBP/ATRACTool-Reloaded/releases/download/v1.53.2620.913/ATRACTool-Rel-Portable.zip",
+        "url": "https://github.com/XyLe-GBP/ATRACTool-Reloaded/releases/download/v1.54.2720.101/ATRACTool-Rel-Portable.zip",
         "added": "2026-12-22T14:43:09Z",
-        "updated": "2026-12-22T14:43:09Z"
+        "updated": "2027-01-02T11:34:19Z"
     },
     {
         "name": "PlayStation Save Decrypters",
